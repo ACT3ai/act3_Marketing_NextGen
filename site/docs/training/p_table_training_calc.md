@@ -77,7 +77,7 @@ Appendix A: Who the Customer Is and What They Need From This Table
   * The filmmaker wants to pick models for a confidential project so nothing is trained on.
 
 * The chain to reason about, for every row:
-  * The filmmaker -> ACT 3 AI (does not train on Your Content: Terms of Service Section 8) -> sometimes a hosting service (fal.ai, Atlas Cloud) -> the model's company.
+  * The filmmaker -> ACT 3 AI (does not train on Your Content: Terms of Service Section 8) -> sometimes a hosting service (fal.ai) -> the model's company.
   * The answer for a row is the answer for the WHOLE route ACT 3 AI actually uses. If the model's company does not train but the hosting service's terms, or the hosting service's own account with the model company, are not published, the row is not "No": say what is unknown.
   * The answer depends on ACT 3 AI's account: its plan tier (free versus paid, consumer versus business), and whether ACT 3 AI has turned off an opt-out setting. Say which tier the answer assumes, and whether ACT 3 AI's setting is confirmed.
 
