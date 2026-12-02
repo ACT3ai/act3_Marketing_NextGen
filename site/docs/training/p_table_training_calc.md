@@ -45,6 +45,7 @@ List of Rows
 * Then one row per AI system, in this order: most common first (the video, image and text models most films use), then the other text, image, video, voice and upscale models, then the hosting services (intermediaries) that pass your data to a model, then models ACT 3 AI runs on its own servers.
 * Combine products of the same company into one row only when their training terms and ACT 3 AI's route to them are the same. When the route differs (for example a direct API versus through a hosting service, or a company API contract versus a staff member's own consumer subscription), the answer can differ: keep separate rows or say so in the cell.
 * Include staff-only uses (for example a model only ACT 3 AI staff run on a project) and fallbacks (a model used only when another one declines a request). Your material still reaches them.
+* Leave out a model ACT 3 AI is not using (it receives nothing). Add its row back before ACT 3 AI starts using it.
 
 ===============================
 Row Headers
