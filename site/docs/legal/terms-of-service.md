@@ -12,9 +12,9 @@ description: Official Terms of Service for ACT 3 AI, Inc.
 
 **Effective Date:** July 1, 2025
 
-**Last Updated:** December 3, 2026
+**Last Updated:** December 4, 2026
 
-**What changed:** In this December 3, 2026 update we made clear that after six months on a Free Plan, ACT 3 AI may require a paid Plan to keep generating new assets (Section 4.4). In the November 26, 2026 update we reworded the security of faces, voices and files (Section 13.3(g)), made the AI Credit rules consistent (Sections 4.5, 6.3, 6.4 and 6.6), removed descriptions of features that are not available, fixed broken links and drafting errors, and added more prohibited uses from our AI Providers' policies (Section 5.2). In the November 24, 2026 update we linked our list of the other AI companies whose services make your video, images, voices and text, and say plainly that their terms apply (Section 2.5); we spelled out what you own, what ACT 3 AI keeps and does not promise, and that ACT 3 AI does not indemnify you or your buyers (Sections 9, 15, 16 and 17); we made clear the Service is for making your own films, not for reselling AI generation (Section 5.13); that money spent on a generation that has started is not refunded (Section 6.6); and what happens to your files if ACT 3 AI stops operating (Section 19.13). We also added a numbered list of prohibited content and uses that follows the rules of the AI companies we use, including that a real person's face or voice needs their written consent (Section 5.2), and raised the minimum age to 18 (Section 3.1).
+**What changed:** In this December 4, 2026 update we explained how sales tax, VAT, GST and similar taxes are worked out and charged on your Plan, Credit packs and other fees, what information we need from you for that, how business tax IDs, exemptions and refunds work (Section 4.9), and that a tax we are required to collect is not a change to our prices (Section 4.10). In the December 3, 2026 update we made clear that after six months on a Free Plan, ACT 3 AI may require a paid Plan to keep generating new assets (Section 4.4). In the November 26, 2026 update we reworded the security of faces, voices and files (Section 13.3(g)), made the AI Credit rules consistent (Sections 4.5, 6.3, 6.4 and 6.6), removed descriptions of features that are not available, fixed broken links and drafting errors, and added more prohibited uses from our AI Providers' policies (Section 5.2). In the November 24, 2026 update we linked our list of the other AI companies whose services make your video, images, voices and text, and say plainly that their terms apply (Section 2.5); we spelled out what you own, what ACT 3 AI keeps and does not promise, and that ACT 3 AI does not indemnify you or your buyers (Sections 9, 15, 16 and 17); we made clear the Service is for making your own films, not for reselling AI generation (Section 5.13); that money spent on a generation that has started is not refunded (Section 6.6); and what happens to your files if ACT 3 AI stops operating (Section 19.13). We also added a numbered list of prohibited content and uses that follows the rules of the AI companies we use, including that a real person's face or voice needs their written consent (Section 5.2), and raised the minimum age to 18 (Section 3.1).
 
 Welcome! Please read these ACT 3 AI, Inc. Terms of Service carefully before accessing or using our Services or Platform.
 
@@ -218,11 +218,29 @@ You authorize ACT 3 AI and its designated payment processors (presently Stripe a
 
 ### 4.9 Taxes; Late Charges
 
-Fees are exclusive of all sales, value-added, goods and services, use, withholding, or similar taxes ("Taxes"). You shall pay such Taxes (other than taxes on ACT 3 AI's net income) or provide a valid exemption certificate. Overdue amounts accrue interest at 1% per month, or the highest rate the law allows if lower. You are liable for reasonable costs of collection and any processor chargeback fees.
+a. **Prices do not include tax.** Unless a price is expressly shown as including tax (for example where the law requires consumers to be shown a tax-inclusive price), all fees, Plan prices, Credit pack prices and other charges are exclusive of sales, use, value-added (VAT), goods and services (GST), consumption, digital-services and similar transaction taxes, duties and levies ("**Taxes**"). You are responsible for all Taxes on your purchases, except taxes based on ACT 3 AI's net income, property or employees.
+
+b. **We collect tax where the law requires it.** Where ACT 3 AI is required to collect Taxes, we add them to your invoice or charge, at the rates in force on the date of the charge, and charge them to your payment method together with the fee. The Taxes are shown before you pay where we can calculate them in advance (for example at checkout, or as an estimate before a Plan change) and on your invoice or receipt. Our payment processor (presently Stripe) calculates the Taxes for us.
+
+c. **Your location and tax information.** Taxes depend on where you are. You must give us, and keep current, your accurate name (or business name) and billing address and, if you buy for a business, its VAT, GST or other tax registration number. We determine the Taxes that apply from this information and, where the law allows, from your payment method's country and your IP address. You can update this information at any time in Settings › Billing details; changes apply to future charges only. If you give us inaccurate or incomplete information, we may charge the Taxes that would have applied, as described in subsection (f).
+
+d. **Business customers and reverse charge.** If you buy for a business and give us a valid tax registration number, we may not charge VAT, GST or a similar Tax where a reverse-charge or similar rule applies. In that case you must self-assess and account for that Tax to the relevant tax authority.
+
+e. **Exemptions.** If you claim an exemption from Taxes (for example as a nonprofit or reseller), you must give us a valid, fully completed exemption or resale certificate acceptable to the relevant tax authority. An exemption applies to charges made after we accept the certificate, unless we agree otherwise or the law requires a refund.
+
+f. **Taxes that were not charged.** If Taxes were not charged on a purchase because the information you gave us was inaccurate or incomplete, or because an exemption or tax registration number you gave us was invalid, you must pay those Taxes (and, if you are a business, any related interest and penalties) when we invoice them. This subsection does not require a consumer to pay a charge that the law says a consumer need not pay because it was not disclosed before purchase.
+
+g. **Withholding.** Business customers must pay all amounts without deduction or withholding for Taxes. If the law requires a business customer to withhold Taxes, it must increase the payment so that ACT 3 AI receives the full amount it would have received without the withholding, and give us the official receipts. We will cooperate reasonably to obtain any available treaty relief.
+
+h. **Credits, refunds and credit notes.** Taxes on AI Credits and Credit packs are charged when the Credits are purchased, unless the law requires otherwise. If we refund a payment, we also refund the Taxes charged on the refunded amount, to the extent we can recover them or the law requires.
+
+i. **Late charges.** Overdue amounts accrue interest at 1% per month, or the highest rate the law allows if lower. You are liable for reasonable costs of collection and any processor chargeback fees.
 
 ### 4.10 Price and Rate Changes
 
 ACT 3 AI may modify Plan pricing or Credit consumption rates upon at least 30 days' prior written notice. A "Material Increase" means an increase of more than 5% in any twelve-month period. If you do not agree to a Material Increase, you may cancel the subscription before the effective date; continued use after that date constitutes acceptance.
+
+Taxes are not part of our prices (Section 4.9). A Tax we become required to collect, or a change in a Tax rate, is not a price change or a Material Increase under this Section; your charge reflects the Tax in force on the date of the charge. Where practicable, and always where the law requires it, we will tell you in advance when we start collecting a Tax on your subscription, and you may cancel before the next renewal as described in Section 4.13.
 
 ### 4.11 Seats; Overage Billing
 

@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised November 26, 2026**
+**Effective as of July 1, 2025 · Last revised December 4, 2026**
 
 ## Welcome
 
@@ -57,6 +57,8 @@ Below we detail the information we collect through each of these channels:
 **Feedback Data**: This consists of information you submit through surveys, reviews, or interactive features.
 
 **Payment Information**: For paid subscriptions, we collect details like name, billing address, and payment specifics.
+
+**Tax Information**: To calculate and collect sales tax, VAT, GST and similar taxes, we collect your billing name and address, the country of your payment card, your approximate location from your IP address, and, if you buy for a business, its tax registration number (such as a VAT or GST number) and any tax exemption certificate you give us. Our payment processor, Stripe, receives this information to calculate the tax on each charge and to check business tax numbers against government registries. We use it to work out where you are for tax purposes, to put the right tax on your invoices and receipts, to file tax returns, and to keep the records tax authorities require.
 
 **Profile Information**: We collect information to create a user profile, which may include a photo, additional email addresses, job title, or biography.
 
@@ -144,6 +146,10 @@ We may share Personal Data with the following recipients:
 
 **ACT 3 Organization Accounts**: If an organization adds you to their ACT 3 account, we might share Personal Data with that organization to fulfill the commercial relationship. In such a case, your use of the Services is protected by a data protection agreement and terms between your organization and ACT 3.
 
+**Payment and Tax Processors**: We share payment and tax information with our payment processor, Stripe, which processes payments and calculates taxes for us, and with our tax advisers. Stripe's privacy policy is at https://stripe.com/privacy.
+
+**Tax Authorities**: Where the law requires, we report sales and the information needed to show where a customer is located (for example the country of the customer) to tax authorities, including in tax returns and audits.
+
 **Competent Authorities**: We may disclose Personal Data to authorized law enforcement, regulators, courts, or other public authorities in response to lawful requests or to protect our rights and safety. Please refer to our Guidelines for Legal Requests of User Data for more information.
 
 **Corporate Transaction Entities**: We might disclose Personal Data within the limits of the law and in accordance with this Privacy Statement for strategic business transactions such as sales or a merger.
@@ -229,7 +235,7 @@ ACT 3 is subject to the investigatory and enforcement powers of the Federal Trad
 
 ## Security and Retention
 
-ACT 3 uses appropriate administrative, technical, and physical security controls to protect your Personal Data. We will retain your Personal Data as long as your ACT 3 account is active and as needed to fulfill contractual obligations, comply with legal requirements, resolve disputes, and enforce agreements. After your paid plan ends, you have 30 days to download your content, and we may then delete your profile and content, as described in Section 2.3 of our Terms of Service, except encrypted backups (removed on our normal backup cycle) and data we must keep by law. The retention duration depends on the purpose of data collection and any legal obligations. ACT 3 uses administrative, technical, and physical security controls where appropriate to protect your Personal Data.
+ACT 3 uses appropriate administrative, technical, and physical security controls to protect your Personal Data. We will retain your Personal Data as long as your ACT 3 account is active and as needed to fulfill contractual obligations, comply with legal requirements, resolve disputes, and enforce agreements. After your paid plan ends, you have 30 days to download your content, and we may then delete your profile and content, as described in Section 2.3 of our Terms of Service, except encrypted backups (removed on our normal backup cycle) and data we must keep by law. The retention duration depends on the purpose of data collection and any legal obligations. Records of your purchases, invoices and the information used to determine the tax on them are kept for as long as tax law requires, which can be up to 10 years (for example under the European Union's VAT rules), even after your account is closed. ACT 3 uses administrative, technical, and physical security controls where appropriate to protect your Personal Data.
 
 The safety and security of your information also depends on you. Where we have given you (or where you have chosen) a password for access to certain parts of ACT 3, you are responsible for keeping this password confidential. We ask you not to share your password with anyone.
 
