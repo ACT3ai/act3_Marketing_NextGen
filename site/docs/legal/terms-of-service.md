@@ -12,9 +12,9 @@ description: Official Terms of Service for ACT 3 AI, Inc.
 
 **Effective Date:** July 1, 2025
 
-**Last Updated:** December 3, 2026
+**Last Updated:** December 4, 2026
 
-**What changed:** In this December 3, 2026 update we made clear that after six months on a Free Plan, ACT 3 AI may require a paid Plan to keep generating new assets (Section 4.4). In the November 26, 2026 update we reworded the security of faces, voices and files (Section 13.3(g)), made the AI Credit rules consistent (Sections 4.5, 6.3, 6.4 and 6.6), removed descriptions of features that are not available, fixed broken links and drafting errors, and added more prohibited uses from our AI Providers' policies (Section 5.2). In the November 24, 2026 update we linked our list of the other AI companies whose services make your video, images, voices and text, and say plainly that their terms apply (Section 2.5); we spelled out what you own, what ACT 3 AI keeps and does not promise, and that ACT 3 AI does not indemnify you or your buyers (Sections 9, 15, 16 and 17); we made clear the Service is for making your own films, not for reselling AI generation (Section 5.13); that money spent on a generation that has started is not refunded (Section 6.6); and what happens to your files if ACT 3 AI stops operating (Section 19.13). We also added a numbered list of prohibited content and uses that follows the rules of the AI companies we use, including that a real person's face or voice needs their written consent (Section 5.2), and raised the minimum age to 18 (Section 3.1).
+**What changed:** In this December 4, 2026 update we added what happens to the images and videos of a Free Organization whose members have not signed in for three months (Sections 2.3(d) and 4.6). In the December 3, 2026 update we made clear that after six months on a Free Plan, ACT 3 AI may require a paid Plan to keep generating new assets (Section 4.4). In the November 26, 2026 update we reworded the security of faces, voices and files (Section 13.3(g)), made the AI Credit rules consistent (Sections 4.5, 6.3, 6.4 and 6.6), removed descriptions of features that are not available, fixed broken links and drafting errors, and added more prohibited uses from our AI Providers' policies (Section 5.2). In the November 24, 2026 update we linked our list of the other AI companies whose services make your video, images, voices and text, and say plainly that their terms apply (Section 2.5); we spelled out what you own, what ACT 3 AI keeps and does not promise, and that ACT 3 AI does not indemnify you or your buyers (Sections 9, 15, 16 and 17); we made clear the Service is for making your own films, not for reselling AI generation (Section 5.13); that money spent on a generation that has started is not refunded (Section 6.6); and what happens to your files if ACT 3 AI stops operating (Section 19.13). We also added a numbered list of prohibited content and uses that follows the rules of the AI companies we use, including that a real person's face or voice needs their written consent (Section 5.2), and raised the minimum age to 18 (Section 3.1).
 
 Welcome! Please read these ACT 3 AI, Inc. Terms of Service carefully before accessing or using our Services or Platform.
 
@@ -71,9 +71,11 @@ b. **When you stop paying: 30 days to download.** When your paid plan ends for a
 
 c. **When you downgrade: 30 days to get under your new limit.** If you move to a plan with a smaller storage quota and your stored files exceed it, you have thirty (30) days from the date the downgrade takes effect to download and delete files until you are within the new quota. After those 30 days, ACT 3 AI may automatically reduce your storage to the new quota by deleting files over the limit, and you may not be able to choose which files are deleted.
 
-d. **Downloading in time is your responsibility.** It is your responsibility to download the files you want to keep before the applicable 30-day window ends. ACT 3 AI may send reminders, but is not required to, and is not liable for any loss of files deleted after the window ends. Deleted files cannot be recovered.
+d. **Inactive Free Organizations.** If no member of an Organization on a Free Plan has signed in for three (3) consecutive months, ACT 3 AI may permanently delete the images and videos stored for that Organization. We will send an email notice to the Organization's members at least fourteen (14) days before deleting them; signing in before then cancels the deletion.
 
-e. **Exceptions.** ACT 3 AI may delete files sooner where the law requires it or where the files violate these Terms (for example, illegal Content). Encrypted backups are removed on our normal backup cycle and are not available for restoring your files. Dormant accounts are covered by Section 4.6.
+e. **Downloading in time is your responsibility.** It is your responsibility to download the files you want to keep before the applicable 30-day window ends. ACT 3 AI may send reminders, but is not required to, and is not liable for any loss of files deleted after the window ends. Deleted files cannot be recovered.
+
+f. **Exceptions.** ACT 3 AI may delete files sooner where the law requires it or where the files violate these Terms (for example, illegal Content). Encrypted backups are removed on our normal backup cycle and are not available for restoring your files. Dormant accounts are covered by Section 4.6.
 
 ### 2.4 Beta Features
 
@@ -205,7 +207,7 @@ If a task fails because of a Platform fault (Section 6.3), ACT 3 AI will re-cred
 
 ### 4.6 Dormancy; Archiving
 
-If no User associated with an Organization Account logs in or spends Credits for twelve (12) consecutive months ("Dormancy"), ACT 3 AI may: (i) notify you of Dormancy and the intent to archive, (ii) place the Organization Account in read-only archive status 30 days thereafter, and (iii) permanently delete stored Digital Assets 60 days after archiving.
+If no User associated with an Organization Account logs in or spends Credits for twelve (12) consecutive months ("Dormancy"), ACT 3 AI may: (i) notify you of Dormancy and the intent to archive, (ii) place the Organization Account in read-only archive status 30 days thereafter, and (iii) permanently delete stored Digital Assets 60 days after archiving. For Organizations on a Free Plan, Section 2.3(d) applies to their images and videos.
 
 ### 4.7 Payment Credentials; Authorization
 
@@ -610,7 +612,7 @@ You may cancel your Account with ACT 3 AI at any time through the Account settin
 
 ### 10.2 Effects of Cancellation
 
-Upon cancellation of your Account, ACT 3 AI will retain and use your information only as necessary to comply with our legal obligations, resolve disputes, enforce our agreements, or maintain encrypted backups, as outlined in our Privacy Policy (https://act3ai.com/docs/legal/privacy-policy). Barring legal requirements, we may delete your full profile and Your Content after the 30-day Download Window in Section 2.3. This information cannot be recovered once your Account is cancelled. Your Content that you have contributed to Projects owned by another Organization Account will not be deleted from those Projects. Downloading Your Content before the Download Window ends is your responsibility (Section 2.3(d)).
+Upon cancellation of your Account, ACT 3 AI will retain and use your information only as necessary to comply with our legal obligations, resolve disputes, enforce our agreements, or maintain encrypted backups, as outlined in our Privacy Policy (https://act3ai.com/docs/legal/privacy-policy). Barring legal requirements, we may delete your full profile and Your Content after the 30-day Download Window in Section 2.3. This information cannot be recovered once your Account is cancelled. Your Content that you have contributed to Projects owned by another Organization Account will not be deleted from those Projects. Downloading Your Content before the Download Window ends is your responsibility (Section 2.3(e)).
 
 ### 10.3 Suspension or Termination by ACT 3 AI
 
@@ -1110,7 +1112,7 @@ If any part of this Agreement conflicts with Section 8 (AI Training) or Section 
 
 ### 19.13 If ACT 3 AI Stops Operating
 
-ACT 3 AI may stop operating the Service, or cease operations as a company, at some point. If that happens, ACT 3 AI is not responsible for Your Content or for keeping, returning, or delivering any of it, and is not liable for its loss. ACT 3 AI may try to give notice before the Service stops, but is not required to. Cloud storage is a working space, not an archive (Section 2.3), so keep your own copies: downloading the files you want to keep is your responsibility at all times (Section 2.3(d)). As between you and ACT 3 AI, your ownership of Your Content (Section 9) does not depend on ACT 3 AI continuing to operate.
+ACT 3 AI may stop operating the Service, or cease operations as a company, at some point. If that happens, ACT 3 AI is not responsible for Your Content or for keeping, returning, or delivering any of it, and is not liable for its loss. ACT 3 AI may try to give notice before the Service stops, but is not required to. Cloud storage is a working space, not an archive (Section 2.3), so keep your own copies: downloading the files you want to keep is your responsibility at all times (Section 2.3(e)). As between you and ACT 3 AI, your ownership of Your Content (Section 9) does not depend on ACT 3 AI continuing to operate.
 
 ### 19.14 Headings and Summaries
 
