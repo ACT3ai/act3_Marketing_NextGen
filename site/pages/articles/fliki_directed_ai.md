@@ -5,7 +5,7 @@ keywords: ["fliki alternative for cinematic video", "AI filmmaking", "AI video g
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-07
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "fliki_directed_ai"
 article_target_query: "fliki alternative for cinematic video"
@@ -83,7 +83,7 @@ That last row is an honest cost. A directed pipeline asks more of you than a pas
 
 ## Does switching mean giving up voice and captions?
 
-No — that's the usual worry and it's misplaced. ACT 3 AI includes built-in text-to-speech that generates spoken lines from the script and embeds them directly into the rendered video timeline, with Azure Neural TTS handling per-shot conversion and driving lip-sync duration. Character voice settings cover language and accent. Automated captioning and multi-lingual dubbing are part of the creator toolset, and one-click export produces 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagram.
+No — that's the usual worry and it's misplaced. ACT 3 AI includes built-in text-to-speech that generates spoken lines from the script and embeds them directly into the rendered video timeline, with our own open-source voice models and ElevenLabs handling per-shot conversion and driving lip-sync duration. Character voice settings cover language and accent. Automated captioning and multi-lingual dubbing are part of the creator toolset, and one-click export produces 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagram.
 
 You also still get flexible input: import formal scripts, articles, books, or Wikipedia pages, or paste raw text straight into a freeform box — the same low-friction start the stock tools trained you to expect.
 

@@ -5,7 +5,7 @@ keywords: ["ai production software for film studios", "AI filmmaking", "AI video
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-07
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_studios_series"
 article_target_query: "ai production software for film studios"
@@ -72,7 +72,7 @@ ACT 3 AI is a hosted web app built for **serious production — TV and movies** 
 
 **Long-form review.** Structure and assembly run to full show length: approved shots are stitched with transitions and audio into a production-ready cut, cloud rendering produces 4K ProRes masters per shot, scene, episode, or season with server-side concatenation, and shot lists export to Adobe Premiere so a showrunner can sit with the entire runtime on a unified timeline and watch the clips flow together rather than judging them in isolation. In-app, the zoomable timeline moves from full-feature overview to single-frame detail, with selection-based playback for reviewing transitions and sequences.
 
-**Departmental depth.** The editor is a three-column layout with persona-aware presets for writer, director, and actor views, a Final Draft-grade script editor, a Figma-style top-down canvas for blocking characters, cameras, and movement splines, independent head and body orientation, keyframe management, and per-shot render mode selection across 3D characters, generative characters, and hybrid environments. Performance capture covers markerless full-body motion capture from ordinary video, facial capture, and audio-driven lipsync via NVIDIA Audio2Face, with Azure Neural TTS driving dialogue timing.
+**Departmental depth.** The editor is a three-column layout with persona-aware presets for writer, director, and actor views, a Final Draft-grade script editor, a Figma-style top-down canvas for blocking characters, cameras, and movement splines, independent head and body orientation, keyframe management, and per-shot render mode selection across 3D characters, generative characters, and hybrid environments. Performance capture covers markerless full-body motion capture from ordinary video, facial capture, and audio-driven lipsync via NVIDIA Audio2Face, with text-to-speech (our own open-source voice models or ElevenLabs) driving dialogue timing.
 
 **Interop.** Blender sync gives a full round trip — send a shot or set to local Blender, do custom 3D work, sync back to the cloud — which is why VFX specialists are a named user group. Import/export covers FDX, PDF, EDL, MP4/MOV, and proprietary project archives, with ProRes and DCP output for festival and delivery needs.
 

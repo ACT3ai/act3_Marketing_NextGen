@@ -485,8 +485,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1534,
+    "updated": "2026-12-07",
+    "words": 1538,
     "faq": [
       {
         "q": "Can I really generate a cartoon from just a script?",
@@ -1808,8 +1808,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1317,
+    "updated": "2026-12-07",
+    "words": 1322,
     "faq": [
       {
         "q": "What is the best AI video generator for professional work?",
@@ -2175,8 +2175,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1444,
+    "updated": "2026-12-07",
+    "words": 1449,
     "faq": [
       {
         "q": "Can ACT 3 produce full-length TV episodes, not just clips?",
@@ -2417,8 +2417,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1511,
+    "updated": "2026-12-07",
+    "words": 1516,
     "faq": [
       {
         "q": "Can AI production software handle a full TV series?",
@@ -2499,8 +2499,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-07-21",
-    "words": 1273,
+    "updated": "2026-12-07",
+    "words": 1277,
     "faq": [
       {
         "q": "Can ACT 3 AI make a talking-head explainer?",
@@ -2508,7 +2508,7 @@
       },
       {
         "q": "Does ACT 3 AI do multi-language versions?",
-        "a": "Dialogue is generated with built-in text-to-speech (Azure Neural TTS) with per-character voice settings including language and accent. If mass localization is your primary requirement, verify the specific language list against your needs — breadth of language coverage is the area where dedicated avatar platforms have concentrated most."
+        "a": "Dialogue is generated with built-in text-to-speech (our own open-source voice models or ElevenLabs) with per-character voice settings including language and accent. If mass localization is your primary requirement, verify the specific language list against your needs — breadth of language coverage is the area where dedicated avatar platforms have concentrated most."
       },
       {
         "q": "Do I need 3D or Blender skills to use the cinematography controls?",
@@ -2616,8 +2616,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-07-21",
-    "words": 1297,
+    "updated": "2026-12-07",
+    "words": 1301,
     "faq": [
       {
         "q": "Does ACT 3 AI generate the voices, or do I supply audio?",
@@ -2655,8 +2655,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Serious_Production",
-    "updated": "2026-07-21",
-    "words": 1899,
+    "updated": "2026-12-07",
+    "words": 1904,
     "faq": [
       {
         "q": "How long does an end-to-end AI film workflow take?",
@@ -3127,8 +3127,8 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "General",
-    "updated": "2026-07-21",
-    "words": 1640,
+    "updated": "2026-12-07",
+    "words": 1644,
     "faq": [
       {
         "q": "Can I use my real actors' performances in AI shots?",
@@ -3716,8 +3716,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-09-15",
-    "words": 1441,
+    "updated": "2026-12-07",
+    "words": 1445,
     "faq": [
       {
         "q": "What's the main difference between Fliki-style tools and ACT 3 AI?",

@@ -5,7 +5,7 @@ keywords: ["ai cartoon generator from script", "AI filmmaking", "AI video genera
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-07
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_cartoon_2d"
 article_target_query: "ai cartoon generator from script"
@@ -77,7 +77,7 @@ A beat → scene → shot planner auto-computes shot lists and embeds cinematogr
 
 ### 5. Voice, lip-sync, and performance
 
-- **Built-in text-to-speech** generates spoken lines directly from the script and embeds them into the rendered timeline; Azure Neural TTS drives per-shot conversion, and TTS duration drives lip-sync timing.
+- **Built-in text-to-speech** generates spoken lines directly from the script and embeds them into the rendered timeline; our own open-source voice models and ElevenLabs drive per-shot conversion, and TTS duration drives lip-sync timing.
 - **Facial auto-lip-sync** — drop in dialogue text or an audio clip and Audio2Face generates believable mouth shapes on a 52-blend-shape rig.
 - **Hardware-free motion capture** — extract full-body motion from ordinary video from a phone or webcam, with no MoCap suit. For a cartoon, that means an animator can act a walk cycle or a gesture instead of keyframing it.
 
