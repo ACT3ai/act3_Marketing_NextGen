@@ -5,7 +5,7 @@ keywords: ["act3 ai vs synthesia", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-07
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_synthesia_avatars"
 article_target_query: "act3 ai vs synthesia"
@@ -105,7 +105,7 @@ Yes — it includes an "Explainer" story framework, built-in TTS with language a
 
 **Does ACT 3 AI do multi-language versions?**
 
-Dialogue is generated with built-in text-to-speech (Azure Neural TTS) with per-character voice settings including language and accent. If mass localization is your primary requirement, verify the specific language list against your needs — breadth of language coverage is the area where dedicated avatar platforms have concentrated most.
+Dialogue is generated with built-in text-to-speech (our own open-source voice models or ElevenLabs) with per-character voice settings including language and accent. If mass localization is your primary requirement, verify the specific language list against your needs — breadth of language coverage is the area where dedicated avatar platforms have concentrated most.
 
 **Do I need 3D or Blender skills to use the cinematography controls?**
 

@@ -5,7 +5,7 @@ keywords: ["ai tv show production platform", "AI filmmaking", "AI video generati
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-07
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_show_seasons"
 article_target_query: "ai tv show production platform"
@@ -60,7 +60,7 @@ Import full scripts (Final Draft, PDF, plain text) or expand a premise into acts
 
 Digital actors are cast per character for visual consistency across scenes and episodes. Character profiles carry age, appearance, personality, voice settings, and a wardrobe rack with named outfits per situation. Per-character LoRA training keeps a face identical across dozens of renders. Character sheets with the correct outfits are auto-generated rather than hand-maintained.
 
-Performance is covered too: full-body motion capture extracted from ordinary video without suits or specialized hardware, facial capture and audio-driven lipsync (NVIDIA Audio2Face, 52-blend-shape rig), and Azure Neural TTS dialogue that drives lipsync duration per shot.
+Performance is covered too: full-body motion capture extracted from ordinary video without suits or specialized hardware, facial capture and audio-driven lipsync (NVIDIA Audio2Face, 52-blend-shape rig), and text-to-speech dialogue (our own open-source voice models or ElevenLabs) that drives lipsync duration per shot.
 
 ### Standing sets and locations
 

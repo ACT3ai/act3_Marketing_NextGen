@@ -5,7 +5,7 @@ keywords: ["ai film production workflow end to end", "AI filmmaking", "AI video 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-07
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_workflow_explained"
 article_target_query: "ai film production workflow end to end"
@@ -85,7 +85,7 @@ Four traditionally siloed departments unify here, and the decisions become struc
 
 **Cinematography.** A canonical grammar of 22 standard shot types, extended with key-framed camera curves. The AI cinematography engine converts shot specs into detailed camera moves with automated pacing and no manual key-framing. "Camera Focus To" targets a specific character, a group, or the character being spoken with, with one designated primary focus guiding the AI's framing.
 
-**Characters and performance.** Digital actors are cast per character for consistency across scenes and episodes; per-character LoRA models keep appearance identical across dozens of renders; wardrobe variants are described per situation. Performance comes from marker-less full-body motion capture extracted from ordinary video — no MoCap suit — plus facial capture and dialogue-driven lip-sync via technologies like NVIDIA Audio2Face, and Azure Neural TTS driving lip-sync duration per shot.
+**Characters and performance.** Digital actors are cast per character for consistency across scenes and episodes; per-character LoRA models keep appearance identical across dozens of renders; wardrobe variants are described per situation. Performance comes from marker-less full-body motion capture extracted from ordinary video — no MoCap suit — plus facial capture and dialogue-driven lip-sync via technologies like NVIDIA Audio2Face, and text-to-speech (our own open-source voice models or ElevenLabs) driving lip-sync duration per shot.
 
 **Lighting.** Designed before rendering, with automatic matching to background plates for visual consistency.
 

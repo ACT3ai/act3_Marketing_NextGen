@@ -5,7 +5,7 @@ keywords: ["best ai video generator for professionals", "AI filmmaking", "AI vid
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-07
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_professionals_productions"
 article_target_query: "best ai video generator for professionals"
@@ -82,7 +82,7 @@ Granular permissions — Read, Modify/Edit, Run AI, Use Credits, Billing, Owner 
 - Figma-style top-down canvas for blocking talent and cameras, with movement splines and independent head/body orientation.
 - Per-shot render mode selection: 3D characters on 2D backgrounds, full 3D environments, generative-only, or hybrids.
 - Integrated Blender sync with a full round trip for custom 3D work.
-- Motion capture from ordinary video with no suits or rigs, plus Audio2Face-class lipsync and Azure Neural TTS dialogue.
+- Motion capture from ordinary video with no suits or rigs, plus Audio2Face-class lipsync and text-to-speech dialogue (our own open-source voice models or ElevenLabs).
 - In-editor rendering at Draft, Medium, High and 4K, with a credit estimator before every commit.
 - Export to FDX, PDF, EDL, MP4/MOV and 4K ProRes masters per shot, scene, episode or season.
 
