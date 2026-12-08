@@ -5,7 +5,7 @@ keywords: ["act3 ai vs runway", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_clip_pipeline"
 article_target_query: "act3 ai vs runway"
@@ -125,7 +125,7 @@ ACT 3 AI structures content up to two-hour movies and TV shows with per-shot, pe
 
 **What about ownership and rights?**
 
-In ACT 3 AI, the Organization legally owns the projects and generated assets, stated in the Terms of Service, with ownership transfer requiring confirmation from both parties. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use.
+In ACT 3 AI, the Organization legally owns the projects and generated assets, stated in the Terms of Service, with ownership transfer requiring confirmation from both parties. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
 
 ---
 

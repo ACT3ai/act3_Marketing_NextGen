@@ -5,7 +5,7 @@ keywords: ["act3 ai vs veo 3", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_google_system"
 article_target_query: "act3 ai vs veo 3"
@@ -130,7 +130,7 @@ Built-in text-to-speech generates spoken lines from your script and embeds them 
 
 **Who owns the output?**
 
-In ACT 3 AI, the Organization — your workspace — legally owns projects, content, and generated assets, with versioning and a change history. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use.
+In ACT 3 AI, the Organization — your workspace — legally owns projects, content, and generated assets, with versioning and a change history. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
 
 ---
 

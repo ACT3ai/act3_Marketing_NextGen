@@ -5,7 +5,7 @@ keywords: ["ai film production pricing", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_pricing_studios"
 article_target_query: "ai film production pricing"
@@ -29,7 +29,7 @@ For a studio, the number that matters is not the seat price. It is **cost per de
 
 Three layers stack:
 
-1. **The subscription.** Buys concurrency, storage, model access, commercial-use rights, and features like 4K upscaling.
+1. **The subscription.** Buys concurrency, storage, model access, and features like 4K upscaling.
 2. **The credits.** An internal currency spent on generation ($1 buys 500 credits). Allotted monthly per plan; unused credits roll into a rollover bank up to the plan's cap.
 3. **Upgrades.** When a production outgrows its plan, you move up to a larger plan or Edition.
 
@@ -42,11 +42,11 @@ The consequence for budgeting: your fixed cost is predictable, and your variable
 | Plan | Price | Monthly credits | Rollover cap | Notable |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 24,500 | 61,250 | Personal use, 3 concurrent jobs |
-| Pro | $175 | 87,500 | 218,750 | Commercial use up to 100k audience, 6 concurrent jobs |
+| Creator | $49 | 24,500 | 61,250 | 3 concurrent jobs |
+| Pro | $175 | 87,500 | 218,750 | 6 concurrent jobs |
 | Advanced Edition | $395 | 197,500 | 493,750 | Higher-volume teams |
 | Premiere to Iconic Editions | $795–$49,000 | 397,500–24,500,000 | 2.5 months of credits | Studios, agencies, film schools |
-| Enterprise | Custom (CALL) | High volume | High | Unlimited commercial use, 10 concurrent jobs |
+| Enterprise | Custom (CALL) | High volume | High | 10 concurrent jobs |
 
 One rule worth knowing before you plan a rollout: Free is for trying the product, with 800 credits a month and no rollover, so a funded production should start on a paid plan.
 
@@ -99,7 +99,7 @@ Work it in this order:
 3. **Assume iteration.** Budget re-renders for the sequences you know are hard — dialogue-heavy scenes and anything with complex motion.
 4. **Add ancillary.** TTS for every line, upscaling for finals, B-roll for coverage.
 5. **Pick the plan by concurrency and rights**, then use the credit allotment and Rollover Bank to smooth month-to-month.
-6. **Talk to sales before enterprise commitments.** Enterprise pricing is quoted, and it is where unlimited commercial use, unlimited storage and the highest concurrency live.
+6. **Talk to sales before enterprise commitments.** Enterprise pricing is quoted, and it is where unlimited storage and the highest concurrency live.
 
 For teams who would rather buy the outcome than build the workflow, ACT 3 AI also offers the **Assistant Director Team** package — our team takes your feedback and makes the movie happen, for part or all of your production. That is quoted per production, not per seat.
 
@@ -115,11 +115,11 @@ They roll into a Rollover Bank up to your plan's cap; anything above the cap is 
 
 **Which plan do we need for commercial work?**
 
-Pro ($175/month) includes commercial use for audiences up to 100,000, and Enterprise covers unlimited commercial use. Creator is for personal use.
+Any of them. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
 
 **What does Enterprise add?**
 
-Custom high-volume credits, unlimited storage, unlimited commercial use and ten concurrent jobs.
+Custom high-volume credits, unlimited storage and ten concurrent jobs.
 
 **Who owns the footage and the project?**
 

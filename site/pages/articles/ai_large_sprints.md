@@ -5,7 +5,7 @@ keywords: ["ai video for large marketing teams", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_large_sprints"
 article_target_query: "ai video for large marketing teams"
@@ -110,7 +110,7 @@ Not every marketing organization wants to staff an AI video practice. The option
 
 **Who owns the content our team creates?**
 
-The Organization legally owns all projects, created content, and generated assets per the Terms of Service. Commercial rights depend on your plan: commercial use starts at the Pro plan ($175/month) for audiences up to 100,000, and Enterprise covers unlimited commercial use.
+The Organization legally owns all projects, created content, and generated assets per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
 
 **Can multiple people work on the same production at the same time?**
 
@@ -122,7 +122,7 @@ Granular lock-down controls let project owners freeze approved pages, scenes, an
 
 **What are the enterprise-tier capabilities?**
 
-Enterprise is priced on request and covers high-volume credits, unlimited storage, unlimited commercial use and ten concurrent jobs.
+Enterprise is priced on request and covers high-volume credits, unlimited storage and ten concurrent jobs.
 
 **Can we separate brands, divisions, or clients?**
 

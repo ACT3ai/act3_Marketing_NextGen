@@ -5,7 +5,7 @@ keywords: ["act3 ai vs pika", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_pika_shots"
 article_target_query: "act3 ai vs pika"
@@ -89,7 +89,7 @@ The generation quality in both paths comes from broadly the same class of models
 
 ## Cost framing
 
-Don't compare monthly prices — compare cost per finished deliverable, including your hours. ACT 3 AI's published plans are Free ($0, 800 credits), Creator ($49, 24,500 credits, 3 concurrent jobs), Pro ($175, 87,500 credits, commercial use for audiences up to 100,000, 6 concurrent jobs), and Enterprise on request with unlimited commercial use and 10 jobs. Credits meter the resource-intensive actions, exact cost shows on the button before you commit, quality tiers give you cheaper and more expensive options per generation, unused credits roll over up to a per-plan cap, and canceling a running job reclaims credits instantly.
+Don't compare monthly prices — compare cost per finished deliverable, including your hours. ACT 3 AI's published plans are Free ($0, 800 credits), Creator ($49, 24,500 credits, 3 concurrent jobs), Pro ($175, 87,500 credits, 6 concurrent jobs), and Enterprise on request with 10 jobs; every plan allows commercial use. Credits meter the resource-intensive actions, exact cost shows on the button before you commit, quality tiers give you cheaper and more expensive options per generation, unused credits roll over up to a per-plan cap, and canceling a running job reclaims credits instantly.
 
 For a single clip, a clip tool is cheaper. For a 90-shot short, the manual coordination is where the money goes.
 

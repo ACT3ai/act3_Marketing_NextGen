@@ -5,7 +5,7 @@ keywords: ["best ai commercial generator", "AI filmmaking", "AI video generation
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_commercial_brands"
 article_target_query: "best ai commercial generator"
@@ -121,7 +121,7 @@ Yes. Every generate button displays its exact credit cost up front, quality tier
 
 **Who owns the finished commercial?**
 
-The Organization — your agency's or brand's workspace — owns the projects and generated assets, per the Terms of Service, and commercial-use rights come with the appropriate plan tier.
+The Organization — your agency's or brand's workspace — owns the projects and generated assets, per the Terms of Service, and every plan, including Free, allows commercial use of them.
 
 ---
 

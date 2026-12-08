@@ -5,7 +5,7 @@ keywords: ["automated video production software", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "delivery_hands_off"
 article_target_query: "automated video production software"
@@ -85,11 +85,11 @@ ACT 3 AI is a SaaS subscription with metered usage. Credits are consumed by reso
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | Personal use, 3 concurrent jobs |
-| Pro | $175 | 87,500 | Commercial use up to 100k audience, 6 concurrent jobs |
-| Enterprise | Contact | High volume | Unlimited commercial use, 10 concurrent jobs |
+| Creator | $49 | 24,500 | 3 concurrent jobs |
+| Pro | $175 | 87,500 | 6 concurrent jobs |
+| Enterprise | Contact | High volume | 10 concurrent jobs |
 
-For a marketing team, the practical variable is concurrency and commercial-use rights, not the sticker price — being able to run six jobs at once is what makes a weekly cadence work.
+For a marketing team, the practical variable is concurrency, not the sticker price — being able to run six jobs at once is what makes a weekly cadence work.
 
 ## FAQ
 
@@ -115,7 +115,7 @@ Export supports 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagr
 
 **Does the team own the output?**
 
-The Organization — your workspace — owns the projects, content, and generated assets, with ownership transfer available between members. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use.
+The Organization — your workspace — owns the projects, content, and generated assets, with ownership transfer available between members. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
 
 ---
 

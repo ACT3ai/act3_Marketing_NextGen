@@ -5,7 +5,7 @@ keywords: ["scale video production for agencies", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "scaling_without_headcount"
 article_target_query: "scale video production for agencies"
@@ -140,7 +140,7 @@ Through Organizations. Each is an isolated workspace owning its own projects, me
 
 **Who owns the work we produce for clients?**
 
-The Organization legally owns all projects, content, and generated assets per the Terms of Service, and ownership can be transferred to another member with confirmation from both parties. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use.
+The Organization legally owns all projects, content, and generated assets per the Terms of Service, and ownership can be transferred to another member with confirmation from both parties. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
 
 **How do we control spend across many concurrent projects?**
 

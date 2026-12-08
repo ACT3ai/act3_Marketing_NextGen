@@ -5,7 +5,7 @@ keywords: ["stop paying five ai tools for one video", "AI filmmaking", "AI video
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-18
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "five_tools_cost"
 article_target_query: "stop paying five ai tools for one video"
@@ -104,7 +104,7 @@ The entry plans:
 
 At $1 = 500 credits, each paid plan's monthly credits match its price: $49 × 500 = 24,500 on Creator, $175 × 500 = 87,500 on Pro. The worked example uses Seedance 2.0 Fast, so it needs Pro or above. On Pro, 87,500 credits covers five videos like it (5 × 15,570 = 77,850), with 9,650 credits left for the rollover bank. Make five and each carries $175 ÷ 5 = $35 of plan: $31.14 spent in credits and $3.86 banked rather than lost.
 
-For a marketing team there is a second reason to pick Pro: Creator is for personal use, while Pro allows commercial use for audiences up to 100,000. Higher tiers are on the [plans page](https://app.act3ai.com/settings/plans/). If you would rather not run the pipeline yourself, the [Assistant Director Team](/level2) can produce the video for you inside ACT 3 AI from your script and notes.
+Every plan, including Free, allows commercial use of what you make, so pick a plan by credits and models, not rights. Higher tiers are on the [plans page](https://app.act3ai.com/settings/plans/). If you would rather not run the pipeline yourself, the [Assistant Director Team](/level2) can produce the video for you inside ACT 3 AI from your script and notes.
 
 ## FAQ
 
@@ -122,7 +122,7 @@ In one worked example, 15,570 credits ($31.14): 15 eight-second shots on Seedanc
 
 **Which ACT 3 AI plan includes all AI video models?**
 
-Pro and every plan above it. Free and Creator include Google Veo 3 only. Pro costs $175 a month for 87,500 credits and allows commercial use for audiences up to 100,000.
+Pro and every plan above it. Free and Creator include Google Veo 3 only. Pro costs $175 a month for 87,500 credits.
 
 **Do unused ACT 3 AI credits roll over?**
 

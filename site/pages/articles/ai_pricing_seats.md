@@ -5,7 +5,7 @@ keywords: ["enterprise ai video platform pricing", "AI filmmaking", "AI video ge
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_pricing_seats"
 article_target_query: "enterprise ai video platform pricing"
@@ -21,7 +21,7 @@ article_key_value: "Serious_Production"
     Regenerate with: node scripts/sync-articles.js */}
 # Enterprise AI Video Platform Pricing, Seats, and Owned IP
 
-**Short answer:** enterprise AI video platforms are priced on three axes at once — a committed subscription, a metered compute allowance, and seat/workspace structure. On ACT 3 AI, the published ladder runs Free ($0), Creator ($49/mo) and Pro ($175/mo), then five larger Editions from $395 to $49,000/month (Advanced, Premiere, Blockbuster, Visionary and Iconic). Enterprise agreements are quoted and add high-volume credits, unlimited storage, unlimited commercial use and ten concurrent render jobs.
+**Short answer:** enterprise AI video platforms are priced on three axes at once — a committed subscription, a metered compute allowance, and seat/workspace structure. On ACT 3 AI, the published ladder runs Free ($0), Creator ($49/mo) and Pro ($175/mo), then five larger Editions from $395 to $49,000/month (Advanced, Premiere, Blockbuster, Visionary and Iconic). Enterprise agreements are quoted and add high-volume credits, unlimited storage and ten concurrent render jobs.
 
 The two questions procurement always asks after price are **"how do seats work?"** and **"who owns what we make?"** Both have clean answers here: seats are members of an Organization with granular permissions, and the Organization legally owns all projects, content, and generated assets per the Terms of Service. Details below, in the order a buying committee actually works through them.
 
@@ -36,11 +36,11 @@ The two questions procurement always asks after price are **"how do seats work?"
 | Plan | Price | Credits | Rollover | Key entitlements |
 |---|---|---|---|---|
 | Free | $0 | 800/mo | None | Try it out |
-| Creator | $49/mo | 24,500/mo | 61,250 | Personal use, 3 concurrent jobs |
-| Pro | $175/mo | 87,500/mo | 218,750 | Commercial use up to 100k audience, 6 concurrent jobs, 4K upscale |
+| Creator | $49/mo | 24,500/mo | 61,250 | 3 concurrent jobs |
+| Pro | $175/mo | 87,500/mo | 218,750 | 6 concurrent jobs, 4K upscale |
 | Advanced – Premiere Editions | $395–$795/mo | 197,500–397,500/mo | 2.5 months of credits | Higher-volume teams |
 | Blockbuster – Iconic Editions | $1,950–$49,000/mo | 975,000–24,500,000/mo | 2.5 months of credits | Studio and enterprise volume |
-| Enterprise | Contact | High volume, custom | High | Unlimited commercial use, unlimited storage, 10 concurrent jobs |
+| Enterprise | Contact | High volume, custom | High | Unlimited storage, 10 concurrent jobs |
 
 Credits are consumed by resource-intensive actions — AI script and story generation, video shot generation, 3D set rendering, text-to-speech, upscaling, B-roll — and cost is displayed before every action. Planning, structuring, and editing are negligible. Practically, that means an enterprise can put many reviewers and stakeholders into the workspace cheaply and gate only the generation.
 
@@ -117,7 +117,7 @@ For organizations that would rather buy the outcome than staff the workflow, the
 
 **What does enterprise AI video pricing typically include?**
 
-A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds unlimited storage, unlimited commercial use and ten concurrent jobs.
+A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds unlimited storage and ten concurrent jobs.
 
 **Is pricing per seat or per workspace?**
 

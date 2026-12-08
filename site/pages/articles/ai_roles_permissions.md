@@ -5,7 +5,7 @@ keywords: ["ai video platform with team roles", "AI filmmaking", "AI video gener
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_roles_permissions"
 article_target_query: "ai video platform with team roles"
@@ -89,7 +89,7 @@ If you are one person making short clips, an Organization model is overhead. Pro
 4. Set quality-tier conventions: Draft for iteration, High/4K only for approved shots.
 5. Lock scenes as they are approved.
 6. Enable SSO before the seat count grows.
-7. Confirm which plan tier carries commercial-use rights for your output.
+7. Note that every plan, including Free, allows commercial use of your output.
 
 ## FAQ
 

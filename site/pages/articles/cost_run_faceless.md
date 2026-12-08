@@ -5,7 +5,7 @@ keywords: ["cost to run a faceless ai youtube channel 2026", "AI filmmaking", "A
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-18
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "cost_run_faceless"
 article_target_query: "cost to run a faceless ai youtube channel 2026"
@@ -117,7 +117,7 @@ Plans against the lean rate of 1,097 credits per finished shot, before voice and
 
 Plainly: no plan below Blockbuster Edition covers a weekly 15-minute channel with every shot generated. At typical habits the month is 966,400 credits, which fits inside Blockbuster's 975,000 with only 8,600 to spare. A lean month on Blockbuster banks 303,800 credits toward heavier months. Fix the habits before buying a bigger plan, or match a smaller plan to shorter episodes.
 
-**Commercial use.** A monetised channel is commercial. Creator is personal use and includes Google Veo 3 only, so the Seedance rates above need Pro or higher. Pro allows commercial use for audiences up to 100,000; Enterprise is unlimited commercial use. Check the Editions' terms on the [plans page](https://app.act3ai.com/settings/plans/).
+**Commercial use.** A monetised channel is commercial, and every plan, including Free, allows commercial use of what you make. Creator includes Google Veo 3 only, so the Seedance rates above need Pro or higher. Check plan details on the [plans page](https://app.act3ai.com/settings/plans/).
 
 If you would rather not produce every episode yourself, the [Assistant Director Team](/level2) can produce it inside ACT 3 AI from your script and notes.
 
@@ -141,7 +141,7 @@ For a weekly channel with 150 shots an episode, 600 extra generations a month: 1
 
 **Can I run a monetised faceless channel on the ACT 3 AI Creator plan?**
 
-No. Creator is for personal use. Pro allows commercial use for audiences up to 100,000, and Enterprise is unlimited commercial use.
+Yes. Every plan, including Free and Creator, allows commercial use of what you make; plans differ in credits, models and concurrent jobs.
 
 **Which ACT 3 AI plan fits a weekly faceless channel?**
 

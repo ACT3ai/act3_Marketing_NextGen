@@ -5,7 +5,7 @@ keywords: ["pictory alternative script to video", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "pictory_alternative_slideshows"
 article_target_query: "pictory alternative script to video"
@@ -83,7 +83,7 @@ Where ACT 3 AI wins is anything with a character, a location, a story, or a runt
 
 ## Cost, and what it's fair to compare
 
-ACT 3 AI's published plans: Free ($0, 800 monthly credits), Creator ($49, 24,500 credits, 3 concurrent jobs), Pro ($175, 87,500 credits, commercial use for audiences up to 100,000, 6 concurrent jobs), larger Editions from $395, and Enterprise on request with unlimited commercial use and 10 concurrent jobs.
+ACT 3 AI's published plans: Free ($0, 800 monthly credits), Creator ($49, 24,500 credits, 3 concurrent jobs), Pro ($175, 87,500 credits, 6 concurrent jobs), larger Editions from $395, and Enterprise on request with 10 concurrent jobs. Every plan allows commercial use.
 
 Credits meter the resource-intensive actions — AI script generation, video shot creation, 3D set rendering, text-to-speech — with cost factors being quality level, resolution, and length for video, and complexity and length for script work. Exact credit cost appears on the button before you commit (for example "Generate [40 Credits]"), multiple quality/price options are offered per generation, unused credits roll over up to a per-plan cap, jobs queue with predicted spend for approval, and canceling reclaims credits instantly.
 

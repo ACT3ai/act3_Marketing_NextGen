@@ -5,7 +5,7 @@ keywords: ["fliki alternative for cinematic video", "AI filmmaking", "AI video g
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-07
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "fliki_directed_ai"
 article_target_query: "fliki alternative for cinematic video"
@@ -127,7 +127,7 @@ The cinematic quality comes from the shot decisions — shot type, lens, movemen
 
 **Can I use it for commercial content?**
 
-Commercial use starts at the Pro plan ($175/month), for audiences up to 100,000. The Organization legally owns all projects, content, and generated assets per the Terms of Service.
+Yes. Every plan, including Free, allows commercial use. The Organization legally owns all projects, content, and generated assets per the Terms of Service.
 
 **Does it export to my existing editor?**
 
