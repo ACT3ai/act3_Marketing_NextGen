@@ -5,7 +5,7 @@ keywords: ["ai ads production cost per variant 2026", "AI filmmaking", "AI video
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-18
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_ads_production"
 article_target_query: "ai ads production cost per variant 2026"
@@ -110,7 +110,7 @@ Render 12 variants from a locked base (the hero plus 11) and ship 10, and the Se
 
 ## Which ACT 3 AI plan does an ad batch need?
 
-**Licence first.** Ads are commercial use. Creator is for personal use only, so it does not cover brand or client ads whatever its credits. Pro allows commercial use for audiences up to 100,000; Enterprise is unlimited commercial use. A campaign aimed past 100,000 people is outside Pro's licence, so check the audience first and confirm terms on the [plans page](https://app.act3ai.com/settings/plans/).
+**Licence.** Ads are commercial use, and every plan, including Free, allows commercial use of what you make; plans differ in credits, models and concurrent jobs. Plan details are on the [plans page](https://app.act3ai.com/settings/plans/).
 
 **Models.** Free and Creator get Google Veo 3 only. Pro and up add all AI video models, including Seedance 2.0, plus 4K upscale and priority rendering.
 
@@ -149,7 +149,7 @@ Divide the credits for every variant rendered by the number shipped. Rendering 1
 
 **Can I make client ads on the ACT 3 AI Creator plan?**
 
-No. Creator is for personal use. Pro allows commercial use for audiences up to 100,000, and Enterprise is unlimited commercial use.
+Yes. Every plan, including Free and Creator, allows commercial use of what you make; plans differ in credits, models and concurrent jobs.
 
 ## The test to run on your next campaign
 

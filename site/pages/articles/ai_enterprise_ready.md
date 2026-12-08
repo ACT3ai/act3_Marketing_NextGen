@@ -5,7 +5,7 @@ keywords: ["is ai film production ready for enterprise", "AI filmmaking", "AI vi
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_enterprise_ready"
 article_target_query: "is ai film production ready for enterprise"
@@ -113,7 +113,7 @@ A realistic path, in order:
 5. **Decide the staffing model.** Either you build the internal capability, or you buy it. ACT 3 AI offers an optional **Assistant Director Team** package where our team takes your feedback and makes the production happen — for part or all of the production team. For enterprises with a script and a deadline but no AI production staff, that is often the difference between a pilot and a program.
 6. **Then expand to brand-facing and long-form work.**
 
-Enterprise plans on ACT 3 AI include high-volume credits, unlimited storage, unlimited commercial use, ten concurrent jobs and custom terms. Pricing across the platform runs from a free plan through Creator ($49) and Pro ($175), with larger Editions from $395/month and Enterprise quoted individually.
+Enterprise plans on ACT 3 AI include high-volume credits, unlimited storage, ten concurrent jobs and custom terms. Pricing across the platform runs from a free plan through Creator ($49) and Pro ($175), with larger Editions from $395/month and Enterprise quoted individually.
 
 ---
 

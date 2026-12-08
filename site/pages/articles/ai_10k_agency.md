@@ -5,7 +5,7 @@ keywords: ["ai video production cost vs agency", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_10k_agency"
 article_target_query: "ai video production cost vs agency"
@@ -82,9 +82,9 @@ ACT 3 AI is a SaaS subscription with metered usage. Credits are the internal cur
 | Plan | Price | Monthly credits | Rollover cap | Notable |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 24,500 | 61,250 | Personal use, 3 concurrent jobs |
-| Pro | $175 | 87,500 | 218,750 | Commercial use up to 100k audience, 6 concurrent jobs |
-| Enterprise | Contact | High volume | High | Unlimited commercial use, 10 concurrent jobs |
+| Creator | $49 | 24,500 | 61,250 | 3 concurrent jobs |
+| Pro | $175 | 87,500 | 218,750 | 6 concurrent jobs |
+| Enterprise | Contact | High volume | High | 10 concurrent jobs |
 
 Larger Editions start at $395/month (Advanced, 197,500 credits) and run to $49,000/month (Iconic, 24,500,000 credits).
 
@@ -134,7 +134,7 @@ Costs are shown before the spend: exact credit cost on the generate button, pred
 
 **Who owns the videos we make?**
 
-The Organization — your workspace — legally owns the projects, content, and generated assets, per the Terms of Service. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use.
+The Organization — your workspace — legally owns the projects, content, and generated assets, per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
 
 **How fast is a video, realistically?**
 

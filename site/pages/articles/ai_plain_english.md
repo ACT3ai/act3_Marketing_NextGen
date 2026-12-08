@@ -5,7 +5,7 @@ keywords: ["what is ai filmmaking", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_plain_english"
 article_target_query: "what is ai filmmaking"
@@ -118,7 +118,7 @@ Far less than traditional production. ACT 3 AI is a metered subscription with a 
 
 **Can I sell or publish what I make?**
 
-Commercial use starts at the Pro plan on ACT 3 AI, for audiences up to 100,000, and your Organization legally owns the projects, content and generated assets created in it under the Terms of Service.
+Yes. Every ACT 3 AI plan, including Free, allows commercial use, and your Organization legally owns the projects, content and generated assets created in it under the Terms of Service.
 
 **How long does it take to make something?**
 

@@ -5,7 +5,7 @@ keywords: ["affordable ai video generator for business", "AI filmmaking", "AI vi
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "affordable_ai_small"
 article_target_query: "affordable ai video generator for business"
@@ -32,16 +32,16 @@ This page lays out real published pricing, the hidden costs to check before you 
 | Plan | Price | Monthly credits | Rollover cap | Fits |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Kick the tires |
-| Creator | $49 | 24,500 | 61,250 | Regular personal content, 3 concurrent jobs |
-| Pro | $175 | 87,500 | 218,750 | Ads and client work: commercial use up to 100k audience, 6 concurrent jobs |
-| Enterprise | Call | High volume | High | Unlimited commercial use, 10 concurrent jobs |
+| Creator | $49 | 24,500 | 61,250 | Regular content, 3 concurrent jobs |
+| Pro | $175 | 87,500 | 218,750 | Higher volume, 6 concurrent jobs |
+| Enterprise | Call | High volume | High | 10 concurrent jobs |
 
 A few details that matter when you're the one signing up:
 
 - **Credits are the metered currency.** They're consumed by resource-intensive actions: AI script generation, video shot creation, 3D set rendering, and text-to-speech.
 - **Cost is shown before you commit.** Buttons display the exact spend — for example "Generate [40 Credits]" — and you can pick a quality level at a different price point before running anything.
 - **Unused credits roll over** into a rollover bank, up to your plan's cap (about two and a half months of credits). Anything above the cap is forfeited.
-- **Commercial use** starts at the Pro plan, for audiences up to 100,000. If you're publishing ads or client work, that's the line to be aware of.
+- **Commercial use** is allowed on every plan, including Free. Plans differ in credits, storage and concurrent jobs, not in your right to use what you make.
 
 No fabricated discounts, no "typical customer saves X%" — the numbers above are the published structure.
 
@@ -79,9 +79,9 @@ The differentiator isn't any single one of those. It's that they're chained. Aut
 A quick way to choose:
 
 - **You want to see output before you spend anything.** Free ($0, 800 credits). Run one scene.
-- **You publish regularly for yourself — social, product explainers.** Creator ($49). 24,500 credits, three concurrent jobs, and a 61,250-credit rollover bank so a light month funds a heavy one.
-- **You publish commercially — ads, client deliverables, campaigns.** Pro ($175). Commercial use for audiences up to 100,000, 87,500 credits, six concurrent jobs.
-- **You need unlimited commercial use or more concurrency.** Enterprise, priced on request, with ten concurrent jobs.
+- **You publish regularly — social, product explainers.** Creator ($49). 24,500 credits, three concurrent jobs, and a 61,250-credit rollover bank so a light month funds a heavy one.
+- **You publish at higher volume — ads, client deliverables, campaigns.** Pro ($175). 87,500 credits, six concurrent jobs.
+- **You need more volume or concurrency.** Enterprise, priced on request, with ten concurrent jobs.
 
 Two features that protect the budget regardless of tier: a **render queue with cost estimation** showing predicted spend before you approve a job, and a **progress and cancelation panel** with live logs where canceling reclaims credits instantly.
 
@@ -101,7 +101,7 @@ It depends on quality level, resolution, and length — those are the stated cos
 
 **Do I get commercial rights on the cheap plans?**
 
-No. Creator ($49/month) is for personal use. Commercial use starts at Pro ($175/month) for audiences up to 100,000, and Enterprise covers unlimited commercial use. If you're running ads or delivering client work, budget for Pro or above.
+Yes. Every plan, including Free, allows commercial use of what you make. Plans differ in credits, storage and concurrent jobs, so if you're running ads or delivering client work, budget by the volume you produce.
 
 **What happens to credits I don't use?**
 
@@ -109,7 +109,7 @@ They move into a rollover bank, up to your plan's cap: 61,250 credits on Creator
 
 **Is there a catch with the Free plan?**
 
-Free is for trying the product: 800 credits a month and no rollover. For regular publishing, Creator at $49/month is the first paid plan, and Pro at $175/month adds commercial use.
+Free is for trying the product: 800 credits a month and no rollover. For regular publishing, Creator at $49/month is the first paid plan, and Pro at $175/month adds more credits and concurrent jobs.
 
 **Can a non-technical person on my team actually run this?**
 
@@ -117,5 +117,5 @@ That's the design intent — the platform is built for storytellers rather than 
 
 ## Start on the free tier
 
-Pick a script you'd otherwise pay an agency for, run it through the Free plan, and see what comes back before you spend a dollar. When the output earns its place in your marketing, move to Creator at $49, or Pro at $175 for commercial use — or talk to our team about the Assistant Director Team package, where we take your feedback and make the video happen for part or all of the production.
+Pick a script you'd otherwise pay an agency for, run it through the Free plan, and see what comes back before you spend a dollar. When the output earns its place in your marketing, move to Creator at $49, or Pro at $175 for more volume — or talk to our team about the Assistant Director Team package, where we take your feedback and make the video happen for part or all of the production.
 

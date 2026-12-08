@@ -5,7 +5,7 @@ keywords: ["best ai video tools for agencies", "AI filmmaking", "AI video genera
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_running_many"
 article_target_query: "best ai video tools for agencies"
@@ -62,7 +62,7 @@ ACT 3 AI is a hosted web app that takes a script or an idea through cinematograp
 
 **Automation that changes headcount math.** First frames, the prompts for those first frames, the video prompts, and character sheets with the correct outfits are all generated automatically. Shot lists are auto-computed from beats and scenes with camera, lens, movement, and framing metadata. TTS produces dialogue from the script and drives lipsync. Approved shots assemble into a cut with transitions and audio. For an agency, that is the difference between staffing per project and staffing per client.
 
-**IP and cost control.** The Organization legally owns all projects, content, and generated assets, per the Terms of Service, with two-party ownership transfer — clean for client handoff. Every generate action shows exact credit cost before commit, the render queue shows predicted spend, and canceling reclaims credits. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use.
+**IP and cost control.** The Organization legally owns all projects, content, and generated assets, per the Terms of Service, with two-party ownership transfer — clean for client handoff. Every generate action shows exact credit cost before commit, the render queue shows predicted spend, and canceling reclaims credits. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
 
 **And when a client's scope exceeds your bench:** the optional ACT 3 Assistant Director Team package puts the ACT 3 team on part or all of a production, taking your feedback and producing against it — a way to say yes to a project without hiring for it.
 
@@ -109,10 +109,10 @@ Not AI generation, but the reality of agency post. Any AI tool you adopt has to 
 | --- | --- | --- | --- |
 | Free | $0 | 800 | — |
 | Creator | $49 | 24,500 | 3 jobs |
-| Pro | $175 | 87,500 | 6 jobs, commercial use up to 100k audience |
-| Enterprise | Contact | High volume | 10 jobs, unlimited commercial use |
+| Pro | $175 | 87,500 | 6 jobs |
+| Enterprise | Contact | High volume | 10 jobs |
 
-Most agencies need at least Pro for commercial use and concurrency; larger Editions start at $395/month with 197,500 credits.
+Most agencies need at least Pro for credits and concurrency; larger Editions start at $395/month with 197,500 credits.
 
 ## FAQ
 

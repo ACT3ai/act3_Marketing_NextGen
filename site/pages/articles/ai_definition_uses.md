@@ -5,7 +5,7 @@ keywords: ["what is script to video ai", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_definition_uses"
 article_target_query: "what is script to video ai"
@@ -129,7 +129,7 @@ ACT 3 AI runs on a metered credit model: a free plan, paid plans from $49/month,
 
 **Can I use the output commercially?**
 
-On ACT 3 AI, commercial use starts at the Pro plan ($175/month) for audiences up to 100,000, and your Organization legally owns the projects and generated assets created in it under the Terms of Service.
+Yes. On ACT 3 AI, every plan, including Free, allows commercial use, and your Organization legally owns the projects and generated assets created in it under the Terms of Service.
 
 **What if the automated result is not what I wanted?**
 

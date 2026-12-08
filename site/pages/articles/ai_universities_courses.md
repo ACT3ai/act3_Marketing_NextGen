@@ -5,7 +5,7 @@ keywords: ["ai video generator for universities", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_universities_courses"
 article_target_query: "ai video generator for universities"
@@ -66,13 +66,13 @@ Universities buy differently from agencies. The relevant capabilities:
 
 ## Plans and how to size a deployment
 
-Published pricing: Free ($0, 800 credits), Creator ($49, 24,500 credits, 3 concurrent jobs), Pro ($175, 87,500 credits, commercial use for audiences up to 100,000, 6 concurrent jobs), larger Editions from $395/month, and Enterprise on request — high-volume credits, unlimited commercial use, and 10 concurrent jobs.
+Published pricing: Free ($0, 800 credits), Creator ($49, 24,500 credits, 3 concurrent jobs), Pro ($175, 87,500 credits, 6 concurrent jobs), larger Editions from $395/month, and Enterprise on request — high-volume credits and 10 concurrent jobs. Every plan allows commercial use.
 
 Practical sizing guidance:
 
 1. **Pilot on Free or Creator with one department.** Take a course that already has written material and produce three modules end to end. You learn the real credit consumption for your content type, which no vendor estimate can give you.
 2. **Concurrency is the throughput lever, not seats.** Three concurrent jobs on Creator, six on Pro, ten on Enterprise. If your semester schedule means 40 modules in three weeks, concurrency is what you're buying.
-3. **Enterprise is the plan for institution-wide volume** — unlimited commercial use, unlimited storage and ten concurrent jobs.
+3. **Enterprise is the plan for institution-wide volume** — unlimited storage and ten concurrent jobs.
 4. **Separate Organizations per school or department** if budgets are separate; a single user can belong to several.
 
 ## A realistic production model

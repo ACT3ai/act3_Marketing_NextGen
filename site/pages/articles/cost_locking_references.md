@@ -5,7 +5,7 @@ keywords: ["cost of locking references vs regenerating video", "AI filmmaking", 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-18
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "cost_locking_references"
 article_target_query: "cost of locking references vs regenerating video"
@@ -116,7 +116,7 @@ The 100-shot example against the [published plans](https://app.act3ai.com/settin
 * **Premiere Edition, $795 a month, 397,500 credits.** At Seedance 2.0 1080p with Nano Banana 2, frame-first uses 299,400, leaving 98,100. Blind needs 583,800, 186,300 more, which means banked credits or Blockbuster Edition ($1,950, 975,000 credits).
 * **Per month on a series.** One extra motion attempt per shot, × 100 shots × 4 episodes a month at Seedance 2.0 1080p, is 1 × 100 × 4 × 1,946 = 778,400 extra credits ($1,556.80) every month.
 
-Free and Creator include Google Veo 3 only; the other video models start at Pro, which allows commercial use for audiences up to 100,000. For the whole-film version of this budget, see [how much an AI movie costs to make](/articles/ai_movie_cost). Or the [Assistant Director Team](/level2) can produce the film for you inside ACT 3 AI from your script and notes.
+Free and Creator include Google Veo 3 only; the other video models start at Pro. For the whole-film version of this budget, see [how much an AI movie costs to make](/articles/ai_movie_cost). Or the [Assistant Director Team](/level2) can produce the film for you inside ACT 3 AI from your script and notes.
 
 ## FAQ
 

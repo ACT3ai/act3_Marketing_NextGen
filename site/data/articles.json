@@ -87,8 +87,8 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Automation",
-    "updated": "2026-09-15",
-    "words": 1537,
+    "updated": "2026-12-08",
+    "words": 1529,
     "faq": [
       {
         "q": "How long does a 30-second ad actually take?",
@@ -112,7 +112,7 @@
       },
       {
         "q": "Can I use the output commercially?",
-        "a": "Commercial use depends on your plan: Pro ($175/month) includes it for audiences up to 100,000, and Enterprise covers unlimited commercial use. Check your plan before shipping paid media."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       }
     ]
   },
@@ -126,8 +126,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1367,
+    "updated": "2026-12-08",
+    "words": 1347,
     "faq": [
       {
         "q": "What is the cheapest way to try ACT 3 AI?",
@@ -139,7 +139,7 @@
       },
       {
         "q": "Do I get commercial rights on the cheap plans?",
-        "a": "No. Creator ($49/month) is for personal use. Commercial use starts at Pro ($175/month) for audiences up to 100,000, and Enterprise covers unlimited commercial use. If you're running ads or delivering client work, budget for Pro or above."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make. Plans differ in credits, storage and concurrent jobs, so if you're running ads or delivering client work, budget by the volume you produce."
       },
       {
         "q": "What happens to credits I don't use?",
@@ -147,7 +147,7 @@
       },
       {
         "q": "Is there a catch with the Free plan?",
-        "a": "Free is for trying the product: 800 credits a month and no rollover. For regular publishing, Creator at $49/month is the first paid plan, and Pro at $175/month adds commercial use."
+        "a": "Free is for trying the product: 800 credits a month and no rollover. For regular publishing, Creator at $49/month is the first paid plan, and Pro at $175/month adds more credits and concurrent jobs."
       },
       {
         "q": "Can a non-technical person on my team actually run this?",
@@ -165,8 +165,8 @@
     "searchIntent": "Transactional",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-10-09",
-    "words": 1718,
+    "updated": "2026-12-08",
+    "words": 1710,
     "faq": [
       {
         "q": "How much does AI video production cost compared to an agency?",
@@ -190,7 +190,7 @@
       },
       {
         "q": "Who owns the videos we make?",
-        "a": "The Organization — your workspace — legally owns the projects, content, and generated assets, per the Terms of Service. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use."
+        "a": "The Organization — your workspace — legally owns the projects, content, and generated assets, per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       },
       {
         "q": "How fast is a video, realistically?",
@@ -208,8 +208,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Automation",
-    "updated": "2026-09-18",
-    "words": 1706,
+    "updated": "2026-12-08",
+    "words": 1679,
     "faq": [
       {
         "q": "How much does an AI ad variant cost in 2026?",
@@ -233,7 +233,7 @@
       },
       {
         "q": "Can I make client ads on the ACT 3 AI Creator plan?",
-        "a": "No. Creator is for personal use. Pro allows commercial use for audiences up to 100,000, and Enterprise is unlimited commercial use."
+        "a": "Yes. Every plan, including Free and Creator, allows commercial use of what you make; plans differ in credits, models and concurrent jobs."
       }
     ]
   },
@@ -325,8 +325,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1466,
+    "updated": "2026-12-08",
+    "words": 1460,
     "faq": [
       {
         "q": "Can I lock brand colors, logo, and typography?",
@@ -342,7 +342,7 @@
       },
       {
         "q": "Who owns the video we make?",
-        "a": "The Organization legally owns all projects, created content, and generated assets, as stated in the Terms of Service. Commercial rights depend on your plan: commercial use starts at the Pro plan ($175/month) for audiences up to 100,000, and Enterprise covers unlimited commercial use."
+        "a": "The Organization legally owns all projects, created content, and generated assets, as stated in the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       },
       {
         "q": "Is there a way to control cost before we commit?",
@@ -606,8 +606,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1443,
+    "updated": "2026-12-08",
+    "words": 1420,
     "faq": [
       {
         "q": "Can multiple people work on the same production?",
@@ -635,7 +635,7 @@
       },
       {
         "q": "Is commercial use included?",
-        "a": "It starts at the Pro plan, for audiences up to 100,000, and Enterprise covers unlimited commercial use. Confirm the specifics for your engagement against the Terms of Service."
+        "a": "Yes, on every plan, including Free. Confirm the specifics for your engagement against the Terms of Service."
       }
     ]
   },
@@ -649,8 +649,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-10-09",
-    "words": 1532,
+    "updated": "2026-12-08",
+    "words": 1535,
     "faq": [
       {
         "q": "Is ACT 3 AI a Runway competitor?",
@@ -674,7 +674,7 @@
       },
       {
         "q": "What about ownership and rights?",
-        "a": "In ACT 3 AI, the Organization legally owns the projects and generated assets, stated in the Terms of Service, with ownership transfer requiring confirmation from both parties. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use."
+        "a": "In ACT 3 AI, the Organization legally owns the projects and generated assets, stated in the Terms of Service, with ownership transfer requiring confirmation from both parties. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       }
     ]
   },
@@ -688,8 +688,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1357,
+    "updated": "2026-12-08",
+    "words": 1358,
     "faq": [
       {
         "q": "What is the best AI commercial generator for agencies?",
@@ -713,7 +713,7 @@
       },
       {
         "q": "Who owns the finished commercial?",
-        "a": "The Organization — your agency's or brand's workspace — owns the projects and generated assets, per the Terms of Service, and commercial-use rights come with the appropriate plan tier."
+        "a": "The Organization — your agency's or brand's workspace — owns the projects and generated assets, per the Terms of Service, and every plan, including Free, allows commercial use of them."
       }
     ]
   },
@@ -727,8 +727,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-10-09",
-    "words": 1464,
+    "updated": "2026-12-08",
+    "words": 1453,
     "faq": [
       {
         "q": "Is an AI commercial always cheaper than a traditional shoot?",
@@ -748,7 +748,7 @@
       },
       {
         "q": "Can we hold commercial rights to AI-generated work?",
-        "a": "On ACT 3 AI, the Organization — your agency workspace — legally owns the projects and generated assets created within it, and commercial use starts at the Pro plan for audiences up to 100,000. Confirm the specifics against the Terms of Service for your engagement."
+        "a": "Yes. On ACT 3 AI, the Organization — your agency workspace — legally owns the projects and generated assets created within it, and every plan, including Free, allows commercial use of them. Confirm the specifics against the Terms of Service for your engagement."
       },
       {
         "q": "How many people does an AI commercial take?",
@@ -809,8 +809,8 @@
     "searchIntent": "Informational",
     "contentType": "Glossary",
     "keyValue": "Automation",
-    "updated": "2026-09-15",
-    "words": 1448,
+    "updated": "2026-12-08",
+    "words": 1443,
     "faq": [
       {
         "q": "What is the difference between script-to-video AI and text-to-video AI?",
@@ -834,7 +834,7 @@
       },
       {
         "q": "Can I use the output commercially?",
-        "a": "On ACT 3 AI, commercial use starts at the Pro plan ($175/month) for audiences up to 100,000, and your Organization legally owns the projects and generated assets created in it under the Terms of Service."
+        "a": "Yes. On ACT 3 AI, every plan, including Free, allows commercial use, and your Organization legally owns the projects and generated assets created in it under the Terms of Service."
       },
       {
         "q": "What if the automated result is not what I wanted?",
@@ -852,8 +852,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "FullLength_Preview",
-    "updated": "2026-10-09",
-    "words": 1524,
+    "updated": "2026-12-08",
+    "words": 1508,
     "faq": [
       {
         "q": "Can AI make a full-length documentary, or only short clips?",
@@ -877,7 +877,7 @@
       },
       {
         "q": "Who owns the finished documentary?",
-        "a": "Your Organization legally owns all projects, content, and generated assets. Commercial use starts at the Pro plan for audiences up to 100,000."
+        "a": "Your Organization legally owns all projects, content, and generated assets. Every plan, including Free, allows commercial use."
       }
     ]
   },
@@ -891,8 +891,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1454,
+    "updated": "2026-12-08",
+    "words": 1439,
     "faq": [
       {
         "q": "Can AI generate a video of my actual product?",
@@ -912,7 +912,7 @@
       },
       {
         "q": "Can I use the videos in paid advertising?",
-        "a": "Commercial use starts at the Pro plan on ACT 3 AI, for audiences up to 100,000, and the Organization — your workspace — legally owns the projects and assets created within it. Confirm specifics against the Terms of Service for your account."
+        "a": "Yes. Every ACT 3 AI plan, including Free, allows commercial use, and the Organization — your workspace — legally owns the projects and assets created within it. Confirm specifics against the Terms of Service for your account."
       },
       {
         "q": "How do I control costs across a catalogue?",
@@ -930,8 +930,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1795,
+    "updated": "2026-12-08",
+    "words": 1792,
     "faq": [
       {
         "q": "Is AI film production secure enough for enterprise use?",
@@ -969,8 +969,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1395,
+    "updated": "2026-12-08",
+    "words": 1391,
     "faq": [
       {
         "q": "Can AI make a video tour of a real property?",
@@ -1086,8 +1086,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Serious_Production",
-    "updated": "2026-09-15",
-    "words": 1488,
+    "updated": "2026-12-08",
+    "words": 1474,
     "faq": [
       {
         "q": "Can I copyright a movie made with AI video tools?",
@@ -1099,7 +1099,7 @@
       },
       {
         "q": "Can I use the output commercially?",
-        "a": "It depends on your plan: Pro includes commercial use for audiences up to 100,000, Enterprise without that limit, and Creator is for personal use. Verify your plan's rights before you release."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make, subject to the terms of the AI providers that generated it and applicable law."
       },
       {
         "q": "Are my sets and assets visible to other users?",
@@ -1125,8 +1125,8 @@
     "searchIntent": "Commercial",
     "contentType": "Listicle",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1496,
+    "updated": "2026-12-08",
+    "words": 1482,
     "faq": [
       {
         "q": "What is the best AI video generator for marketing teams?",
@@ -1138,7 +1138,7 @@
       },
       {
         "q": "Do we get commercial rights to the output?",
-        "a": "In ACT 3 AI, commercial use starts at Pro for audiences up to 100,000 (Enterprise has no limit), and the Organization legally owns the projects and generated assets."
+        "a": "Yes. In ACT 3 AI, every plan, including Free, allows commercial use, and the Organization legally owns the projects and generated assets."
       },
       {
         "q": "How do we control spend?",
@@ -1203,8 +1203,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-09-15",
-    "words": 1477,
+    "updated": "2026-12-08",
+    "words": 1480,
     "faq": [
       {
         "q": "Is ACT 3 AI a replacement for Veo 3?",
@@ -1228,7 +1228,7 @@
       },
       {
         "q": "Who owns the output?",
-        "a": "In ACT 3 AI, the Organization — your workspace — legally owns projects, content, and generated assets, with versioning and a change history. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use."
+        "a": "In ACT 3 AI, the Organization — your workspace — legally owns projects, content, and generated assets, with versioning and a change history. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       }
     ]
   },
@@ -1320,8 +1320,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-10-09",
-    "words": 1406,
+    "updated": "2026-12-08",
+    "words": 1397,
     "faq": [
       {
         "q": "Can AI generate a full horror movie, not just clips?",
@@ -1341,7 +1341,7 @@
       },
       {
         "q": "Can I use the output commercially?",
-        "a": "Commercial use starts at the Pro plan ($175/month) for audiences up to 100,000. Creator is for personal use."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       },
       {
         "q": "Will content moderation block horror?",
@@ -1402,8 +1402,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Automation",
-    "updated": "2026-09-15",
-    "words": 1232,
+    "updated": "2026-12-08",
+    "words": 1230,
     "faq": [
       {
         "q": "Is ACT 3 AI harder to learn than a template editor?",
@@ -1480,8 +1480,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1473,
+    "updated": "2026-12-08",
+    "words": 1464,
     "faq": [
       {
         "q": "How do we stop uncontrolled spending across a big team?",
@@ -1489,7 +1489,7 @@
       },
       {
         "q": "Who owns the content our team creates?",
-        "a": "The Organization legally owns all projects, created content, and generated assets per the Terms of Service. Commercial rights depend on your plan: commercial use starts at the Pro plan ($175/month) for audiences up to 100,000, and Enterprise covers unlimited commercial use."
+        "a": "The Organization legally owns all projects, created content, and generated assets per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       },
       {
         "q": "Can multiple people work on the same production at the same time?",
@@ -1501,7 +1501,7 @@
       },
       {
         "q": "What are the enterprise-tier capabilities?",
-        "a": "Enterprise is priced on request and covers high-volume credits, unlimited storage, unlimited commercial use and ten concurrent jobs."
+        "a": "Enterprise is priced on request and covers high-volume credits, unlimited storage and ten concurrent jobs."
       },
       {
         "q": "Can we separate brands, divisions, or clients?",
@@ -1562,8 +1562,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-09-16",
-    "words": 1997,
+    "updated": "2026-12-08",
+    "words": 1988,
     "faq": [
       {
         "q": "How much does it cost to make an AI movie in 2026?",
@@ -1605,8 +1605,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-10-09",
-    "words": 1337,
+    "updated": "2026-12-08",
+    "words": 1323,
     "faq": [
       {
         "q": "Does ACT 3 generate the music too?",
@@ -1644,8 +1644,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-10-09",
-    "words": 1504,
+    "updated": "2026-12-08",
+    "words": 1498,
     "faq": [
       {
         "q": "Is ACT 3 AI a replacement for Pika?",
@@ -1683,8 +1683,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-09-15",
-    "words": 1589,
+    "updated": "2026-12-08",
+    "words": 1584,
     "faq": [
       {
         "q": "Do I need to know filmmaking to do AI filmmaking?",
@@ -1696,7 +1696,7 @@
       },
       {
         "q": "Can I sell or publish what I make?",
-        "a": "Commercial use starts at the Pro plan on ACT 3 AI, for audiences up to 100,000, and your Organization legally owns the projects, content and generated assets created in it under the Terms of Service."
+        "a": "Yes. Every ACT 3 AI plan, including Free, allows commercial use, and your Organization legally owns the projects, content and generated assets created in it under the Terms of Service."
       },
       {
         "q": "How long does it take to make something?",
@@ -1722,12 +1722,12 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1364,
+    "updated": "2026-12-08",
+    "words": 1347,
     "faq": [
       {
         "q": "What does enterprise AI video pricing typically include?",
-        "a": "A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds unlimited storage, unlimited commercial use and ten concurrent jobs."
+        "a": "A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds unlimited storage and ten concurrent jobs."
       },
       {
         "q": "Is pricing per seat or per workspace?",
@@ -1765,8 +1765,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1318,
+    "updated": "2026-12-08",
+    "words": 1300,
     "faq": [
       {
         "q": "Is there a per-minute or per-movie price?",
@@ -1778,11 +1778,11 @@
       },
       {
         "q": "Which plan do we need for commercial work?",
-        "a": "Pro ($175/month) includes commercial use for audiences up to 100,000, and Enterprise covers unlimited commercial use. Creator is for personal use."
+        "a": "Any of them. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       },
       {
         "q": "What does Enterprise add?",
-        "a": "Custom high-volume credits, unlimited storage, unlimited commercial use and ten concurrent jobs."
+        "a": "Custom high-volume credits, unlimited storage and ten concurrent jobs."
       },
       {
         "q": "Who owns the footage and the project?",
@@ -1847,8 +1847,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-09-15",
-    "words": 1392,
+    "updated": "2026-12-08",
+    "words": 1384,
     "faq": [
       {
         "q": "Can AI create a video tour from my listing photos?",
@@ -1872,7 +1872,7 @@
       },
       {
         "q": "Can I use these in paid ads?",
-        "a": "Commercial use starts at the Pro plan, for audiences up to 100,000. Creator is for personal use."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       },
       {
         "q": "What if a listing changes — price drop, new photos?",
@@ -1890,8 +1890,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1519,
+    "updated": "2026-12-08",
+    "words": 1521,
     "faq": [
       {
         "q": "Can AI generate video of my actual restaurant and my actual food?",
@@ -1911,7 +1911,7 @@
       },
       {
         "q": "Is this legal to use in paid ads?",
-        "a": "Commercial use starts at the Pro plan, for audiences up to 100,000. A three-stage content scanner also checks prompts, scripts, and finished output before download."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs. A three-stage content scanner also checks prompts, scripts, and finished output before download."
       },
       {
         "q": "What if I only have a rough idea, not a script?",
@@ -1972,8 +1972,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Serious_Production",
-    "updated": "2026-07-21",
-    "words": 1383,
+    "updated": "2026-12-08",
+    "words": 1385,
     "faq": [
       {
         "q": "Can I stop people from spending credits but still let them work?",
@@ -2015,8 +2015,8 @@
     "searchIntent": "Commercial",
     "contentType": "Listicle",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1505,
+    "updated": "2026-12-08",
+    "words": 1498,
     "faq": [
       {
         "q": "What is the best AI video tool for an agency running many clients at once?",
@@ -2054,8 +2054,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1468,
+    "updated": "2026-12-08",
+    "words": 1457,
     "faq": [
       {
         "q": "Can it generate a demo of our actual product UI?",
@@ -2097,8 +2097,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-10-09",
-    "words": 1421,
+    "updated": "2026-12-08",
+    "words": 1410,
     "faq": [
       {
         "q": "Can an AI sci-fi movie generator keep the same ship or city across a whole film?",
@@ -2175,8 +2175,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-07",
-    "words": 1449,
+    "updated": "2026-12-08",
+    "words": 1444,
     "faq": [
       {
         "q": "Can ACT 3 produce full-length TV episodes, not just clips?",
@@ -2214,7 +2214,7 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-09-15",
+    "updated": "2026-12-08",
     "words": 1480,
     "faq": [
       {
@@ -2296,8 +2296,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Serious_Production",
-    "updated": "2026-09-15",
-    "words": 1739,
+    "updated": "2026-12-08",
+    "words": 1733,
     "faq": [
       {
         "q": "Does ACT 3 AI support single sign-on?",
@@ -2321,7 +2321,7 @@
       },
       {
         "q": "What if IT wants us off the free tier for compliance reasons?",
-        "a": "That is the normal outcome. Paid plans start at Creator ($49/month), and Enterprise adds unlimited commercial use, unlimited storage, ten concurrent jobs and custom terms. Enterprise pricing is quoted rather than listed."
+        "a": "That is the normal outcome. Paid plans start at Creator ($49/month), and Enterprise adds unlimited storage, ten concurrent jobs and custom terms. Enterprise pricing is quoted rather than listed."
       }
     ]
   },
@@ -2335,8 +2335,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1320,
+    "updated": "2026-12-08",
+    "words": 1315,
     "faq": [
       {
         "q": "Can a one-person marketing team really ship weekly video?",
@@ -2378,12 +2378,12 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1393,
+    "updated": "2026-12-08",
+    "words": 1380,
     "faq": [
       {
         "q": "Do I own videos generated by AI on ACT 3 AI?",
-        "a": "The Organization that owns the project owns the projects, created content and generated assets, per the Terms of Service. Commercial-use rights are a plan-level feature, so match your tier to your intended use."
+        "a": "The Organization that owns the project owns the projects, created content and generated assets, per the Terms of Service. Every plan, including Free, allows commercial use of them."
       },
       {
         "q": "What happens if the person who made the film leaves the company?",
@@ -2417,8 +2417,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-07",
-    "words": 1516,
+    "updated": "2026-12-08",
+    "words": 1509,
     "faq": [
       {
         "q": "Can AI production software handle a full TV series?",
@@ -2442,7 +2442,7 @@
       },
       {
         "q": "What does it cost at studio scale?",
-        "a": "Pro is $175/month with commercial use for audiences up to 100,000 and six concurrent jobs; larger Editions start at $395/month, and Enterprise is quoted for unlimited commercial use and ten concurrent jobs. Metered usage is estimated before each job runs."
+        "a": "Pro is $175/month with six concurrent jobs; larger Editions start at $395/month, and Enterprise is quoted for ten concurrent jobs. Every plan allows commercial use. Metered usage is estimated before each job runs."
       },
       {
         "q": "Can we get help staffing a production?",
@@ -2577,8 +2577,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1532,
+    "updated": "2026-12-08",
+    "words": 1524,
     "faq": [
       {
         "q": "Can we use existing course material as the source?",
@@ -3010,8 +3010,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-10-09",
-    "words": 1420,
+    "updated": "2026-12-08",
+    "words": 1415,
     "faq": [
       {
         "q": "What is genuinely the cheapest way to make cinematic video?",
@@ -3035,7 +3035,7 @@
       },
       {
         "q": "Can I use the output commercially?",
-        "a": "Commercial use starts at the Pro plan, for audiences up to 100,000. Creator is for personal use."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       }
     ]
   },
@@ -3049,8 +3049,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-09-15",
-    "words": 1532,
+    "updated": "2026-12-08",
+    "words": 1529,
     "faq": [
       {
         "q": "What's the single most important criterion?",
@@ -3205,8 +3205,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Automation",
-    "updated": "2026-09-18",
-    "words": 1679,
+    "updated": "2026-12-08",
+    "words": 1670,
     "faq": [
       {
         "q": "Is it cheaper to lock references or to regenerate video?",
@@ -3248,8 +3248,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-09-18",
-    "words": 1700,
+    "updated": "2026-12-08",
+    "words": 1694,
     "faq": [
       {
         "q": "How much does it cost to run a faceless AI YouTube channel per month in 2026?",
@@ -3269,7 +3269,7 @@
       },
       {
         "q": "Can I run a monetised faceless channel on the ACT 3 AI Creator plan?",
-        "a": "No. Creator is for personal use. Pro allows commercial use for audiences up to 100,000, and Enterprise is unlimited commercial use."
+        "a": "Yes. Every plan, including Free and Creator, allows commercial use of what you make; plans differ in credits, models and concurrent jobs."
       },
       {
         "q": "Which ACT 3 AI plan fits a weekly faceless channel?",
@@ -3365,8 +3365,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1624,
+    "updated": "2026-12-08",
+    "words": 1613,
     "faq": [
       {
         "q": "What is automated video production software?",
@@ -3390,7 +3390,7 @@
       },
       {
         "q": "Does the team own the output?",
-        "a": "The Organization — your workspace — owns the projects, content, and generated assets, with ownership transfer available between members. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use."
+        "a": "The Organization — your workspace — owns the projects, content, and generated assets, with ownership transfer available between members. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       }
     ]
   },
@@ -3521,8 +3521,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1407,
+    "updated": "2026-12-08",
+    "words": 1395,
     "faq": [
       {
         "q": "Does ACT 3 support enterprise SSO and tenancy isolation?",
@@ -3546,7 +3546,7 @@
       },
       {
         "q": "What does Enterprise pricing include?",
-        "a": "Enterprise is priced on request and includes high-volume credits, unlimited storage, unlimited commercial use and ten concurrent jobs."
+        "a": "Enterprise is priced on request and includes high-volume credits, unlimited storage and ten concurrent jobs."
       }
     ]
   },
@@ -3560,7 +3560,7 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
+    "updated": "2026-12-08",
     "words": 1552,
     "faq": [
       {
@@ -3585,7 +3585,7 @@
       },
       {
         "q": "What does it cost?",
-        "a": "ACT 3 AI is a metered SaaS subscription — a free plan to try it, paid plans starting at $49/month, and credits consumed per generation with the exact cost shown before you commit. Commercial use starts at the Pro plan."
+        "a": "ACT 3 AI is a metered SaaS subscription — a free plan to try it, paid plans starting at $49/month, and credits consumed per generation with the exact cost shown before you commit. Every plan, including Free, allows commercial use."
       }
     ]
   },
@@ -3677,8 +3677,8 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Automation",
-    "updated": "2026-09-18",
-    "words": 1721,
+    "updated": "2026-12-08",
+    "words": 1706,
     "faq": [
       {
         "q": "How much does it cost to use five AI tools for one video?",
@@ -3694,7 +3694,7 @@
       },
       {
         "q": "Which ACT 3 AI plan includes all AI video models?",
-        "a": "Pro and every plan above it. Free and Creator include Google Veo 3 only. Pro costs $175 a month for 87,500 credits and allows commercial use for audiences up to 100,000."
+        "a": "Pro and every plan above it. Free and Creator include Google Veo 3 only. Pro costs $175 a month for 87,500 credits."
       },
       {
         "q": "Do unused ACT 3 AI credits roll over?",
@@ -3716,8 +3716,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-12-07",
-    "words": 1445,
+    "updated": "2026-12-08",
+    "words": 1440,
     "faq": [
       {
         "q": "What's the main difference between Fliki-style tools and ACT 3 AI?",
@@ -3737,7 +3737,7 @@
       },
       {
         "q": "Can I use it for commercial content?",
-        "a": "Commercial use starts at the Pro plan ($175/month), for audiences up to 100,000. The Organization legally owns all projects, content, and generated assets per the Terms of Service."
+        "a": "Yes. Every plan, including Free, allows commercial use. The Organization legally owns all projects, content, and generated assets per the Terms of Service."
       },
       {
         "q": "Does it export to my existing editor?",
@@ -3755,8 +3755,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-09-15",
-    "words": 1282,
+    "updated": "2026-12-08",
+    "words": 1274,
     "faq": [
       {
         "q": "Do free AI video generators watermark everything?",
@@ -3764,7 +3764,7 @@
       },
       {
         "q": "Can I use free AI video output commercially?",
-        "a": "Usually not, and you should check the specific terms rather than assume. In ACT 3 AI's published plans, commercial use starts at Pro ($175/month) for audiences up to 100,000. Plans also differ in storage, concurrency and model access."
+        "a": "Often not on free tools, so check the specific terms rather than assume. On ACT 3 AI, every plan, including Free, allows commercial use of what you make; plans differ in credits, storage, concurrency and model access."
       },
       {
         "q": "What is the cheapest paid ACT 3 AI plan?",
@@ -3876,8 +3876,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "Assistant_Director_Team",
-    "updated": "2026-10-09",
-    "words": 1284,
+    "updated": "2026-12-08",
+    "words": 1276,
     "faq": [
       {
         "q": "Can I hire someone to turn my script into a video?",
@@ -3901,7 +3901,7 @@
       },
       {
         "q": "Do we own the finished video?",
-        "a": "Your Organization owns the projects, content and generated assets. Confirm your plan tier carries commercial-use rights for how you intend to distribute it."
+        "a": "Your Organization owns the projects, content and generated assets. Every plan, including Free, allows commercial use of them."
       }
     ]
   },
@@ -4110,8 +4110,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-09-15",
-    "words": 1318,
+    "updated": "2026-12-08",
+    "words": 1310,
     "faq": [
       {
         "q": "Is there one tool that includes Veo, Runway, and Flux together?",
@@ -4348,8 +4348,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-10-09",
-    "words": 1602,
+    "updated": "2026-12-08",
+    "words": 1595,
     "faq": [
       {
         "q": "Can you really make a feature-length film with AI?",
@@ -4387,8 +4387,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-09-15",
-    "words": 1489,
+    "updated": "2026-12-08",
+    "words": 1478,
     "faq": [
       {
         "q": "How much does one minute of AI video cost?",
@@ -4465,8 +4465,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1417,
+    "updated": "2026-12-08",
+    "words": 1411,
     "faq": [
       {
         "q": "Is ACT 3 AI a direct Pictory replacement?",
@@ -4504,8 +4504,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1705,
+    "updated": "2026-12-08",
+    "words": 1708,
     "faq": [
       {
         "q": "Can AI really produce a full 22-minute pilot, not just a trailer?",
@@ -4525,7 +4525,7 @@
       },
       {
         "q": "Who owns the pilot I produce?",
-        "a": "Your Organization legally owns all projects, content and generated assets created in it, as stated in the Terms of Service, with ownership transfer available between members. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use."
+        "a": "Your Organization legally owns all projects, content and generated assets created in it, as stated in the Terms of Service, with ownership transfer available between members. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       },
       {
         "q": "What if I have the script but not the capacity to produce it?",
@@ -4625,8 +4625,8 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1557,
+    "updated": "2026-12-08",
+    "words": 1544,
     "faq": [
       {
         "q": "Is 100 videos a month realistic for a small team?",
@@ -4650,7 +4650,7 @@
       },
       {
         "q": "Do we get commercial-use rights?",
-        "a": "Commercial use starts at the Pro plan, for audiences up to 100,000, and Enterprise covers unlimited commercial use. Confirm your plan before running paid media."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       },
       {
         "q": "Where does this approach not fit?",
@@ -4746,8 +4746,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1432,
+    "updated": "2026-12-08",
+    "words": 1413,
     "faq": [
       {
         "q": "How do you calculate ROI on AI video?",
@@ -4763,7 +4763,7 @@
       },
       {
         "q": "Can we use AI-generated video commercially?",
-        "a": "Commercial use starts at the Pro plan on ACT 3 AI, for audiences up to 100,000, and the Organization — your team's workspace — legally owns the projects and assets created within it. Confirm specifics against the Terms of Service for your account."
+        "a": "Yes. Every ACT 3 AI plan, including Free, allows commercial use, and the Organization — your team's workspace — legally owns the projects and assets created within it. Confirm specifics against the Terms of Service for your account."
       },
       {
         "q": "How do we control spend across a team?",
@@ -4902,8 +4902,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Automation",
-    "updated": "2026-09-15",
-    "words": 1399,
+    "updated": "2026-12-08",
+    "words": 1398,
     "faq": [
       {
         "q": "Is ACT 3 AI a replacement for Runway, or does it use it?",
@@ -4923,7 +4923,7 @@
       },
       {
         "q": "What about commercial-use rights?",
-        "a": "Commercial use is a plan-level feature; it starts at Pro for audiences up to 100,000. Confirm your tier before delivering client work."
+        "a": "Every ACT 3 AI plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       },
       {
         "q": "Do we lose creative control by automating the prompts?",
@@ -4941,8 +4941,8 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1874,
+    "updated": "2026-12-08",
+    "words": 1868,
     "faq": [
       {
         "q": "How many training videos can we realistically produce this way?",
@@ -4984,8 +4984,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1640,
+    "updated": "2026-12-08",
+    "words": 1643,
     "faq": [
       {
         "q": "How many videos can a small agency team realistically produce?",
@@ -5001,7 +5001,7 @@
       },
       {
         "q": "Who owns the work we produce for clients?",
-        "a": "The Organization legally owns all projects, content, and generated assets per the Terms of Service, and ownership can be transferred to another member with confirmation from both parties. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use."
+        "a": "The Organization legally owns all projects, content, and generated assets per the Terms of Service, and ownership can be transferred to another member with confirmation from both parties. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       },
       {
         "q": "How do we control spend across many concurrent projects?",
@@ -5062,8 +5062,8 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "Automation",
-    "updated": "2026-09-15",
-    "words": 1669,
+    "updated": "2026-12-08",
+    "words": 1662,
     "faq": [
       {
         "q": "How fast can I actually make a product launch video with AI?",
@@ -5083,7 +5083,7 @@
       },
       {
         "q": "Can I use AI-generated launch video commercially?",
-        "a": "Commercial use starts at the Pro plan, for audiences up to 100,000. Confirm your plan's terms before publishing a paid campaign — Creator is for personal use."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
       },
       {
         "q": "What happens when my CEO wants changes the day before launch?",
@@ -5218,8 +5218,8 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-10-09",
-    "words": 1744,
+    "updated": "2026-12-08",
+    "words": 1739,
     "faq": [
       {
         "q": "How many video ad variants can I realistically test?",
@@ -5296,12 +5296,12 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-09-15",
-    "words": 1377,
+    "updated": "2026-12-08",
+    "words": 1363,
     "faq": [
       {
         "q": "Does ACT 3 offer a white-label AI video platform?",
-        "a": "ACT 3 offers Enterprise licensing, quoted per contract, with unlimited commercial use, unlimited storage and ten concurrent jobs. There is no self-serve white-label SDK available on a public plan."
+        "a": "ACT 3 offers Enterprise licensing, quoted per contract, with unlimited storage and ten concurrent jobs. There is no self-serve white-label SDK available on a public plan."
       },
       {
         "q": "Is there an API?",

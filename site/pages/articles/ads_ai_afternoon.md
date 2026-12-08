@@ -5,7 +5,7 @@ keywords: ["how to make video ads from a script with ai", "AI filmmaking", "AI v
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-08
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ads_ai_afternoon"
 article_target_query: "how to make video ads from a script with ai"
@@ -138,7 +138,7 @@ ACT 3 AI is a subscription with metered credits. Plans start with Free ($0), the
 
 **Can I use the output commercially?**
 
-Commercial use depends on your plan: Pro ($175/month) includes it for audiences up to 100,000, and Enterprise covers unlimited commercial use. Check your plan before shipping paid media.
+Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
 
 ## Try it on your next script
 
