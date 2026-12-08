@@ -12,9 +12,9 @@ description: Official Terms of Service for ACT 3 AI, Inc.
 
 **Effective Date:** July 1, 2025
 
-**Last Updated:** December 4, 2026
+**Last Updated:** December 8, 2026
 
-**What changed:** In this December 4, 2026 update we added what happens to the images and videos of a Free Organization whose members have not signed in for three months (Sections 2.3(d) and 4.6). In the December 3, 2026 update we made clear that after six months on a Free Plan, ACT 3 AI may require a paid Plan to keep generating new assets (Section 4.4). In the November 26, 2026 update we reworded the security of faces, voices and files (Section 13.3(g)), made the AI Credit rules consistent (Sections 4.5, 6.3, 6.4 and 6.6), removed descriptions of features that are not available, fixed broken links and drafting errors, and added more prohibited uses from our AI Providers' policies (Section 5.2). In the November 24, 2026 update we linked our list of the other AI companies whose services make your video, images, voices and text, and say plainly that their terms apply (Section 2.5); we spelled out what you own, what ACT 3 AI keeps and does not promise, and that ACT 3 AI does not indemnify you or your buyers (Sections 9, 15, 16 and 17); we made clear the Service is for making your own films, not for reselling AI generation (Section 5.13); that money spent on a generation that has started is not refunded (Section 6.6); and what happens to your files if ACT 3 AI stops operating (Section 19.13). We also added a numbered list of prohibited content and uses that follows the rules of the AI companies we use, including that a real person's face or voice needs their written consent (Section 5.2), and raised the minimum age to 18 (Section 3.1).
+**What changed:** In this December 8, 2026 update we name one page for current Plans and prices, the Pricing Page in the app (Sections 2.2, 4.1 and 14.2); we made clear that creating extra Organizations to get more free monthly Credits is abuse (Section 6.7); and that the fee refunds in Section 4.8 are the exception to "no cash refunds" (Section 6.6). In the December 4, 2026 update we added what happens to the images and videos of a Free Organization whose members have not signed in for three months (Sections 2.3(d) and 4.6). In the December 3, 2026 update we made clear that after six months on a Free Plan, ACT 3 AI may require a paid Plan to keep generating new assets (Section 4.4). In the November 26, 2026 update we reworded the security of faces, voices and files (Section 13.3(g)), made the AI Credit rules consistent (Sections 4.5, 6.3, 6.4 and 6.6), removed descriptions of features that are not available, fixed broken links and drafting errors, and added more prohibited uses from our AI Providers' policies (Section 5.2). In the November 24, 2026 update we linked our list of the other AI companies whose services make your video, images, voices and text, and say plainly that their terms apply (Section 2.5); we spelled out what you own, what ACT 3 AI keeps and does not promise, and that ACT 3 AI does not indemnify you or your buyers (Sections 9, 15, 16 and 17); we made clear the Service is for making your own films, not for reselling AI generation (Section 5.13); that money spent on a generation that has started is not refunded (Section 6.6); and what happens to your files if ACT 3 AI stops operating (Section 19.13). We also added a numbered list of prohibited content and uses that follows the rules of the AI companies we use, including that a real person's face or voice needs their written consent (Section 5.2), and raised the minimum age to 18 (Section 3.1).
 
 Welcome! Please read these ACT 3 AI, Inc. Terms of Service carefully before accessing or using our Services or Platform.
 
@@ -59,7 +59,7 @@ ACT 3 AI operates and facilitates access to the Platform, which enables Users to
 
 ### 2.2 Subscription Tiers and AI Credits
 
-Access to paid functionality is packaged into subscription plans (Free, Creator, Pro, Advanced Edition and Enterprise). Each plan allocates a monthly pool of AI Credits that meter high-compute tasks—such as script generation, 3-D asset synthesis, and video rendering. When a User initiates a credit-consuming task, the exact cost is disclosed in the interface and deducted from the Organization's active credit balance; unused credits may roll into a capped rollover bank as described in Section 6.4.
+Access to paid functionality is packaged into subscription plans (the Plans shown on the Pricing Page, Section 6.1). Each plan allocates a monthly pool of AI Credits that meter high-compute tasks—such as script generation, 3-D asset synthesis, and video rendering. When a User initiates a credit-consuming task, the exact cost is disclosed in the interface and deducted from the Organization's active credit balance; unused credits may roll into a capped rollover bank as described in Section 6.4.
 
 ### 2.3 Cloud Storage; Your Obligation to Download
 
@@ -171,10 +171,10 @@ By creating an Account, you consent to receive notices and disclosures electroni
 
 **Summary:**  This "Subscriptions" section governs the purchase, renewal, modification, suspension, and termination of all fee-bearing or promotional subscriptions to the Services. The Services are offered on a subscription basis. Each Organization Account selects a plan that grants (i) a monthly allocation of Credits, (ii) defined storage, concurrency and feature limits, and (iii) access for its members under the roles described in this section. Plans renew automatically each Billing Cycle until cancelled. All fees are due in advance, non-refundable except as described in Section 4.8, and subject to the payment terms below.
 
-### 4.1 Plan Structure; Pricing Table
+### 4.1 Plan Structure; Pricing Page
 
 - Plans. The Services are offered on multiple subscription tiers (each, a "Plan") that specify: (i) the periodic fee, (ii) the number of AI Credits allocated per Billing Cycle, (iii) the maximum rollover-credit balance permitted (the "Rollover Bank Cap"), (iv) storage and concurrency limits, (v) support level, and (vi) any other usage or feature restrictions.
-- Incorporation by Reference. The current Plan specifications are set forth in the version-dated pricing schedule located at www.ACT3ai.com/pricing (the "Pricing Table"), which is incorporated by reference and forms part of these Terms. ACT 3 AI may reproduce the same information in an Appendix to these Terms for archival purposes.
+- Incorporation by Reference. The current Plan specifications are set forth on the Pricing Page (Section 6.1), which is incorporated by reference and forms part of these Terms. The page at www.ACT3ai.com/pricing shows a dated copy of the same information; if the two differ, the Pricing Page controls. ACT 3 AI may reproduce the same information in an Appendix to these Terms for archival purposes.
 - Credits. Credits are metering units used by Users to consume resource-intensive features as described in the Documentation. Credits accrue only to the Personal Account or Organization Account and have no monetary or property value.
 
 ### 4.2 Term; Billing Cycle; Auto-Renewal
@@ -436,12 +436,13 @@ Where to Find Current Pricing. All tasks, their Credit costs, and plan-specific 
 | Downtime >24 consecutive hours attributable solely to ACT 3 AI | Yes. Upon written request within 30 days, we will credit an amount equal to the Credits you would have received under the Monthly Allocation for each full 24-hour period of outage. |
 | Any other circumstance | No refunds, except as required by law. |
 
-No cash refunds are provided; remedies are limited to re-crediting your Account.
+No cash refunds are provided, except the fee refunds described in Section 4.8; otherwise, remedies are limited to re-crediting your Account.
 
 ### 6.7 Fair-Use & Throttling
 
 - Protecting the Platform. To ensure stable service for all Users, we may throttle concurrent jobs, bandwidth, or queue position if your Credit consumption is materially higher than similarly situated Organization Accounts.
-- Abuse. Attempts to game, resell, or otherwise abuse Credits—such as using multiple Personal Accounts to circumvent plan limits—are a material breach and may result in forfeiture of Credits, suspension, or termination.
+- Abuse. Attempts to game, resell, or otherwise abuse Credits—such as using multiple Personal Accounts to circumvent plan limits, or creating additional Organizations in order to obtain more free monthly Credits—are a material breach and may result in forfeiture of Credits, suspension, or termination.
+- Free Credits per Person. ACT 3 AI may limit the number of Free Organizations per person that receive free monthly Credits.
 
 ### 6.8 Disputing a Credit Charge
 
@@ -834,7 +835,7 @@ The ACT 3 AI Platform offers a range of features and products, including but not
 
 ### 14.2. Subscription Tiers and Usage Limits
 
-The Platform operates on a subscription-based model with tiered plans (Free, Creator, Pro, Advanced Edition and Enterprise) that provide varying levels of access to features, generation credits, storage quotas, and concurrent job limits, as detailed at https://app.act3ai.com/settings/plans/. Your use of certain features, such as rendering tasks, AI-generated storyboards, or high-resolution video outputs, may consume generation credits or be subject to specific usage limits based on your subscription tier. Exceeding these limits may require upgrading your plan or purchasing additional credits, as described in [Section 7](#7-payment) (Payment). You are responsible for monitoring your usage to avoid service interruptions.
+The Platform operates on a subscription-based model with tiered plans (the Plans shown on the Pricing Page, Section 6.1) that provide varying levels of access to features, generation credits, storage quotas, and concurrent job limits, as detailed at https://app.act3ai.com/settings/plans/. Your use of certain features, such as rendering tasks, AI-generated storyboards, or high-resolution video outputs, may consume generation credits or be subject to specific usage limits based on your subscription tier. Exceeding these limits may require upgrading your plan or purchasing additional credits, as described in [Section 7](#7-payment) (Payment). You are responsible for monitoring your usage to avoid service interruptions.
 
 ### 14.3. AI-Driven Features
 
