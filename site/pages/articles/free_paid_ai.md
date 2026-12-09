@@ -5,7 +5,7 @@ keywords: ["free vs paid ai video generator", "AI filmmaking", "AI video generat
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "free_paid_ai"
 article_target_query: "free vs paid ai video generator"
@@ -52,11 +52,11 @@ ACT 3 AI's published subscription tiers, as an example of how the ladder is usua
 | Plan | Price | Monthly credits | Rollover cap | Key features |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 24,500 | 61,250 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 218,750 | 6 concurrent jobs, all AI video models, 4K upscale |
+| Creator | $49 | 19,600 | 49,000 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 175,000 | 6 concurrent jobs, all AI video models, 4K upscale |
 | Enterprise | Call | High volume | High | 10 concurrent jobs |
 
-Larger Editions start at $395/month with 197,500 credits. One mechanic worth knowing: unused credits roll into a rollover bank up to your plan's cap, so a light month funds a heavy one.
+Larger Editions start at $395/month with 158,000 credits. One mechanic worth knowing: unused credits roll into a rollover bank up to your plan's cap, so a light month funds a heavy one.
 
 That dormancy rule matters more than it looks. If your project sits idle for a season on a free tier, the assets may not be there when you come back.
 
@@ -105,7 +105,7 @@ Often not on free tools, so check the specific terms rather than assume. On ACT 
 
 **What is the cheapest paid ACT 3 AI plan?**
 
-Creator, at $49/month with 24,500 monthly credits and a 61,250-credit rollover bank.
+Creator, at $49/month with 19,600 monthly credits and a 49,000-credit rollover bank.
 
 **Do unused credits carry over?**
 

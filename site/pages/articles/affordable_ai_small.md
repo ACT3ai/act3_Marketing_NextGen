@@ -5,7 +5,7 @@ keywords: ["affordable ai video generator for business", "AI filmmaking", "AI vi
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "affordable_ai_small"
 article_target_query: "affordable ai video generator for business"
@@ -32,8 +32,8 @@ This page lays out real published pricing, the hidden costs to check before you 
 | Plan | Price | Monthly credits | Rollover cap | Fits |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Kick the tires |
-| Creator | $49 | 24,500 | 61,250 | Regular content, 3 concurrent jobs |
-| Pro | $175 | 87,500 | 218,750 | Higher volume, 6 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000 | Regular content, 3 concurrent jobs |
+| Pro | $175 | 70,000 | 175,000 | Higher volume, 6 concurrent jobs |
 | Enterprise | Call | High volume | High | 10 concurrent jobs |
 
 A few details that matter when you're the one signing up:
@@ -79,8 +79,8 @@ The differentiator isn't any single one of those. It's that they're chained. Aut
 A quick way to choose:
 
 - **You want to see output before you spend anything.** Free ($0, 800 credits). Run one scene.
-- **You publish regularly — social, product explainers.** Creator ($49). 24,500 credits, three concurrent jobs, and a 61,250-credit rollover bank so a light month funds a heavy one.
-- **You publish at higher volume — ads, client deliverables, campaigns.** Pro ($175). 87,500 credits, six concurrent jobs.
+- **You publish regularly — social, product explainers.** Creator ($49). 19,600 credits, three concurrent jobs, and a 49,000-credit rollover bank so a light month funds a heavy one.
+- **You publish at higher volume — ads, client deliverables, campaigns.** Pro ($175). 70,000 credits, six concurrent jobs.
 - **You need more volume or concurrency.** Enterprise, priced on request, with ten concurrent jobs.
 
 Two features that protect the budget regardless of tier: a **render queue with cost estimation** showing predicted spend before you approve a job, and a **progress and cancelation panel** with live logs where canceling reclaims credits instantly.
@@ -105,7 +105,7 @@ Yes. Every plan, including Free, allows commercial use of what you make. Plans d
 
 **What happens to credits I don't use?**
 
-They move into a rollover bank, up to your plan's cap: 61,250 credits on Creator and 218,750 on Pro. Credits above the cap are forfeited.
+They move into a rollover bank, up to your plan's cap: 49,000 credits on Creator and 175,000 on Pro. Credits above the cap are forfeited.
 
 **Is there a catch with the Free plan?**
 

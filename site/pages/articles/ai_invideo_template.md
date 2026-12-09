@@ -5,7 +5,7 @@ keywords: ["act3 ai vs invideo", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_invideo_template"
 article_target_query: "act3 ai vs invideo"
@@ -73,7 +73,7 @@ For a deeper walkthrough of that automation layer, see our guide on cutting vide
 
 ## Small-business practicalities
 
-- **Pricing model.** ACT 3 AI is a metered SaaS subscription with credits: a free plan, then paid plans starting at $49/month (Creator, 24,500 credits, 3 concurrent jobs) and $175/month (Pro, 87,500 credits, 6 jobs), with Enterprise on request; every plan allows commercial use. Unused credits roll over up to a per-plan cap.
+- **Pricing model.** ACT 3 AI is a metered SaaS subscription with credits: a free plan, then paid plans starting at $49/month (Creator, 19,600 credits, 3 concurrent jobs) and $175/month (Pro, 70,000 credits, 6 jobs), with Enterprise on request; every plan allows commercial use. Unused credits roll over up to a per-plan cap.
 - **Cost transparency.** Every generate button shows the exact credit cost, with multiple quality options priced side by side, plus quality tiers (Draft, Medium, High, 4K) so you can rough things in cheaply.
 - **Ownership.** Your Organization owns all projects, content, and generated assets.
 - **Delivery.** One-click export at 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagram, plus MP4/MOV and EDL handoff if you finish in Premiere Pro or DaVinci Resolve.

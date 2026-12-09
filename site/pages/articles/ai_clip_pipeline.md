@@ -5,7 +5,7 @@ keywords: ["act3 ai vs runway", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_clip_pipeline"
 article_target_query: "act3 ai vs runway"
@@ -95,8 +95,8 @@ Runway and its peers price by generation. ACT 3 AI is a SaaS subscription with m
 | Plan | Price | Monthly credits |
 | --- | --- | --- |
 | Free | $0 | 800 |
-| Creator | $49 | 24,500 |
-| Pro | $175 | 87,500 |
+| Creator | $49 | 19,600 |
+| Pro | $175 | 70,000 |
 | Enterprise | Contact | High volume, 10 concurrent jobs |
 
 Exact credit cost is displayed before every generation, with quality tiers priced separately, a render queue that shows predicted spend before jobs run, and a cancel that reclaims credits.

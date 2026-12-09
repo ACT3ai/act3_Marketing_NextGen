@@ -5,7 +5,7 @@ keywords: ["ai video generator for universities", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_universities_courses"
 article_target_query: "ai video generator for universities"
@@ -66,7 +66,7 @@ Universities buy differently from agencies. The relevant capabilities:
 
 ## Plans and how to size a deployment
 
-Published pricing: Free ($0, 800 credits), Creator ($49, 24,500 credits, 3 concurrent jobs), Pro ($175, 87,500 credits, 6 concurrent jobs), larger Editions from $395/month, and Enterprise on request — high-volume credits and 10 concurrent jobs. Every plan allows commercial use.
+Published pricing: Free ($0, 800 credits), Creator ($49, 19,600 credits, 3 concurrent jobs), Pro ($175, 70,000 credits, 6 concurrent jobs), larger Editions from $395/month, and Enterprise on request — high-volume credits and 10 concurrent jobs. Every plan allows commercial use.
 
 Practical sizing guidance:
 

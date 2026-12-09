@@ -5,7 +5,7 @@ keywords: ["ai horror movie generator", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_horror_tension"
 article_target_query: "ai horror movie generator"
@@ -102,8 +102,8 @@ ACT 3 is a subscription platform with metered credits. Every generation shows it
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 6 concurrent jobs |
 | Enterprise | Contact | High volume | 10 concurrent jobs |
 
 Your Organization workspace owns the projects, the content, and the generated assets.

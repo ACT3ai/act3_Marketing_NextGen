@@ -5,7 +5,7 @@ keywords: ["best ai video tools for agencies", "AI filmmaking", "AI video genera
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_running_many"
 article_target_query: "best ai video tools for agencies"
@@ -108,11 +108,11 @@ Not AI generation, but the reality of agency post. Any AI tool you adopt has to 
 | Plan | Price | Monthly credits | Concurrency |
 | --- | --- | --- | --- |
 | Free | $0 | 800 | — |
-| Creator | $49 | 24,500 | 3 jobs |
-| Pro | $175 | 87,500 | 6 jobs |
+| Creator | $49 | 19,600 | 3 jobs |
+| Pro | $175 | 70,000 | 6 jobs |
 | Enterprise | Contact | High volume | 10 jobs |
 
-Most agencies need at least Pro for credits and concurrency; larger Editions start at $395/month with 197,500 credits.
+Most agencies need at least Pro for credits and concurrency; larger Editions start at $395/month with 158,000 credits.
 
 ## FAQ
 

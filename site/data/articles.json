@@ -126,7 +126,7 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1347,
     "faq": [
       {
@@ -143,7 +143,7 @@
       },
       {
         "q": "What happens to credits I don't use?",
-        "a": "They move into a rollover bank, up to your plan's cap: 61,250 credits on Creator and 218,750 on Pro. Credits above the cap are forfeited."
+        "a": "They move into a rollover bank, up to your plan's cap: 49,000 credits on Creator and 175,000 on Pro. Credits above the cap are forfeited."
       },
       {
         "q": "Is there a catch with the Free plan?",
@@ -165,7 +165,7 @@
     "searchIntent": "Transactional",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1710,
     "faq": [
       {
@@ -208,8 +208,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1679,
+    "updated": "2026-12-09",
+    "words": 1694,
     "faq": [
       {
         "q": "How much does an AI ad variant cost in 2026?",
@@ -649,7 +649,7 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1535,
     "faq": [
       {
@@ -852,7 +852,7 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "FullLength_Preview",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1508,
     "faq": [
       {
@@ -1125,7 +1125,7 @@
     "searchIntent": "Commercial",
     "contentType": "Listicle",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1482,
     "faq": [
       {
@@ -1203,7 +1203,7 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1480,
     "faq": [
       {
@@ -1320,7 +1320,7 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1397,
     "faq": [
       {
@@ -1402,7 +1402,7 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1230,
     "faq": [
       {
@@ -1562,7 +1562,7 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1988,
     "faq": [
       {
@@ -1605,7 +1605,7 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1323,
     "faq": [
       {
@@ -1644,7 +1644,7 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1498,
     "faq": [
       {
@@ -1722,7 +1722,7 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1347,
     "faq": [
       {
@@ -1765,7 +1765,7 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1300,
     "faq": [
       {
@@ -1847,7 +1847,7 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1384,
     "faq": [
       {
@@ -1890,7 +1890,7 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1521,
     "faq": [
       {
@@ -2015,7 +2015,7 @@
     "searchIntent": "Commercial",
     "contentType": "Listicle",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1498,
     "faq": [
       {
@@ -2054,7 +2054,7 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1457,
     "faq": [
       {
@@ -2097,7 +2097,7 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1410,
     "faq": [
       {
@@ -2214,7 +2214,7 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1480,
     "faq": [
       {
@@ -2335,7 +2335,7 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1315,
     "faq": [
       {
@@ -2577,7 +2577,7 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1524,
     "faq": [
       {
@@ -3010,7 +3010,7 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1415,
     "faq": [
       {
@@ -3205,7 +3205,7 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1670,
     "faq": [
       {
@@ -3248,8 +3248,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-12-08",
-    "words": 1694,
+    "updated": "2026-12-09",
+    "words": 1695,
     "faq": [
       {
         "q": "How much does it cost to run a faceless AI YouTube channel per month in 2026?",
@@ -3273,7 +3273,7 @@
       },
       {
         "q": "Which ACT 3 AI plan fits a weekly faceless channel?",
-        "a": "At 1,097 credits per finished shot, Pro covers about 2 minutes a week and Premiere Edition about 9. A weekly 15-minute episode needs Blockbuster Edition's 975,000 credits."
+        "a": "At 1,097 credits per finished shot, Pro covers about 1.5 minutes a week and Premiere Edition about 7. A weekly 15-minute episode needs Blockbuster Edition's 780,000 credits."
       }
     ]
   },
@@ -3365,7 +3365,7 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1613,
     "faq": [
       {
@@ -3677,8 +3677,8 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1706,
+    "updated": "2026-12-09",
+    "words": 1700,
     "faq": [
       {
         "q": "How much does it cost to use five AI tools for one video?",
@@ -3694,7 +3694,7 @@
       },
       {
         "q": "Which ACT 3 AI plan includes all AI video models?",
-        "a": "Pro and every plan above it. Free and Creator include Google Veo 3 only. Pro costs $175 a month for 87,500 credits."
+        "a": "Pro and every plan above it. Free and Creator include Google Veo 3 only. Pro costs $175 a month for 70,000 credits."
       },
       {
         "q": "Do unused ACT 3 AI credits roll over?",
@@ -3755,7 +3755,7 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1274,
     "faq": [
       {
@@ -3768,7 +3768,7 @@
       },
       {
         "q": "What is the cheapest paid ACT 3 AI plan?",
-        "a": "Creator, at $49/month with 24,500 monthly credits and a 61,250-credit rollover bank."
+        "a": "Creator, at $49/month with 19,600 monthly credits and a 49,000-credit rollover bank."
       },
       {
         "q": "Do unused credits carry over?",
@@ -4387,7 +4387,7 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1478,
     "faq": [
       {
@@ -4465,7 +4465,7 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1411,
     "faq": [
       {
@@ -5296,7 +5296,7 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "words": 1363,
     "faq": [
       {

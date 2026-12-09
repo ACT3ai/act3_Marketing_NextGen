@@ -20,17 +20,17 @@ Everything below is a public page on https://act3ai.com. The articles are evergr
 
 ## Pricing
 
-How much does ACT 3 AI cost? As of 2026-10-26: a Free plan with 800 credits a month (for the first 6 months after sign-up); paid plans from $49 a month (Creator) to $49,000 a month (Iconic Edition), billed monthly in US dollars; Enterprise by contact. Credits pay for AI work, and unused credits roll into a capped rollover bank. Full table: https://act3ai.com/pricing . Current prices: https://app.act3ai.com/settings/plans/
+How much does ACT 3 AI cost? As of 2026-12-09: a Free plan with 800 credits a month (for the first 6 months after sign-up); paid plans from $49 a month (Creator) to $49,000 a month (Iconic Edition), billed monthly in US dollars; Enterprise by contact. Credits pay for AI work, and unused credits roll into a capped rollover bank. Full table: https://act3ai.com/pricing . Current prices: https://app.act3ai.com/settings/plans/
 
 - Free: $0/month, 800 credits/month, 0 credit rollover bank, 50 MB cloud storage
-- Creator: $49/month, 24,500 credits/month, 61,250 credit rollover bank, 50 GB cloud storage
-- Pro: $175/month, 87,500 credits/month, 218,750 credit rollover bank, 740 GB cloud storage
+- Creator: $49/month, 19,600 credits/month, 49,000 credit rollover bank, 50 GB cloud storage
+- Pro: $175/month, 70,000 credits/month, 175,000 credit rollover bank, 740 GB cloud storage
 - Enterprise: contact us (https://act3ai.com/contact)
-- Advanced Edition: $395/month, 197,500 credits/month, 493,750 credit rollover bank, 1.6 TB cloud storage
-- Premiere Edition: $795/month, 397,500 credits/month, 993,750 credit rollover bank, 1.6 TB cloud storage
-- Blockbuster Edition: $1,950/month, 975,000 credits/month, 2,437,500 credit rollover bank, 3.3 TB cloud storage
-- Visionary Edition: $8,900/month, 4,450,000 credits/month, 11,125,000 credit rollover bank, 8.2 TB cloud storage
-- Iconic Edition: $49,000/month, 24,500,000 credits/month, 61,250,000 credit rollover bank, 203.2 TB cloud storage
+- Advanced Edition: $395/month, 158,000 credits/month, 395,000 credit rollover bank, 1.6 TB cloud storage
+- Premiere Edition: $795/month, 318,000 credits/month, 795,000 credit rollover bank, 1.6 TB cloud storage
+- Blockbuster Edition: $1,950/month, 780,000 credits/month, 1,950,000 credit rollover bank, 3.3 TB cloud storage
+- Visionary Edition: $8,900/month, 3,560,000 credits/month, 8,900,000 credit rollover bank, 8.2 TB cloud storage
+- Iconic Edition: $49,000/month, 19,600,000 credits/month, 49,000,000 credit rollover bank, 203.2 TB cloud storage
 
 ## Articles
 

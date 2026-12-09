@@ -5,7 +5,7 @@ keywords: ["stop paying five ai tools for one video", "AI filmmaking", "AI video
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "five_tools_cost"
 article_target_query: "stop paying five ai tools for one video"
@@ -98,11 +98,11 @@ The entry plans:
 | Plan | Price per month | Monthly credits | Rollover bank | AI video models |
 | --- | --- | --- | --- | --- |
 | Free | $0 | 800 | 0 | Google Veo 3 only |
-| Creator | $49 | 24,500 | 61,250 | Google Veo 3 only |
-| Pro | $175 | 87,500 | 218,750 | All models |
-| Advanced Edition | $395 | 197,500 | 493,750 | All models |
+| Creator | $49 | 19,600 | 49,000 | Google Veo 3 only |
+| Pro | $175 | 70,000 | 175,000 | All models |
+| Advanced Edition | $395 | 158,000 | 395,000 | All models |
 
-At $1 = 500 credits, each paid plan's monthly credits match its price: $49 × 500 = 24,500 on Creator, $175 × 500 = 87,500 on Pro. The worked example uses Seedance 2.0 Fast, so it needs Pro or above. On Pro, 87,500 credits covers five videos like it (5 × 15,570 = 77,850), with 9,650 credits left for the rollover bank. Make five and each carries $175 ÷ 5 = $35 of plan: $31.14 spent in credits and $3.86 banked rather than lost.
+At $1 = 500 credits, each paid plan's monthly credits are worth 80% of its price: $49 × 400 = 19,600 on Creator, $175 × 400 = 70,000 on Pro. The worked example uses Seedance 2.0 Fast, so it needs Pro or above. On Pro, 70,000 credits covers four videos like it (4 × 15,570 = 62,280), with 7,720 credits left for the rollover bank. Each video uses 15,570 credits, which is $31.14 at $1 = 500 credits.
 
 Every plan, including Free, allows commercial use of what you make, so pick a plan by credits and models, not rights. Higher tiers are on the [plans page](https://app.act3ai.com/settings/plans/). If you would rather not run the pipeline yourself, the [Assistant Director Team](/level2) can produce the video for you inside ACT 3 AI from your script and notes.
 
@@ -122,7 +122,7 @@ In one worked example, 15,570 credits ($31.14): 15 eight-second shots on Seedanc
 
 **Which ACT 3 AI plan includes all AI video models?**
 
-Pro and every plan above it. Free and Creator include Google Veo 3 only. Pro costs $175 a month for 87,500 credits.
+Pro and every plan above it. Free and Creator include Google Veo 3 only. Pro costs $175 a month for 70,000 credits.
 
 **Do unused ACT 3 AI credits roll over?**
 

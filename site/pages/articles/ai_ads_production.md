@@ -5,7 +5,7 @@ keywords: ["ai ads production cost per variant 2026", "AI filmmaking", "AI video
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_ads_production"
 article_target_query: "ai ads production cost per variant 2026"
@@ -116,12 +116,12 @@ Render 12 variants from a locked base (the hero plus 11) and ship 10, and the Se
 
 **Credits.** $1 buys 500 credits, held in one pool owned by your organization that every project draws from. The 12-rendered, 10-shipped batch against three plans:
 
-| Batch | Credits | Pro: 87,500, $175 | Advanced Edition: 197,500, $395 | Premiere Edition: 397,500, $795 |
+| Batch | Credits | Pro: 70,000, $175 | Advanced Edition: 158,000, $395 | Premiere Edition: 318,000, $795 |
 | --- | --- | --- | --- | --- |
-| Seedance 2.0 Fast 720p | 72,405 | Fits, 15,095 left | Fits | Fits |
-| Veo 3.1 1080p | 220,749 | Short by 133,249 | Short by 23,249 | Fits, 176,751 left |
+| Seedance 2.0 Fast 720p | 72,405 | Short by 2,405 | Fits, 85,595 left | Fits |
+| Veo 3.1 1080p | 220,749 | Short by 150,749 | Short by 62,749 | Fits, 97,251 left |
 
-One Seedance batch a month fits inside Pro; a Veo 3.1 1080p batch fits neither Pro nor Advanced Edition on one month's credits. Unused credits roll into a bank worth 2.5 months of credits (218,750 on Pro), drawn on once the month's credits run out. Rollover credits expire on cancel or downgrade.
+One Seedance batch is 2,405 credits more than a Pro month (banked credits cover it, or Advanced Edition fits it outright); a Veo 3.1 1080p batch fits neither Pro nor Advanced Edition on one month's credits. Unused credits roll into a bank worth 2.5 months of credits (175,000 on Pro), drawn on once the month's credits run out. Rollover credits expire on cancel or downgrade.
 
 The locked-base workflow is built in: first frames, first-frame prompts, video prompts and character sheets with the right outfits are generated shot by shot, and completed shots can be locked against accidental regeneration. To hand over scripts and notes instead, the [Assistant Director Team](/level2) can produce the spots for you inside ACT 3 AI.
 

@@ -5,7 +5,7 @@ keywords: ["enterprise ai video platform pricing", "AI filmmaking", "AI video ge
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_pricing_seats"
 article_target_query: "enterprise ai video platform pricing"
@@ -36,10 +36,10 @@ The two questions procurement always asks after price are **"how do seats work?"
 | Plan | Price | Credits | Rollover | Key entitlements |
 |---|---|---|---|---|
 | Free | $0 | 800/mo | None | Try it out |
-| Creator | $49/mo | 24,500/mo | 61,250 | 3 concurrent jobs |
-| Pro | $175/mo | 87,500/mo | 218,750 | 6 concurrent jobs, 4K upscale |
-| Advanced – Premiere Editions | $395–$795/mo | 197,500–397,500/mo | 2.5 months of credits | Higher-volume teams |
-| Blockbuster – Iconic Editions | $1,950–$49,000/mo | 975,000–24,500,000/mo | 2.5 months of credits | Studio and enterprise volume |
+| Creator | $49/mo | 19,600/mo | 49,000 | 3 concurrent jobs |
+| Pro | $175/mo | 70,000/mo | 175,000 | 6 concurrent jobs, 4K upscale |
+| Advanced – Premiere Editions | $395–$795/mo | 158,000–318,000/mo | 2.5 months of credits | Higher-volume teams |
+| Blockbuster – Iconic Editions | $1,950–$49,000/mo | 780,000–19,600,000/mo | 2.5 months of credits | Studio and enterprise volume |
 | Enterprise | Contact | High volume, custom | High | Unlimited storage, 10 concurrent jobs |
 
 Credits are consumed by resource-intensive actions — AI script and story generation, video shot generation, 3D set rendering, text-to-speech, upscaling, B-roll — and cost is displayed before every action. Planning, structuring, and editing are negligible. Practically, that means an enterprise can put many reviewers and stakeholders into the workspace cheaply and gate only the generation.

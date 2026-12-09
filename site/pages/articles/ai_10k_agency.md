@@ -5,7 +5,7 @@ keywords: ["ai video production cost vs agency", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_10k_agency"
 article_target_query: "ai video production cost vs agency"
@@ -82,11 +82,11 @@ ACT 3 AI is a SaaS subscription with metered usage. Credits are the internal cur
 | Plan | Price | Monthly credits | Rollover cap | Notable |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 24,500 | 61,250 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 218,750 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 175,000 | 6 concurrent jobs |
 | Enterprise | Contact | High volume | High | 10 concurrent jobs |
 
-Larger Editions start at $395/month (Advanced, 197,500 credits) and run to $49,000/month (Iconic, 24,500,000 credits).
+Larger Editions start at $395/month (Advanced, 158,000 credits) and run to $49,000/month (Iconic, 19,600,000 credits).
 
 Cost visibility is built into the workflow rather than arriving on an invoice: the exact credit cost is shown on the generate button before you commit (with separate pricing per quality level), the render queue shows predicted spend so a team can approve or postpone a job on budget grounds, a dashboard gives real-time spend forecasts and budget alerts, and canceling a running job reclaims credits instantly. The Use Credits permission is separate from editing rights, so only designated people can spend.
 

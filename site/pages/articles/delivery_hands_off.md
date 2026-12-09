@@ -5,7 +5,7 @@ keywords: ["automated video production software", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "delivery_hands_off"
 article_target_query: "automated video production software"
@@ -85,8 +85,8 @@ ACT 3 AI is a SaaS subscription with metered usage. Credits are consumed by reso
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 6 concurrent jobs |
 | Enterprise | Contact | High volume | 10 concurrent jobs |
 
 For a marketing team, the practical variable is concurrency, not the sticker price — being able to run six jobs at once is what makes a weekly cadence work.

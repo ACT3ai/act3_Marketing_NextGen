@@ -5,7 +5,7 @@ keywords: ["ai video generator for realtors", "AI filmmaking", "AI video generat
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_realtors_branded"
 article_target_query: "ai video generator for realtors"
@@ -91,8 +91,8 @@ One afternoon, a week of branded listing packages, and a consistent brand across
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 6 concurrent jobs |
 
 Commercial use — which is what promoting listings is — is allowed on every plan, including Free. Credits are consumed by generation, not by planning, so script and structure work is effectively free; every generate button shows its exact credit cost before you commit, and quality tiers are priced separately. Draft the whole package cheaply, finish selectively, and your per-listing cost stays predictable.
 

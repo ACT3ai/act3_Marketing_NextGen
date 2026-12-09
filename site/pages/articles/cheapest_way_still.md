@@ -5,7 +5,7 @@ keywords: ["cheapest way to make cinematic video", "AI filmmaking", "AI video ge
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "cheapest_way_still"
 article_target_query: "cheapest way to make cinematic video"
@@ -89,8 +89,8 @@ Pricing is a subscription plus credits, where credits are spent on generation an
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 6 concurrent jobs |
 
 Two budget levers matter more than the plan you pick:
 

@@ -5,7 +5,7 @@ keywords: ["white label ai video platform", "AI filmmaking", "AI video generatio
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "white_label_ai"
 article_target_query: "white label ai video platform"
@@ -70,8 +70,8 @@ The Organization model is the unit of tenancy: an isolated workspace owning proj
 | Plan | Price | Monthly credits | Rollover cap | Notes |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 24,500 | 61,250 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 218,750 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 175,000 | 6 concurrent jobs |
 | Enterprise | Contact | High volume | High | 10 concurrent jobs |
 
 Enterprise arrangements are quoted per contract. For higher volume without a contract, the Editions start at $395/month (Advanced) and run to $49,000/month (Iconic).
