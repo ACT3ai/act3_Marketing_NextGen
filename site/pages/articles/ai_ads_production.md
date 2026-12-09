@@ -112,7 +112,7 @@ Render 12 variants from a locked base (the hero plus 11) and ship 10, and the Se
 
 **Licence.** Ads are commercial use, and every plan, including Free, allows commercial use of what you make; plans differ in credits, models and concurrent jobs. Plan details are on the [plans page](https://app.act3ai.com/settings/plans/).
 
-**Models.** Free and Creator get Google Veo 3 only. Pro and up add all AI video models, including Seedance 2.0, plus 4K upscale and priority rendering.
+**Models.** Every plan, including Free, can use every video model in the model picker, including Seedance 2.0, and 4K upscale; plans differ in credits, roll-over bank and storage.
 
 **Credits.** $1 buys 500 credits, held in one pool owned by your organization that every project draws from. The 12-rendered, 10-shipped batch against three plans:
 

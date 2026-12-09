@@ -97,12 +97,12 @@ The entry plans:
 
 | Plan | Price per month | Monthly credits | Rollover bank | AI video models |
 | --- | --- | --- | --- | --- |
-| Free | $0 | 800 | 0 | Google Veo 3 only |
-| Creator | $49 | 19,600 | 49,000 | Google Veo 3 only |
+| Free | $0 | 800 | 0 | All video models |
+| Creator | $49 | 19,600 | 49,000 | All video models |
 | Pro | $175 | 70,000 | 175,000 | All models |
 | Advanced Edition | $395 | 158,000 | 395,000 | All models |
 
-At $1 = 500 credits, each paid plan's monthly credits are worth 80% of its price: $49 × 400 = 19,600 on Creator, $175 × 400 = 70,000 on Pro. The worked example uses Seedance 2.0 Fast, so it needs Pro or above. On Pro, 70,000 credits covers four videos like it (4 × 15,570 = 62,280), with 7,720 credits left for the rollover bank. Each video uses 15,570 credits, which is $31.14 at $1 = 500 credits.
+At $1 = 500 credits, each paid plan's monthly credits are worth 80% of its price: $49 × 400 = 19,600 on Creator, $175 × 400 = 70,000 on Pro. The worked example uses Seedance 2.0 Fast, which every plan can use. On Pro, 70,000 credits covers four videos like it (4 × 15,570 = 62,280), with 7,720 credits left for the rollover bank. Each video uses 15,570 credits, which is $31.14 at $1 = 500 credits.
 
 Every plan, including Free, allows commercial use of what you make, so pick a plan by credits and models, not rights. Higher tiers are on the [plans page](https://app.act3ai.com/settings/plans/). If you would rather not run the pipeline yourself, the [Assistant Director Team](/level2) can produce the video for you inside ACT 3 AI from your script and notes.
 
@@ -122,7 +122,7 @@ In one worked example, 15,570 credits ($31.14): 15 eight-second shots on Seedanc
 
 **Which ACT 3 AI plan includes all AI video models?**
 
-Pro and every plan above it. Free and Creator include Google Veo 3 only. Pro costs $175 a month for 70,000 credits.
+Every plan, including Free. Plans differ in credits, roll-over bank and storage, not in models. Pro costs $175 a month for 70,000 credits.
 
 **Do unused ACT 3 AI credits roll over?**
 

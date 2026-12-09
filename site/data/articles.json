@@ -209,7 +209,7 @@
     "contentType": "Guide",
     "keyValue": "Automation",
     "updated": "2026-12-09",
-    "words": 1694,
+    "words": 1696,
     "faq": [
       {
         "q": "How much does an AI ad variant cost in 2026?",
@@ -1480,8 +1480,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
-    "words": 1464,
+    "updated": "2026-12-09",
+    "words": 1465,
     "faq": [
       {
         "q": "How do we stop uncontrolled spending across a big team?",
@@ -2417,8 +2417,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
-    "words": 1509,
+    "updated": "2026-12-09",
+    "words": 1510,
     "faq": [
       {
         "q": "Can AI production software handle a full TV series?",
@@ -3206,7 +3206,7 @@
     "contentType": "Guide",
     "keyValue": "Automation",
     "updated": "2026-12-09",
-    "words": 1670,
+    "words": 1676,
     "faq": [
       {
         "q": "Is it cheaper to lock references or to regenerate video?",
@@ -3249,7 +3249,7 @@
     "contentType": "Guide",
     "keyValue": "General",
     "updated": "2026-12-09",
-    "words": 1695,
+    "words": 1694,
     "faq": [
       {
         "q": "How much does it cost to run a faceless AI YouTube channel per month in 2026?",
@@ -3678,7 +3678,7 @@
     "contentType": "How_To",
     "keyValue": "Automation",
     "updated": "2026-12-09",
-    "words": 1700,
+    "words": 1698,
     "faq": [
       {
         "q": "How much does it cost to use five AI tools for one video?",
@@ -3694,7 +3694,7 @@
       },
       {
         "q": "Which ACT 3 AI plan includes all AI video models?",
-        "a": "Pro and every plan above it. Free and Creator include Google Veo 3 only. Pro costs $175 a month for 70,000 credits."
+        "a": "Every plan, including Free. Plans differ in credits, roll-over bank and storage, not in models. Pro costs $175 a month for 70,000 credits."
       },
       {
         "q": "Do unused ACT 3 AI credits roll over?",
@@ -3756,7 +3756,7 @@
     "contentType": "Comparison",
     "keyValue": "General",
     "updated": "2026-12-09",
-    "words": 1274,
+    "words": 1268,
     "faq": [
       {
         "q": "Do free AI video generators watermark everything?",
