@@ -5,7 +5,7 @@ keywords: ["act3 ai vs veo 3", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_google_system"
 article_target_query: "act3 ai vs veo 3"
@@ -100,8 +100,8 @@ Model access is typically priced per generation. ACT 3 AI is a SaaS subscription
 | Plan | Price | Monthly credits |
 | --- | --- | --- |
 | Free | $0 | 800 |
-| Creator | $49 | 24,500 |
-| Pro | $175 | 87,500 |
+| Creator | $49 | 19,600 |
+| Pro | $175 | 70,000 |
 | Enterprise | Contact | High volume, 10 concurrent jobs |
 
 Every generate action shows its exact credit cost before you commit, with quality levels priced separately (draft through 4K), a render queue showing predicted spend, and a cancel that reclaims credits instantly.

@@ -5,7 +5,7 @@ keywords: ["cost to run a faceless ai youtube channel 2026", "AI filmmaking", "A
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "cost_run_faceless"
 article_target_query: "cost to run a faceless ai youtube channel 2026"
@@ -110,12 +110,12 @@ Plans against the lean rate of 1,097 credits per finished shot, before voice and
 
 | Plan | Price | Monthly credits | Lean shots | Weekly episode that fits |
 | --- | --- | --- | --- | --- |
-| Pro | $175 | 87,500 | 79 | About 20 shots, roughly 2 minutes |
-| Advanced Edition | $395 | 197,500 | 180 | 45 shots, about 4.5 minutes |
-| Premiere Edition | $795 | 397,500 | 362 | About 90 shots, roughly 9 minutes |
-| Blockbuster Edition | $1,950 | 975,000 | 888 | 15 minutes lean, 303,800 credits spare |
+| Pro | $175 | 70,000 | 63 | About 15 shots, roughly 1.5 minutes |
+| Advanced Edition | $395 | 158,000 | 144 | 36 shots, about 3.5 minutes |
+| Premiere Edition | $795 | 318,000 | 289 | About 72 shots, roughly 7 minutes |
+| Blockbuster Edition | $1,950 | 780,000 | 711 | 15 minutes lean, 108,800 credits spare |
 
-Plainly: no plan below Blockbuster Edition covers a weekly 15-minute channel with every shot generated. At typical habits the month is 966,400 credits, which fits inside Blockbuster's 975,000 with only 8,600 to spare. A lean month on Blockbuster banks 303,800 credits toward heavier months. Fix the habits before buying a bigger plan, or match a smaller plan to shorter episodes.
+Plainly: no plan below Blockbuster Edition covers a weekly 15-minute channel with every shot generated. At typical habits the month is 966,400 credits, 186,400 more than Blockbuster's 780,000, so heavier months draw on banked credits. A lean month on Blockbuster banks 108,800 credits toward them. Fix the habits before buying a bigger plan, or match a smaller plan to shorter episodes.
 
 **Commercial use.** A monetised channel is commercial, and every plan, including Free, allows commercial use of what you make. Creator includes Google Veo 3 only, so the Seedance rates above need Pro or higher. Check plan details on the [plans page](https://app.act3ai.com/settings/plans/).
 
@@ -145,7 +145,7 @@ Yes. Every plan, including Free and Creator, allows commercial use of what you m
 
 **Which ACT 3 AI plan fits a weekly faceless channel?**
 
-At 1,097 credits per finished shot, Pro covers about 2 minutes a week and Premiere Edition about 9. A weekly 15-minute episode needs Blockbuster Edition's 975,000 credits.
+At 1,097 credits per finished shot, Pro covers about 1.5 minutes a week and Premiere Edition about 7. A weekly 15-minute episode needs Blockbuster Edition's 780,000 credits.
 
 ## The test worth running
 

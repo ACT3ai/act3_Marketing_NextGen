@@ -5,7 +5,7 @@ keywords: ["ai music video generator", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_music_cuts"
 article_target_query: "ai music video generator"
@@ -92,8 +92,8 @@ Plan your aspect ratios before you compose shots: 16:9 for YouTube, 9:16 for Tik
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 6 concurrent jobs |
 | Enterprise | Contact | High volume | 10 concurrent jobs |
 
 Every generation displays its exact credit cost before you commit. Your Organization owns all projects, content, and generated assets; every plan, including Free, allows commercial use.

@@ -5,7 +5,7 @@ keywords: ["ai video generator for restaurants", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_restaurants_local"
 article_target_query: "ai video generator for restaurants"
@@ -87,8 +87,8 @@ That is a month of content in two sittings, which is the only cadence a restaura
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 6 concurrent jobs |
 
 Two things to know before you budget. First, **every plan, including Free, allows commercial use** of what you make — plans differ in credits, storage and concurrent jobs, so budget by how much you produce. Second, credits are consumed by generation, not by planning: writing, structuring, and storyboarding are negligible, and every generate button shows its exact credit cost before you commit, with quality tiers priced separately. Draft your whole piece cheaply, spend on the finish.
 

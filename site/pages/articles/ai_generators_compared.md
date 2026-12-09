@@ -5,7 +5,7 @@ keywords: ["best ai video generator for marketing", "AI filmmaking", "AI video g
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_generators_compared"
 article_target_query: "best ai video generator for marketing"
@@ -117,8 +117,8 @@ ACT 3 AI is a SaaS subscription with metered credits — consumed by script gene
 | Plan | Price | Monthly credits | Notable |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 6 concurrent jobs |
 | Enterprise | Contact | High volume | 10 concurrent jobs |
 
 For a marketing team the practical gate is job concurrency — every plan allows commercial use, and running six renders at once is what makes a weekly cadence viable.

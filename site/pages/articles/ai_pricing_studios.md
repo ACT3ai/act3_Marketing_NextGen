@@ -5,7 +5,7 @@ keywords: ["ai film production pricing", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_pricing_studios"
 article_target_query: "ai film production pricing"
@@ -42,10 +42,10 @@ The consequence for budgeting: your fixed cost is predictable, and your variable
 | Plan | Price | Monthly credits | Rollover cap | Notable |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 24,500 | 61,250 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 218,750 | 6 concurrent jobs |
-| Advanced Edition | $395 | 197,500 | 493,750 | Higher-volume teams |
-| Premiere to Iconic Editions | $795–$49,000 | 397,500–24,500,000 | 2.5 months of credits | Studios, agencies, film schools |
+| Creator | $49 | 19,600 | 49,000 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 175,000 | 6 concurrent jobs |
+| Advanced Edition | $395 | 158,000 | 395,000 | Higher-volume teams |
+| Premiere to Iconic Editions | $795–$49,000 | 318,000–19,600,000 | 2.5 months of credits | Studios, agencies, film schools |
 | Enterprise | Custom (CALL) | High volume | High | 10 concurrent jobs |
 
 One rule worth knowing before you plan a rollout: Free is for trying the product, with 800 credits a month and no rollover, so a funded production should start on a paid plan.

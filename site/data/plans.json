@@ -1,7 +1,7 @@
 {
   "source": "https://api.act3ai.com/plans",
   "plansPage": "https://app.act3ai.com/settings/plans/",
-  "asOf": "2026-10-26",
+  "asOf": "2026-12-09",
   "plans": [
     {
       "name": "Free",
@@ -20,24 +20,24 @@
       "order": 3,
       "priceUsd": 49,
       "period": "month",
-      "creditsPerMonth": 24500,
-      "rolloverBankCredits": 61250,
+      "creditsPerMonth": 19600,
+      "rolloverBankCredits": 49000,
       "storage": "50 GB",
       "firstMonthsOnly": null,
       "contactUs": false,
-      "description": "24,500 credits / month *** 61,250 credit rollover bank *** Cloud Storage 50 GB*"
+      "description": "19,600 credits / month *** 49,000 credit rollover bank *** Cloud Storage 50 GB*"
     },
     {
       "name": "Pro",
       "order": 4,
       "priceUsd": 175,
       "period": "month",
-      "creditsPerMonth": 87500,
-      "rolloverBankCredits": 218750,
+      "creditsPerMonth": 70000,
+      "rolloverBankCredits": 175000,
       "storage": "740 GB",
       "firstMonthsOnly": null,
       "contactUs": false,
-      "description": "87,500 credits / month *** 218,750 credit rollover bank *** Cloud Storage 740 GB* *** All AI Video Models *** AI Generative with Blender *** 3D Sets with Blender *** 4k (Upscale) *** Priority Rendering *** Unlimited Digital Actors"
+      "description": "70,000 credits / month *** 175,000 credit rollover bank *** Cloud Storage 740 GB* *** AI Generative with Blender *** 3D Sets with Blender *** 4k (Upscale) *** Unlimited Digital Actors"
     },
     {
       "name": "Enterprise",
@@ -56,60 +56,60 @@
       "order": 6,
       "priceUsd": 395,
       "period": "month",
-      "creditsPerMonth": 197500,
-      "rolloverBankCredits": 493750,
+      "creditsPerMonth": 158000,
+      "rolloverBankCredits": 395000,
       "storage": "1.6 TB",
       "firstMonthsOnly": null,
       "contactUs": false,
-      "description": "197,500 credits / month *** 493,750 credit rollover bank *** Cloud Storage 1.6 TB*"
+      "description": "158,000 credits / month *** 395,000 credit rollover bank *** Cloud Storage 1.6 TB*"
     },
     {
       "name": "Premiere Edition",
       "order": 7,
       "priceUsd": 795,
       "period": "month",
-      "creditsPerMonth": 397500,
-      "rolloverBankCredits": 993750,
+      "creditsPerMonth": 318000,
+      "rolloverBankCredits": 795000,
       "storage": "1.6 TB",
       "firstMonthsOnly": null,
       "contactUs": false,
-      "description": "397,500 credits / month *** 993,750 credit rollover bank *** Cloud Storage 1.6 TB*"
+      "description": "318,000 credits / month *** 795,000 credit rollover bank *** Cloud Storage 1.6 TB*"
     },
     {
       "name": "Blockbuster Edition",
       "order": 8,
       "priceUsd": 1950,
       "period": "month",
-      "creditsPerMonth": 975000,
-      "rolloverBankCredits": 2437500,
+      "creditsPerMonth": 780000,
+      "rolloverBankCredits": 1950000,
       "storage": "3.3 TB",
       "firstMonthsOnly": null,
       "contactUs": false,
-      "description": "975,000 credits / month *** 2,437,500 credit rollover bank *** Cloud Storage 3.3 TB*"
+      "description": "780,000 credits / month *** 1,950,000 credit rollover bank *** Cloud Storage 3.3 TB*"
     },
     {
       "name": "Visionary Edition",
       "order": 9,
       "priceUsd": 8900,
       "period": "month",
-      "creditsPerMonth": 4450000,
-      "rolloverBankCredits": 11125000,
+      "creditsPerMonth": 3560000,
+      "rolloverBankCredits": 8900000,
       "storage": "8.2 TB",
       "firstMonthsOnly": null,
       "contactUs": false,
-      "description": "4,450,000 credits / month *** 11,125,000 credit rollover bank *** Cloud Storage 8.2 TB*"
+      "description": "3,560,000 credits / month *** 8,900,000 credit rollover bank *** Cloud Storage 8.2 TB*"
     },
     {
       "name": "Iconic Edition",
       "order": 10,
       "priceUsd": 49000,
       "period": "month",
-      "creditsPerMonth": 24500000,
-      "rolloverBankCredits": 61250000,
+      "creditsPerMonth": 19600000,
+      "rolloverBankCredits": 49000000,
       "storage": "203.2 TB",
       "firstMonthsOnly": null,
       "contactUs": false,
-      "description": "24,500,000 credits / month *** 61,250,000 credit rollover bank *** Cloud Storage 208 TB*"
+      "description": "19,600,000 credits / month *** 49,000,000 credit rollover bank *** Cloud Storage 208 TB*"
     }
   ]
 }

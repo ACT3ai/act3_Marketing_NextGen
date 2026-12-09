@@ -5,7 +5,7 @@ keywords: ["ai video generator for social media agencies", "AI filmmaking", "AI 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_social_reels"
 article_target_query: "ai video generator for social media agencies"
@@ -78,9 +78,9 @@ Volume is only half the agency problem; the other half is separation.
 | Plan | Price | Monthly credits | Rollover cap | Concurrent jobs |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | — |
-| Creator | $49 | 24,500 | 61,250 | 3 |
-| Pro | $175 | 87,500 | 218,750 | 6 |
-| Editions | from $395 | 197,500+ | 2.5 months of credits | — |
+| Creator | $49 | 19,600 | 49,000 | 3 |
+| Pro | $175 | 70,000 | 175,000 | 6 |
+| Editions | from $395 | 158,000+ | 2.5 months of credits | — |
 | Enterprise | Custom | High volume | High | 10 |
 
 Agency notes: every plan allows commercial use; concurrency is throughput, so size on jobs as much as on credits; planning and scripting consume negligible credits while generation does not, so draft everything at the cheapest tier and finish selectively; and rollover smooths the lumpy month where three clients launch at once.

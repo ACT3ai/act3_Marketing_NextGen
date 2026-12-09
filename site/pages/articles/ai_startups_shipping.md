@@ -5,7 +5,7 @@ keywords: ["ai video generator for startups", "AI filmmaking", "AI video generat
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_startups_shipping"
 article_target_query: "ai video generator for startups"
@@ -81,9 +81,9 @@ Two batch days a month produces a weekly cadence with room for one reactive vide
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | 3 concurrent jobs |
-| Pro | $175 | 87,500 | 6 concurrent jobs |
-| Editions | from $395 | 197,500+ | Higher-volume teams |
+| Creator | $49 | 19,600 | 3 concurrent jobs |
+| Pro | $175 | 70,000 | 6 concurrent jobs |
+| Editions | from $395 | 158,000+ | Higher-volume teams |
 
 Startup-specific budgeting notes:
 
