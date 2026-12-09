@@ -117,7 +117,7 @@ Plans against the lean rate of 1,097 credits per finished shot, before voice and
 
 Plainly: no plan below Blockbuster Edition covers a weekly 15-minute channel with every shot generated. At typical habits the month is 966,400 credits, 186,400 more than Blockbuster's 780,000, so heavier months draw on banked credits. A lean month on Blockbuster banks 108,800 credits toward them. Fix the habits before buying a bigger plan, or match a smaller plan to shorter episodes.
 
-**Commercial use.** A monetised channel is commercial, and every plan, including Free, allows commercial use of what you make. Creator includes Google Veo 3 only, so the Seedance rates above need Pro or higher. Check plan details on the [plans page](https://app.act3ai.com/settings/plans/).
+**Commercial use.** A monetised channel is commercial, and every plan, including Free, allows commercial use of what you make. Every plan can use Seedance and the other video models; plans differ in credits. Check plan details on the [plans page](https://app.act3ai.com/settings/plans/).
 
 If you would rather not produce every episode yourself, the [Assistant Director Team](/level2) can produce it inside ACT 3 AI from your script and notes.
 

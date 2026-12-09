@@ -53,7 +53,7 @@ ACT 3 AI's published subscription tiers, as an example of how the ladder is usua
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
 | Creator | $49 | 19,600 | 49,000 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 175,000 | 6 concurrent jobs, all AI video models, 4K upscale |
+| Pro | $175 | 70,000 | 175,000 | 6 concurrent jobs |
 | Enterprise | Call | High volume | High | 10 concurrent jobs |
 
 Larger Editions start at $395/month with 158,000 credits. One mechanic worth knowing: unused credits roll into a rollover bank up to your plan's cap, so a light month funds a heavy one.

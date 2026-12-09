@@ -5,7 +5,7 @@ keywords: ["ai video for large marketing teams", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-09
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_large_sprints"
 article_target_query: "ai video for large marketing teams"
@@ -78,7 +78,7 @@ Credits are the billing unit, and the platform surfaces cost at the point of dec
 - A GPU-minute billing dashboard gives real-time spend forecasts and budget alerts.
 - The progress panel lets you cancel a running job and reclaim credits instantly.
 - Unused credits roll into a Rollover Bank up to a per-plan cap, used after the monthly allocation is exhausted.
-- Concurrency scales by plan: 3 jobs on Creator, 6 on Pro and 10 on Enterprise. 4K upscaling starts at Pro.
+- Concurrency scales by plan: 3 jobs on Creator, 6 on Pro and 10 on Enterprise. 4K upscaling is on every plan.
 
 ## Enterprise plumbing your IT team will ask about
 
