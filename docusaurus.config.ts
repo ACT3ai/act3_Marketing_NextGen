@@ -318,7 +318,12 @@ const config: Config = {
   // from the landing URL and adds them to every link to app.act3ai.com so the app can credit the
   // sign-up. Inert when nothing is stored. Header comment of site/static/js/wtc_attrib.js has the rules;
   // the static step guides load the same file with their own <script> tag.
-  scripts: [{ src: "/js/wtc_attrib.js", defer: true }],
+  // Google Analytics through Google Tag Manager (2026-12-10). Skipped entirely under Do Not Track /
+  // Global Privacy Control; rules in the header of site/static/js/ga.js.
+  scripts: [
+    { src: "/js/wtc_attrib.js", defer: true },
+    { src: "/js/ga.js", defer: true },
+  ],
 
   headTags: [
     // ---- Fonts: one preconnect pair and one stylesheet for the whole site ----
