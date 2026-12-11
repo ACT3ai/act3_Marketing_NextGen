@@ -5,7 +5,7 @@ keywords: ["batch generate ai videos from script", "AI filmmaking", "AI video ge
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "batch_produce_automation"
 article_target_query: "batch generate ai videos from script"
@@ -86,7 +86,7 @@ ACT 3 AI is built around exactly this pipeline, and its defining strength is tha
 
 **Auto character sheets with the right outfits.** Characters carry appearance, personality, voice, and wardrobe variants per scene ("Evening Party," "Working in Office"). Per-character LoRA training keeps a face identical across dozens of renders — the thing that makes a batch of 200 shots look like one film instead of 200 experiments.
 
-**Batch execution.** Background job queueing keeps the UI responsive while high-volume renders run on dedicated GPU nodes. Multi-model routing selects a suitable engine per shot across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1. A render queue shows predicted spend so you approve or postpone by budget. A progress panel gives live logs, percent complete, and a cancel button that reclaims credits instantly. Tagging enables bulk operations — render everything tagged at once.
+**Batch execution.** Background job queueing keeps the UI responsive while high-volume renders run on dedicated GPU nodes. Multi-model routing selects a suitable engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni. A render queue shows predicted spend so you approve or postpone by budget. A progress panel gives live logs, percent complete, and a cancel button that reclaims credits instantly. Tagging enables bulk operations — render everything tagged at once.
 
 **Assembly and delivery.** Approved shots are stitched with transitions and audio into a production-ready cut. Built-in TTS generates dialogue and drives lip-sync duration. Export covers FDX, PDF, EDL, MP4/MOV and project archives, with one-click social formats at 16:9, 9:16, and 1:1.
 
@@ -112,7 +112,7 @@ The loop that matters is 6 → 7. Batch production is only fast if a note costs 
 
 **Can I generate a whole script's worth of shots in one action?**
 
-That is the point of a batch pipeline: structure the script into shots, then run the batch as queued background jobs. Throughput is governed by job concurrency, which scales with your plan.
+That is the point of a batch pipeline: structure the script into shots, then run the batch as queued background jobs. Throughput is governed by how many jobs you queue and the credits you have.
 
 **Do I still write prompts?**
 

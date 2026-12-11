@@ -5,7 +5,7 @@ keywords: ["ai documentary maker from script", "AI filmmaking", "AI video genera
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_documentary_narrated"
 article_target_query: "ai documentary maker from script"
@@ -101,9 +101,9 @@ Teams work in one shared Organization workspace with role-based permissions — 
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 19,600 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 6 concurrent jobs |
-| Enterprise | Contact | High volume | 10 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000-credit rollover bank, 50 GB storage |
+| Pro | $175 | 70,000 | 175,000-credit rollover bank, 740 GB storage |
+| Enterprise | Contact | High volume | Unlimited storage |
 
 Every generation shows its exact credit cost before you commit, and a render queue displays predicted spend so a long film's budget stays visible.
 

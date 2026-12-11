@@ -5,7 +5,7 @@ keywords: ["produce 100 marketing videos a month with ai", "AI filmmaking", "AI 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "produce_month_ai"
 article_target_query: "produce 100 marketing videos a month with ai"
@@ -94,11 +94,11 @@ You keep the decisions that matter — shot type, camera direction and height, l
 ## Step 4: Render concurrently and control spend
 
 * Jobs queue asynchronously on dedicated GPU nodes; the interface stays responsive while high-volume renders run.
-* **Concurrency scales with plan tier** — this is the lever that converts your monthly volume into wall-clock time. Creator supports 3 concurrent jobs, Pro 6, Enterprise 10.
+* **Queue in bulk** — every plan can run every model and queue jobs in parallel; monthly credits are the lever that sizes your volume.
 * Every generation shows its exact credit cost before you commit, and the render queue displays predicted spend, so a team lead can approve or postpone based on budget.
 * Unused credits roll into a rollover bank up to a per-plan cap, which absorbs uneven month-to-month volume.
 
-For a 100-video program, budget planning is straightforward: estimate credits per video from a pilot batch, multiply, and pick the tier whose monthly credits and concurrency match. ACT 3 AI plans run Free ($0), Creator ($49), Pro ($175, 6 concurrent jobs), larger Editions from $395, and Enterprise (custom, 10 jobs). Every plan allows commercial use.
+For a 100-video program, budget planning is straightforward: estimate credits per video from a pilot batch, multiply, and pick the tier whose monthly credits match. ACT 3 AI plans run Free ($0), Creator ($49, 19,600 credits), Pro ($175, 70,000 credits), larger Editions from $395, and Enterprise (custom). Every plan allows commercial use.
 
 ## Step 5: Review in batches, on timelines
 
@@ -137,7 +137,7 @@ It is realistic when per-shot human work is automated and brand records are reus
 
 **What actually limits throughput?**
 
-Two things: render concurrency (a plan-tier setting) and reviewer capacity (a process problem you solve with batch review, tagging, and lock-down controls). Generation speed itself is rarely the constraint.
+Two things: monthly credits (a plan-tier setting) and reviewer capacity (a process problem you solve with batch review, tagging, and lock-down controls). Generation speed itself is rarely the constraint.
 
 **How do we keep brand consistency across 100 videos?**
 
@@ -153,7 +153,7 @@ Yes — export 16:9, 9:16, and 1:1 from the same production, plus captions and d
 
 **Do we get commercial-use rights?**
 
-Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **Where does this approach not fit?**
 

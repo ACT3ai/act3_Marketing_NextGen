@@ -5,7 +5,7 @@ keywords: ["ai tv show production platform", "AI filmmaking", "AI video generati
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_show_seasons"
 article_target_query: "ai tv show production platform"
@@ -94,14 +94,14 @@ Approved shots stitch into scenes and episodes automatically with transitions an
 1. **Series bible** — create the show, seasons, and episode slots; define style, cast, and standing sets once.
 2. **Episode breakdown** — import or expand each script; auto-generate scene and shot lists to target runtime.
 3. **Sprints** — work in 2–3 hour sprints; the platform is designed around real runtime sessions, not one-off prompts.
-4. **Generation** — mass-automate shots; multi-model routing across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, Wan 2.1.
+4. **Generation** — mass-automate shots; multi-model routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni.
 5. **Review** — screen the full episode on a unified timeline with the team.
 6. **Iterate** — apply notes structurally and rebuild; lock approved scenes as you converge.
 7. **Deliver** — assemble the episode, render masters, export to post.
 
 ## Commercial model
 
-ACT 3 is a SaaS subscription with credit-metered generation. Plans scale by monthly credits, concurrent jobs, storage and model access, from a free plan through Creator ($49) and Pro ($175), larger Editions starting at $395/month, and Enterprise pricing on request with high-volume credits and ten concurrent jobs. Every generation shows its credit cost before you commit, and the render queue shows predicted spend so producers can approve or postpone.
+ACT 3 is a SaaS subscription with credit-metered generation. Plans scale by monthly credits, rollover bank and storage (every plan gets every model), from a free plan through Creator ($49) and Pro ($175), larger Editions starting at $395/month, and Enterprise pricing on request with high-volume credits and unlimited storage. Every generation shows its credit cost before you commit, and the render queue shows predicted spend so producers can approve or postpone.
 
 **Want production help, not just software?** The optional ACT 3 Assistant Director Team package puts our team on your show — you provide the script and the feedback, and we make the episodes happen, for part or all of the production.
 

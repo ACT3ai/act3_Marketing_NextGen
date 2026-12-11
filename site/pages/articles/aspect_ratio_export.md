@@ -5,7 +5,7 @@ keywords: ["ai video multi platform export", "AI filmmaking", "AI video generati
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "aspect_ratio_export"
 article_target_query: "ai video multi platform export"
@@ -95,7 +95,7 @@ No — the difference is that framing lives as cinematography metadata on each s
 
 **What file formats can I get out?**
 
-The import/export bridge supports MP4/MOV, EDL, FDX, PDF, and proprietary project archives. Cloud rendering produces 4K ProRes masters per shot, scene, episode, and season; 4K upscaling is available from the Pro plan.
+The import/export bridge supports MP4/MOV, EDL, FDX, PDF, and proprietary project archives. Cloud rendering produces 4K ProRes masters per shot, scene, episode, and season; 4K upscaling is available on every plan (72 credits per second of shot).
 
 **Can I finish in Premiere or DaVinci Resolve?**
 

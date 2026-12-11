@@ -5,7 +5,7 @@ keywords: ["how to make video ads from a script with ai", "AI filmmaking", "AI v
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ads_ai_afternoon"
 article_target_query: "how to make video ads from a script with ai"
@@ -78,7 +78,7 @@ You keep control where control matters. Shot type, camera direction, lens, movem
 
 ## Step 4: Render in parallel and review as a cut
 
-Queue the shots and let them run concurrently — plan tiers differ in how many jobs run at once, and every job shows its credit cost before you commit, so there are no billing surprises mid-afternoon.
+Queue the shots and let them run in parallel on every plan; every job shows its credit cost before you commit, so there are no billing surprises mid-afternoon.
 
 Then review as a **cut**, not as clips. Play the assembled ad end to end on the timeline. Ads fail on rhythm far more often than on any individual frame: the hook lands a beat late, the product shot is a half-second short, the CTA feels rushed. You cannot see that in a thumbnail grid.
 
@@ -138,7 +138,7 @@ ACT 3 AI is a subscription with metered credits. Plans start with Free ($0), the
 
 **Can I use the output commercially?**
 
-Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 ## Try it on your next script
 

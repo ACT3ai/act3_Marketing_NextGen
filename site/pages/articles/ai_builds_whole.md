@@ -5,7 +5,7 @@ keywords: ["best ai movie generator", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_builds_whole"
 article_target_query: "best ai movie generator"
@@ -74,7 +74,7 @@ You are not shut out of it — an AI prompt editing panel lets you read and edit
 
 ### Mass generation across the whole runtime
 
-Shots are queued in bulk against multiple engines — Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, Wan 2.1 — with routing that picks a suitable engine per shot and background job queueing that keeps the interface responsive while high volumes render. Tagging lets you fire off batch operations like "render every shot in this set." Then approved shots are automatically assembled into scenes and episodes with transitions and audio.
+Shots are queued in bulk against multiple engines — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — with routing that picks a suitable engine per shot and background job queueing that keeps the interface responsive while high volumes render. Tagging lets you fire off batch operations like "render every shot in this set." Then approved shots are automatically assembled into scenes and episodes with transitions and audio.
 
 The result is the headline claim: **import a script and build a three-hour movie in about three hours.**
 

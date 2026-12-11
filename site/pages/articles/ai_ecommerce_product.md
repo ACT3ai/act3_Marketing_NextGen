@@ -5,7 +5,7 @@ keywords: ["ai video generator for ecommerce", "AI filmmaking", "AI video genera
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_ecommerce_product"
 article_target_query: "ai video generator for ecommerce"
@@ -70,7 +70,7 @@ That distinction is the whole argument. A tool that generates a beautiful clip s
 - **Rough copy in, structured script out.** Import or paste product copy, an article, or a document; AI expansion turns it into a structured piece with beats, scenes, and shots.
 - **Automatic shot planning.** A beat-to-scene-to-shot planner auto-computes the shot list and embeds cinematography metadata — camera, lens, movement, framing — using a canonical grammar of 22 shot types with keyframed camera curves.
 - **Automatic prompt assembly.** A composed prompt per shot bundles narrative, style, camera, lighting, audio, and motion. Nobody on your team writes prompts by hand.
-- **Multi-model routing.** The platform selects an appropriate generative engine per shot across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, choosing for quality constraints and cost rather than locking you to one vendor.
+- **Multi-model routing.** The platform selects an appropriate generative engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, choosing for quality constraints and cost rather than locking you to one vendor.
 - **Your product imagery as a set.** Sets can be 2D images you upload, with ground-plane alignment tools so composed elements sit correctly in the frame.
 - **Style presets and brand consistency.** Four built-in visual styles — Cinematic Realism, 3D Animated, Cartoon 2D, Anime — mapped to prompt templates, with every parameter override-able, plus uploadable style images to act as a visual mood board so a campaign holds together.
 - **Built-in narration.** Text-to-speech generates the voiceover from the script and embeds it in the timeline.
@@ -78,7 +78,7 @@ That distinction is the whole argument. A tool that generates a beautiful clip s
 - **One-click regeneration.** Review a shot, request a change to lighting, pacing, or mood, and regenerate — the mechanism that makes variant production cheap.
 - **Multi-platform export.** 16:9 for YouTube, 9:16 for TikTok and Reels, 1:1 for Instagram, with automated captioning and multi-lingual dubbing for international storefronts.
 
-On spend: plans run from a $0 Free plan (800 credits) through Creator at $49 with three concurrent jobs, and Pro at $175 with six concurrent jobs; Enterprise is quoted for ten concurrent jobs. Every plan allows commercial use. Every generation action shows its exact credit cost before you commit, and the render queue displays predicted spend — which is how you keep a per-SKU cost target. Three-stage content moderation scans prompts, scripts, and finished outputs, which matters when a catalogue team is generating at volume.
+On spend: plans run from a $0 Free plan (800 credits) through Creator at $49 (19,600 credits) and Pro at $175 (70,000 credits), with larger Editions from $395 and Enterprise quoted individually. Every plan allows commercial use. Every generation action shows its exact credit cost before you commit, and the render queue displays predicted spend — which is how you keep a per-SKU cost target. Three-stage content moderation scans prompts, scripts, and finished outputs, which matters when a catalogue team is generating at volume.
 
 **When something simpler is right:** if you want your five product photos in a preset motion template with music, a slideshow app is faster and cheaper. ACT 3 AI is the right choice when you want scripted, directed, branded video, produced at catalogue scale, from one pipeline.
 
@@ -123,5 +123,5 @@ Generate at draft quality while iterating and finish at high quality only on app
 
 ## Start with one SKU
 
-Take a single product, paste its copy in, and produce the ad before you commit to anything. Start free on ACT 3 AI, then step up to Pro when you are ready to run the catalogue with six concurrent jobs.
+Take a single product, paste its copy in, and produce the ad before you commit to anything. Start free on ACT 3 AI, then step up to Pro (70,000 credits a month) when you are ready to run the catalogue.
 

@@ -5,7 +5,7 @@ keywords: ["get my screenplay produced with ai", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "get_screenplay_produced"
 article_target_query: "get my screenplay produced with ai"
@@ -54,7 +54,7 @@ The self-directed route works if you can commit real hours and you actually want
 3. **Cast and lock continuity.** Assign a digital actor to each character, define wardrobe variants per scene ("Evening Party," "Working in Office"), and let per-character LoRA training keep the face identical across dozens of renders.
 4. **Design locations.** 2D image sets, 3D Blender sets, or procedural "Building on Rails" / "City on Rails" environments. Block characters and cameras on a Figma-style top-down canvas.
 5. **Direct the shots.** Choose from a canonical grammar of 22 shot types, set lighting, set camera focus per character, draw movement paths.
-6. **Generate and iterate.** Each shot's prompt is assembled from the narrative, style, camera, lighting, audio, and motion data, then routed to the best-fit engine (Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, Wan 2.1). Review, note, regenerate.
+6. **Generate and iterate.** Each shot's prompt is assembled from the narrative, style, camera, lighting, audio, and motion data, then routed to the best-fit engine (Seedance, Veo 3.1, Grok Imagine and Gemini Omni). Review, note, regenerate.
 7. **Assemble and export.** Approved shots stitch into scenes and episodes with transitions and audio; dialogue comes from built-in text-to-speech with automatic lip-sync. Export to Premiere Pro or DaVinci Resolve, or straight to 16:9 / 9:16 / 1:1.
 
 Honest scope note: this is a real craft tool, not a one-button generator. The learning curve is smaller than Blender's and larger than a template editor's. If you want the controls, that's a feature.
@@ -88,7 +88,7 @@ If you are weighing this against hiring a production company, see our companion 
 
 **What it doesn't replace:** your judgment. The platform proposes; you approve or override at every decision point. It is a human-in-the-loop system by design, and the films that work are the ones where somebody with taste kept saying no.
 
-**What it costs:** a metered SaaS subscription with credits consumed by generation, with cost shown before you commit to any job. Plans span from a free tier through creator, studio, and enterprise levels.
+**What it costs:** a metered SaaS subscription with credits consumed by generation, with cost shown before you commit to any job. Plans span from a free tier through Creator, Pro and the Editions (Advanced to Iconic) up to Enterprise.
 
 ---
 

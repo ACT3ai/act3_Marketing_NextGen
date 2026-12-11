@@ -5,7 +5,7 @@ keywords: ["pictory alternative script to video", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "pictory_alternative_slideshows"
 article_target_query: "pictory alternative script to video"
@@ -67,7 +67,7 @@ Specifically, from a script the platform generates:
 - **The prompts.** Shot-level prompt assembly combines scripted action, visual instructions, and cinematography cues into detailed prompts; the "Mega Prompt" composer bundles narrative, style, camera, lighting, audio, and motion into a single multi-modal prompt. You don't prompt-engineer 60 shots.
 - **The first frames**, generated automatically rather than hand-produced per shot.
 - **The character sheets with the correct outfits**, so wardrobe continuity is generated, not policed. Outfits are defined per situation — "Evening Party," "Working in Office."
-- **The engine selection.** Multi-model routing picks the best engine per shot across Flux, SDXL, Runway, Google Veo 3, ComfyUI, Hunyuan, and Wan 2.1, with auto-selection favoring the cheapest engine that meets your quality constraint — a cost control that runs itself.
+- **The engine selection.** Multi-model routing picks the best engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, with auto-selection favoring the cheapest engine that meets your quality constraint — a cost control that runs itself.
 - **The assembly.** Approved shots stitch automatically with transitions and audio into a production-ready cut.
 - **The pacing.** A visuals calculation engine determines shot timing from dialogue length, action, and emotional tone; you set a target duration and the AI shapes the story, scenes, and shots to fit.
 
@@ -83,7 +83,7 @@ Where ACT 3 AI wins is anything with a character, a location, a story, or a runt
 
 ## Cost, and what it's fair to compare
 
-ACT 3 AI's published plans: Free ($0, 800 monthly credits), Creator ($49, 19,600 credits, 3 concurrent jobs), Pro ($175, 70,000 credits, 6 concurrent jobs), larger Editions from $395, and Enterprise on request with 10 concurrent jobs. Every plan allows commercial use.
+ACT 3 AI's published plans: Free ($0, 800 monthly credits), Creator ($49, 19,600 credits), Pro ($175, 70,000 credits), larger Editions from $395, and Enterprise on request. Every plan allows commercial use and every video model.
 
 Credits meter the resource-intensive actions — AI script generation, video shot creation, 3D set rendering, text-to-speech — with cost factors being quality level, resolution, and length for video, and complexity and length for script work. Exact credit cost appears on the button before you commit (for example "Generate [40 Credits]"), multiple quality/price options are offered per generation, unused credits roll over up to a per-plan cap, jobs queue with predicted spend for approval, and canceling reclaims credits instantly.
 
@@ -122,7 +122,7 @@ One-click export covers 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for
 
 **What's the cheapest way to compare them?**
 
-Run the same script through both. ACT 3 AI's Free plan is $0 with 800 credits — enough to generate a scene and see the difference between authored shots and matched stock.
+Run the same script through both. ACT 3 AI's Free plan is $0 with 800 credits — enough for a few first frames and a draft clip, so you can see the difference between authored shots and matched stock.
 
 ## Run your script through a real shot list
 

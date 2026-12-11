@@ -5,7 +5,7 @@ keywords: ["ai film production pricing", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_pricing_studios"
 article_target_query: "ai film production pricing"
@@ -21,7 +21,7 @@ article_key_value: "Serious_Production"
     Regenerate with: node scripts/sync-articles.js */}
 # AI Film Production Pricing for Studios and Full Productions
 
-**Short answer:** AI film production is not priced per movie — it is priced as a software subscription plus metered compute. On ACT 3 AI, published plans run from a free plan through Creator at $49/month and Pro at $175/month, with larger Editions from $395/month up to $49,000/month, and Enterprise on request. Each plan carries a monthly credit allotment; credits are consumed by the resource-intensive actions — AI script and story generation, video shot generation, 3D set rendering, text-to-speech, upscaling — while planning, structuring, and editing are effectively free. Every action shows its exact credit cost before you commit.
+**Short answer:** AI film production is not priced per movie — it is priced as a software subscription plus metered compute. On ACT 3 AI, published plans run from a free plan through Creator at $49/month and Pro at $175/month, with larger Editions from $395/month up to $49,000/month, and Enterprise on request. Each plan carries a monthly credit allotment; credits are consumed by the resource-intensive actions — AI script and story generation, video shot generation, 3D set rendering, text-to-speech, upscaling — while editing is free and AI planning and structure cost far fewer credits than video (Generate Scenes & Shots is 1,000 credits, $2, per beat). Every action shows its exact credit cost before you commit.
 
 For a studio, the number that matters is not the seat price. It is **cost per delivered minute of finished footage**, plus whether the platform can hold an entire production — a real 2-hour movie or a full season — without falling apart. This page covers both.
 
@@ -29,7 +29,7 @@ For a studio, the number that matters is not the seat price. It is **cost per de
 
 Three layers stack:
 
-1. **The subscription.** Buys concurrency, storage, model access, and features like 4K upscaling.
+1. **The subscription.** Buys a monthly credit allotment, a rollover bank and Cloud Storage. Every plan can use every model and 4K upscaling.
 2. **The credits.** An internal currency spent on generation ($1 buys 500 credits). Allotted monthly per plan; unused credits roll into a rollover bank up to the plan's cap.
 3. **Upgrades.** When a production outgrows its plan, you move up to a larger plan or Edition.
 
@@ -42,11 +42,11 @@ The consequence for budgeting: your fixed cost is predictable, and your variable
 | Plan | Price | Monthly credits | Rollover cap | Notable |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 19,600 | 49,000 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 175,000 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000 | 50 GB storage |
+| Pro | $175 | 70,000 | 175,000 | 740 GB storage |
 | Advanced Edition | $395 | 158,000 | 395,000 | Higher-volume teams |
 | Premiere to Iconic Editions | $795–$49,000 | 318,000–19,600,000 | 2.5 months of credits | Studios, agencies, film schools |
-| Enterprise | Custom (CALL) | High volume | High | 10 concurrent jobs |
+| Enterprise | Custom (CALL) | High volume | High | Unlimited storage |
 
 One rule worth knowing before you plan a rollout: Free is for trying the product, with 800 credits a month and no rollover, so a funded production should start on a paid plan.
 
@@ -54,12 +54,12 @@ One rule worth knowing before you plan a rollout: Free is for trying the product
 
 Credit consumption is driven by what you generate, not by how long you sit in the editor:
 
-- **Generative video** — the dominant line item. Scales with quality tier (Draft / Standard / Highest), resolution, and length. The UI exposes the tradeoff directly: `Generate: [Q=1 C=80]`, `[Q=2 C=200]`, `[Q=3 C=400]`.
+- **Generative video** — the dominant line item. Scales with model, resolution, and length, and the generate button shows the exact cost before you commit: an 8-second clip on Seedance 2.5 is 535 credits at 480p, 1,202 at 720p and 2,957 at 1080p.
 - **AI script and story generation** — scales with script length and depth of development.
 - **Blender and 3D assets** — set and prop generation.
 - **Ancillary services** — text-to-speech, AI upscaling, B-roll.
 
-Scene planning, script expansion structure, and storyboarding are negligible in cost terms. **This is the budgeting insight for studios: previs is cheap, renders are not.** Plan and re-plan freely; gate the renders.
+Scene planning, script structure, and storyboarding cost far less than video: Generate Scenes & Shots is 1,000 credits per beat and a Nano Banana first frame is 22 credits, while one 8-second Seedance 2.5 clip is 535 credits at 480p and 2,957 at 1080p. **This is the budgeting insight for studios: previs is cheap, renders are not.** Plan and re-plan freely; gate the renders.
 
 ## Controlling spend at studio scale
 
@@ -84,9 +84,7 @@ Price is only half the decision. The upper tiers exist because serious productio
 
 **Full teams on one production.** Version-controlled, role-based collaboration with a complete change history, concurrent work without conflicts, time-stamped feedback, and comment threads.
 
-**Concurrency.** Creator runs 3 concurrent jobs, Pro 6, Enterprise 10. On a dailies schedule, concurrency is throughput.
-
-**Studio-grade output.** 4K on Enterprise, ProRes masters, EDL and MP4/MOV export, and a clean handoff to Premiere Pro and DaVinci Resolve.
+**Studio-grade output.** 4K on every plan, ProRes masters, EDL and MP4/MOV export, and a clean handoff to Premiere Pro and DaVinci Resolve.
 
 That combination — real runtime, stored IP, team collaboration — is what "serious production" means on this platform, and it is the reason a studio buys the tier it buys. See also our guide to getting a screenplay produced and our overview of AI versus traditional production speed.
 
@@ -98,8 +96,8 @@ Work it in this order:
 2. **Set a quality tier per sequence.** Draft for blocking passes, highest for hero sequences. This single decision moves the budget more than the plan choice does.
 3. **Assume iteration.** Budget re-renders for the sequences you know are hard — dialogue-heavy scenes and anything with complex motion.
 4. **Add ancillary.** TTS for every line, upscaling for finals, B-roll for coverage.
-5. **Pick the plan by concurrency and rights**, then use the credit allotment and Rollover Bank to smooth month-to-month.
-6. **Talk to sales before enterprise commitments.** Enterprise pricing is quoted, and it is where unlimited storage and the highest concurrency live.
+5. **Pick the plan by monthly credits and storage**, then use the credit allotment and Rollover Bank to smooth month-to-month.
+6. **Talk to sales before enterprise commitments.** Enterprise pricing is quoted, and it is where unlimited storage lives.
 
 For teams who would rather buy the outcome than build the workflow, ACT 3 AI also offers the **Assistant Director Team** package — our team takes your feedback and makes the movie happen, for part or all of your production. That is quoted per production, not per seat.
 
@@ -115,11 +113,11 @@ They roll into a Rollover Bank up to your plan's cap; anything above the cap is 
 
 **Which plan do we need for commercial work?**
 
-Any of them. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+Any of them. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **What does Enterprise add?**
 
-Custom high-volume credits, unlimited storage and ten concurrent jobs.
+Custom high-volume credits and unlimited storage.
 
 **Who owns the footage and the project?**
 

@@ -5,7 +5,7 @@ keywords: ["ai video generator for universities", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_universities_courses"
 article_target_query: "ai video generator for universities"
@@ -66,13 +66,13 @@ Universities buy differently from agencies. The relevant capabilities:
 
 ## Plans and how to size a deployment
 
-Published pricing: Free ($0, 800 credits), Creator ($49, 19,600 credits, 3 concurrent jobs), Pro ($175, 70,000 credits, 6 concurrent jobs), larger Editions from $395/month, and Enterprise on request — high-volume credits and 10 concurrent jobs. Every plan allows commercial use.
+Published pricing: Free ($0, 800 credits), Creator ($49, 19,600 credits), Pro ($175, 70,000 credits), larger Editions from $395/month, and Enterprise on request — high-volume credits and unlimited storage. Plans differ only in monthly credits, roll-over bank and storage; every plan can use every model. Every plan allows commercial use.
 
 Practical sizing guidance:
 
 1. **Pilot on Free or Creator with one department.** Take a course that already has written material and produce three modules end to end. You learn the real credit consumption for your content type, which no vendor estimate can give you.
-2. **Concurrency is the throughput lever, not seats.** Three concurrent jobs on Creator, six on Pro, ten on Enterprise. If your semester schedule means 40 modules in three weeks, concurrency is what you're buying.
-3. **Enterprise is the plan for institution-wide volume** — unlimited storage and ten concurrent jobs.
+2. **Credits are the throughput lever, not seats.** 19,600 a month on Creator, 70,000 on Pro, 158,000 and up on the Editions. If your semester schedule means 40 modules in three weeks, credits are what you're buying.
+3. **Enterprise is the plan for institution-wide volume** — high-volume credits and unlimited storage.
 4. **Separate Organizations per school or department** if budgets are separate; a single user can belong to several.
 
 ## A realistic production model
@@ -118,7 +118,7 @@ Automated captioning and multi-lingual dubbing are supported, and built-in text-
 
 **What does a pilot look like?**
 
-One department, one course, three modules, on Free or Standard. Measure credits consumed per finished minute and hours of media-services time per module — those two numbers size the institutional deployment better than any quote.
+One department, one course, three modules, on Free or Creator. Measure credits consumed per finished minute and hours of media-services time per module — those two numbers size the institutional deployment better than any quote.
 
 ## Start a campus pilot
 

@@ -5,7 +5,7 @@ keywords: ["how much does an ai movie cost 2026", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_movie_cost"
 article_target_query: "how much does an ai movie cost 2026"
@@ -113,7 +113,7 @@ The published plans:
 | Premiere Edition | $795 | 318,000 | 795,000 | 1.6 TB |
 | Blockbuster Edition | $1,950 | 780,000 | 1,950,000 | 3.3 TB |
 | Visionary Edition | $8,900 | 3,560,000 | 8,900,000 | 8.2 TB |
-| Iconic Edition | $49,000 | 19,600,000 | 49,000,000 | 208 TB |
+| Iconic Edition | $49,000 | 19,600,000 | 49,000,000 | 203.2 TB |
 | Enterprise | Contact | High volume | High | Unlimited |
 
 Credits convert at a fixed rate: $1 buys 500 credits. The dollar figures earlier in this guide are raw per-second model rates, which is the right basis for comparing platforms against each other. To budget a film on ACT 3 AI specifically, price it in credits instead: the app shows the credit cost of an action before you run it, so a single finished scene tells you what your whole film will draw. Every plan, including Free, allows commercial use of what you make. For a feature, the rollover bank is worth as much attention as the monthly allowance: a long production that banks unused credits in quiet months does not lose them. Current plan details are on the [plans page](https://app.act3ai.com/settings/plans/).

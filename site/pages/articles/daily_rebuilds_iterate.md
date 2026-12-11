@@ -5,7 +5,7 @@ keywords: ["ai for daily movie iteration production", "AI filmmaking", "AI video
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "daily_rebuilds_iterate"
 article_target_query: "ai for daily movie iteration production"
@@ -58,7 +58,7 @@ The script has to be the spine. ACT 3 imports Final Draft, PDF or plain text —
 
 ### 2. Prompt authorship
 
-Every shot needs a long, specific prompt. ACT 3 auto-generates the per-shot prompts for the video *and* the prompts for the first frames, with a "Mega Prompt" composer that bundles narrative, style, camera, lighting, audio and motion into one multi-modal prompt. If prompt writing is manual, a whole-film rebuild is impossible; if it is automated, it is free.
+Every shot needs a long, specific prompt. ACT 3 auto-generates the per-shot prompts for the video *and* the prompts for the first frames, with a "Mega Prompt" composer that bundles narrative, style, camera, lighting, audio and motion into one multi-modal prompt. If prompt writing is manual, a whole-film rebuild is impossible; if it is automated, it costs a few credits per shot instead of hours of typing.
 
 ### 3. First frames and cast continuity
 

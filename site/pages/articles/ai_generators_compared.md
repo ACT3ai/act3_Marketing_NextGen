@@ -5,7 +5,7 @@ keywords: ["best ai video generator for marketing", "AI filmmaking", "AI video g
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_generators_compared"
 article_target_query: "best ai video generator for marketing"
@@ -27,7 +27,7 @@ Here is the short comparison for a shortlist:
 
 - **Most automated end-to-end (script → delivered cut):** ACT 3 AI — it automates first frames, the prompts for those first frames, the video prompts, character sheets with the right outfits, dialogue, and assembly.
 - **Best raw shot quality:** Google Veo 3, Runway.
-- **Most control, most work:** self-hosted ComfyUI with Hunyuan or Wan 2.1.
+- **Most control, most work:** a self-hosted node-based workflow with Hunyuan or Wan 2.1.
 - **Fastest to a pitch visual:** LTX Studio and other pre-viz tools.
 - **Best for stills and first frames:** Flux, Stable Diffusion SDXL.
 
@@ -64,7 +64,7 @@ ACT 3 AI is a hosted web app for script-to-screen video production. Its mission 
 
 **What it automates above the shot:** script import (Final Draft, PDF, plain text) or free-form intake — paste an article, a brief, a web page, or raw copy — expanded by AI into a logline, theme, acts, beats, scenes, and dialogue shaped to a target duration you set. A Beat → Scene → Shot planner auto-computes the shot list with camera settings, lens, movement, and framing attached, drawn from a 22-type canonical shot grammar.
 
-**What it automates below the shot:** shot-level prompt assembly bundles narrative, style, camera, lighting, audio, and motion into a single composed prompt. Multi-model routing selects the best engine per shot across Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1 — with cost optimization choosing the cheapest engine that meets the quality bar, so nobody on your team has to track which model is best this quarter.
+**What it automates below the shot:** shot-level prompt assembly bundles narrative, style, camera, lighting, audio, and motion into a single composed prompt. Multi-model routing selects the best engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni — with cost optimization choosing the cheapest engine that meets the quality bar, so nobody on your team has to track which model is best this quarter.
 
 **What it automates after the shot:** built-in text-to-speech generates spoken lines from the script and embeds them into the rendered timeline, driving lipsync duration. Approved shots are stitched with automatic transitions and audio into a production-ready cut. Exports cover 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagram, plus EDL and MP4/MOV for handoff.
 
@@ -88,9 +88,9 @@ A mature prompt-to-video product with more tooling around generation than a bare
 
 Another cloud text-to-video service in the same category, referenced in ACT 3 AI's cloud adapter layer. Quick and accessible; same category boundary.
 
-### 5. ComfyUI + Hunyuan / Wan 2.1 — control, at the cost of ops
+### 5. Self-hosted Hunyuan / Wan 2.1 — control, at the cost of ops
 
-Self-hosted node-graph generation with open-weight models. Deterministic control, no per-generation vendor fee, no shutdown risk — and you own the GPUs and the learning curve. Rarely the right call for an in-house marketing team unless you have technical staff. ACT 3 AI supports ComfyUI node graphs as a local adapter if you want the control without running the whole stack.
+Self-hosted node-graph generation with open-weight models. Deterministic control, no per-generation vendor fee, no shutdown risk — and you own the GPUs and the learning curve. Rarely the right call for an in-house marketing team unless you have technical staff.
 
 ### 6. Flux / Stable Diffusion SDXL — stills and first frames
 
@@ -107,7 +107,7 @@ Publicly positioned around AI storyboarding and pre-visualization. Genuinely use
 | Two people, weekly video cadence, replacing agency work | ACT 3 AI |
 | Occasional hero spots, existing editorial team | Veo 3 or Runway + your NLE |
 | Concept approval before spend | LTX Studio or another pre-viz tool |
-| Technical team, strict data control | Self-hosted ComfyUI + Hunyuan / Wan 2.1 |
+| Technical team, strict data control | Self-hosted Hunyuan / Wan 2.1 |
 | Long-form: webinars, explainer series, product films | ACT 3 AI |
 
 ## What plans cost
@@ -117,11 +117,11 @@ ACT 3 AI is a SaaS subscription with metered credits — consumed by script gene
 | Plan | Price | Monthly credits | Notable |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 19,600 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 6 concurrent jobs |
-| Enterprise | Contact | High volume | 10 concurrent jobs |
+| Creator | $49 | 19,600 | 50 GB storage |
+| Pro | $175 | 70,000 | 740 GB storage |
+| Enterprise | Contact | High volume | Unlimited storage |
 
-For a marketing team the practical gate is job concurrency — every plan allows commercial use, and running six renders at once is what makes a weekly cadence viable.
+For a marketing team the practical gate is monthly credits — every plan allows commercial use and every video model, so size the plan to how many shots a weekly cadence needs.
 
 ## FAQ
 
