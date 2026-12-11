@@ -70,7 +70,7 @@ Marketing teams often discover the gap mid-project. Here is the concrete list of
 
 **The edit, built in.** A three-column editor with a zoomable interactive timeline (full-feature overview down to single-frame), smooth scrubbing, selection-based playback for reviewing transitions, hierarchical timeline rows for beats, camera, motion, and audio, and keyframe management. Approved shots assemble automatically into scenes and episodes with transitions and audio.
 
-Underneath all of it, shots route across Google Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, chosen per shot by style and complexity — with a per-shot render mode selector for 3D characters on a 2D background, full 3D environments, generative-only, or hybrid.
+Underneath all of it, shots route across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, chosen per shot by style and complexity — with a per-shot render mode selector for 3D characters on a 2D background, full 3D environments, generative-only, or hybrid.
 
 ## Practical considerations for a marketing team
 

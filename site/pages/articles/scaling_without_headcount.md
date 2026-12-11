@@ -67,7 +67,7 @@ ACT 3 AI generates:
 - **The shot list** — the Beat → Scene → Shot planner auto-computes shots and embeds cinematography metadata: camera settings, lens, movement, framing.
 - **The prompts** — shot-level prompt assembly combines scripted action, visual instructions, and cinematography cues; a "Mega Prompt" composer bundles narrative, style, camera, lighting, audio, and motion into one multi-modal prompt.
 - **The first frames and character sheets**, with the correct outfits per scene.
-- **The engine choice** — multi-model routing picks the best engine per shot across Flux, SDXL, Runway, Google Veo 3, Hunyuan, and Wan 2.1, with auto-selection favoring the cheapest engine that meets your quality constraint.
+- **The engine choice** — multi-model routing picks the best engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, with auto-selection favoring the cheapest engine that meets your quality constraint.
 - **The assembly** — approved shots stitched automatically with transitions and audio into a production-ready cut.
 
 What stays human: the creative call, the client relationship, and the taste. Your senior people spend their hours where the margin is.

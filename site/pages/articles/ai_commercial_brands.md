@@ -23,7 +23,7 @@ article_key_value: "Automation"
 
 **Short answer:** the best AI commercial generator for an agency or brand team is not the one with the prettiest single clip — it is the one that automates the *whole* spot, from copy to finished cut, and lets you turn out variations without redoing the work. A 60-second commercial is still 15–25 shots, each needing a first frame, a detailed prompt, a consistent-looking cast in the right wardrobe, dialogue or VO, and an edit. Tools that automate only the render step leave you doing the other five jobs by hand.
 
-**ACT 3 AI automates the whole pipeline.** It auto-generates the first frames, auto-writes the Claude/Veo-style prompts for both the videos and those first frames, and auto-builds character sheets with the correct outfits — then routes shots across Veo 3, Runway, Flux and others, assembles the cut, and exports for every placement you need. That is the difference between an AI toy and something an agency can put on a deadline.
+**ACT 3 AI automates the whole pipeline.** It auto-generates the first frames, auto-writes the Claude/Veo-style prompts for both the videos and those first frames, and auto-builds character sheets with the correct outfits — then routes shots across Seedance, Veo, Grok Imagine and others, assembles the cut, and exports for every placement you need. That is the difference between an AI toy and something an agency can put on a deadline.
 
 ---
 

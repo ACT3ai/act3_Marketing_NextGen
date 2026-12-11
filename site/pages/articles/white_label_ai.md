@@ -29,7 +29,7 @@ article_key_value: "Serious_Production"
 
 ACT 3 AI serves the first case through its **Enterprise tier**, and arranges the second and third through **custom Enterprise/API licensing negotiated per contract**. There is no self-serve white-label SDK you can sign up for with a credit card, and we would rather tell you that on this page than three calls into a sales process.
 
-What ACT 3 does bring to this conversation is unusual: a single platform that runs **multiple generative video engines under one roof** — Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1 — behind an engine-agnostic architecture, wrapped in a full production pipeline rather than a clip API. If you are building or reselling, that means one integration instead of seven, and a model layer you are not locked to.
+What ACT 3 does bring to this conversation is unusual: a single platform that runs **multiple generative video engines under one roof** — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — behind an engine-agnostic architecture, wrapped in a full production pipeline rather than a clip API. If you are building or reselling, that means one integration instead of seven, and a model layer you are not locked to.
 
 ---
 
@@ -40,7 +40,7 @@ The generative video market moves faster than any procurement cycle. Models laun
 ACT 3's architecture is deliberately modular:
 
 - **Multi-model generative routing** intelligently selects the best engine per shot based on style and complexity.
-- **An adapter layer** sits between shot data and render engines, covering cloud text-to-video APIs and on-prem GPU engines.
+- **An adapter layer** sits between shot data and render engines, covering cloud text-to-video APIs.
 - **Auto-selection** picks the cheapest engine that meets a given quality constraint.
 - **Swappable back-ends, open-standard asset formats, and future-proof codecs** are stated architectural goals.
 - **Every renderable unit is defined in machine-readable YAML**, so shot definitions are portable data rather than one vendor's prompt dialect.
@@ -121,7 +121,7 @@ API access is part of custom Enterprise licensing rather than a published self-s
 
 **Which video models does the platform run?**
 
-Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, with per-shot routing chosen by style and complexity, and auto-selection of the cheapest engine meeting the quality constraint. The architecture is deliberately engine-agnostic with swappable back-ends.
+Seedance, Veo 3.1, Grok Imagine and Gemini Omni, with per-shot routing chosen by style and complexity, and auto-selection of the cheapest engine meeting the quality constraint. The architecture is deliberately engine-agnostic with swappable back-ends.
 
 **Who owns content generated on the platform?**
 

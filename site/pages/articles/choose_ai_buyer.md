@@ -86,7 +86,7 @@ Your video doesn't live in the platform. It lives in Premiere, in an ad account,
 ### 8. Model flexibility
 Single-model platforms inherit that model's outages, price changes, and shutdowns.
 
-*Ask:* which engines can you route to, and who chooses? ACT 3 AI integrates Flux, Stable Diffusion SDXL, Runway, Google Veo 3, Hunyuan, and Wan 2.1, routes per shot based on style and complexity, and its architecture is deliberately engine-agnostic with swappable back-ends and open-standard asset formats.
+*Ask:* which engines can you route to, and who chooses? ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni, routes per shot based on style and complexity, and its architecture is deliberately engine-agnostic with swappable back-ends and open-standard asset formats.
 
 ## Step 3 — Run a real pilot, not a demo
 

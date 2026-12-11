@@ -36,7 +36,7 @@ Clearing up the common misconceptions saves a lot of time.
 - **It is not "type a sentence, get a movie."** You can type a sentence and get eight seconds of footage. A film needs story structure, shot planning, continuity, audio and assembly.
 - **It is not a replacement for directing.** Something still decides where the camera goes, who is in focus, how long a moment holds. If nothing decides, the result feels random — and audiences read that instantly.
 - **It is not only for people who cannot make real films.** Studios use it for pre-visualisation. Agencies use it for concepts and finished spots. It is a production method, not a consolation prize.
-- **It is not one company's product.** There are multiple video models — Google Veo 3, Runway, Flux, SDXL, Hunyuan, Wan 2.1 — each with different strengths, and serious workflows use several.
+- **It is not one company's product.** There are multiple video models — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — each with different strengths, and serious workflows use several.
 
 <ArticleCTA />
 
@@ -93,7 +93,7 @@ What that means concretely:
 - **The breakdown is computed.** A Beat → Scene → Shot planner auto-generates the shot list with cinematography metadata attached — camera settings, lens choices, movement types, framing — from a canonical grammar of 22 standard shot types.
 - **The prompts are written for you.** Shot-level prompt assembly composes narrative, style, camera, lighting, audio and motion into a single detailed prompt per shot, plus the prompt for the first frame.
 - **Consistency is structural.** Character sheets are generated with the correct outfits, and per-character LoRA training keeps a face identical across dozens of renders. Sets are reusable assets that scenes link to.
-- **Multiple models, one roof.** Shots are routed to the best engine among Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1 based on style and complexity.
+- **Multiple models, one roof.** Shots are routed to the best engine among Seedance, Veo 3.1, Grok Imagine and Gemini Omni based on style and complexity.
 - **Real directorial control.** A Figma-style top-down canvas for placing characters and cameras and drawing movement paths; independent body and head orientation; per-shot render modes (3D characters on a 2D background, full 3D, generative only, hybrid); Blender round-trip sync for true 3D work.
 - **Audio in the same place.** Built-in text-to-speech from the script, automatic lipsync, and markerless motion capture.
 - **Full length, not clips.** Content is structured up to two-hour movies and TV shows, with automatic scene and episode assembly and export to Premiere, DaVinci Resolve, ProRes and DCP.
@@ -126,7 +126,7 @@ The dramatic saving is in pre-production: traditional pre-production of 80–200
 
 **Which AI video model is best?**
 
-There is no single answer, which is why serious pipelines use several and route per shot. ACT 3 AI integrates Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1 and selects based on style and complexity.
+There is no single answer, which is why serious pipelines use several and route per shot. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni and selects based on style and complexity.
 
 **Can I combine AI with real footage or my own 3D work?**
 

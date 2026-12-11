@@ -65,7 +65,7 @@ What it does not replace: a performance. Studios use this for previs, background
 
 ### 5. Generative shot production
 
-The final render itself, produced by models like Google Veo 3, Runway, Flux, SDXL, Hunyuan or Wan 2.1 — chosen per shot based on style, complexity, and cost. This is the part the public thinks of as "AI film," and it is the part most dependent on everything upstream: without consistent characters, defined sets, and structured cinematography data, generative renders produce beautiful, unusable fragments.
+The final render itself, produced by models like Seedance, Veo 3.1, Grok Imagine or Gemini Omni — chosen per shot based on style, complexity, and cost. This is the part the public thinks of as "AI film," and it is the part most dependent on everything upstream: without consistent characters, defined sets, and structured cinematography data, generative renders produce beautiful, unusable fragments.
 
 ---
 
@@ -119,7 +119,7 @@ If you are assessing whether generative AI can carry a real series or feature ra
 
 ## Where ACT 3 AI Fits
 
-ACT 3 AI is built for the serious-production end of this list rather than the clip end. It is a hosted web app that takes a script or a story idea and carries it through beats, scenes, shots, cinematography, lighting, sets, digital actors, and generative render, with multi-model routing across Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1 under one roof.
+ACT 3 AI is built for the serious-production end of this list rather than the clip end. It is a hosted web app that takes a script or a story idea and carries it through beats, scenes, shots, cinematography, lighting, sets, digital actors, and generative render, with multi-model routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni under one roof.
 
 The specific claim worth evaluating is that it is designed for **real productions rather than demos**: structure up to full 2-hour features, work sessions measured in two- to three-hour sprints, the Organization owning all the intellectual property created inside it, and whole teams collaborating on one production with role-based permissions and full version history. Editing review happens against the complete runtime on a unified Adobe Premiere timeline, so a showrunner can zoom around a two-hour cut and watch the clips flow together rather than approving shots in isolation.
 
@@ -141,7 +141,7 @@ It replaces specific labor, not roles. The clearest displacement is in repetitiv
 
 **What AI models are used to generate film shots?**
 
-Production pipelines route across several rather than committing to one: Google Veo 3, Runway, Flux, Stable Diffusion SDXL, Hunyuan and Wan 2.1. Different shots suit different engines on style, complexity, and cost, which is why multi-model routing matters more than any single model choice.
+Production pipelines route across several rather than committing to one: Seedance, Veo 3.1, Grok Imagine and Gemini Omni. Different shots suit different engines on style, complexity, and cost, which is why multi-model routing matters more than any single model choice.
 
 **What is the biggest obstacle to AI in serious production?**
 

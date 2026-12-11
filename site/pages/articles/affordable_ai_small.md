@@ -68,7 +68,7 @@ This is where an affordable tool earns its price. In ACT 3 AI, the steps above a
 - **Automatic shot lists with cinematography attached.** The Beat → Scene → Shot planner auto-computes shot lists and embeds camera settings, lens choices, movement types, and framing.
 - **Prompts written for you.** Shot-level prompt assembly combines the scripted action, visual instructions, and cinematography cues into detailed prompts; a "Mega Prompt" composer bundles narrative, style, camera, lighting, audio, and motion into one multi-modal prompt for the generative engine.
 - **First frames and character sheets generated automatically**, with the correct outfits — wardrobe is managed per character with named variants like "Evening Party" or "Working in Office," so continuity isn't something you police by hand.
-- **The right model picked per shot.** Multi-model routing selects among SDXL, Runway, Google Veo 3, Hunyuan, and Wan 2.1 based on style and complexity, and auto-selection favors the cheapest engine that meets your quality constraints — a cost control you get for free.
+- **The right model picked per shot.** Multi-model routing selects among Seedance, Veo 3.1, Grok Imagine and Gemini Omni based on style and complexity, and auto-selection favors the cheapest engine that meets your quality constraints — a cost control you get for free.
 - **Assembly handled.** Approved shots are stitched automatically with transitions and audio into a production-ready cut. Built-in text-to-speech generates the spoken lines from the script and embeds them into the timeline.
 - **Export in the shapes you publish in** — 16:9 for YouTube, 9:16 for TikTok and Reels, 1:1 for Instagram — plus FDX, PDF, EDL, and MP4/MOV for handoff.
 

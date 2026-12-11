@@ -10,7 +10,7 @@
     "contentType": "Use_Case",
     "keyValue": "Movie_In_3_Hours",
     "updated": "2026-12-11",
-    "words": 1803,
+    "words": 1802,
     "faq": [
       {
         "q": "Can AI turn a novel directly into a screenplay?",
@@ -127,7 +127,7 @@
     "contentType": "Landing_Page",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1385,
+    "words": 1384,
     "faq": [
       {
         "q": "What is the cheapest way to try ACT 3 AI?",
@@ -166,7 +166,7 @@
     "contentType": "Guide",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1709,
+    "words": 1707,
     "faq": [
       {
         "q": "How much does AI video production cost compared to an agency?",
@@ -248,7 +248,7 @@
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
     "updated": "2026-12-11",
-    "words": 1321,
+    "words": 1320,
     "faq": [
       {
         "q": "Can AI generate a full animated episode?",
@@ -365,7 +365,7 @@
     "contentType": "Guide",
     "keyValue": "FullLength_Preview",
     "updated": "2026-12-11",
-    "words": 1389,
+    "words": 1388,
     "faq": [
       {
         "q": "What is the maximum length of a single AI video generation?",
@@ -525,11 +525,11 @@
     "contentType": "Comparison",
     "keyValue": "Movie_In_3_Hours",
     "updated": "2026-12-11",
-    "words": 1402,
+    "words": 1399,
     "faq": [
       {
         "q": "Is an AI movie generator just a clip generator with extra steps?",
-        "a": "No. The generation step is similar — and platforms like ACT 3 route to clip models such as Veo 3 and Runway. The difference is the surrounding system: script breakdown, shot structure, character and wardrobe consistency, automated prompt assembly, full-runtime assembly, and whole-film rebuilds."
+        "a": "No. The generation step is similar — and platforms like ACT 3 route to clip models such as Seedance and Veo. The difference is the surrounding system: script breakdown, shot structure, character and wardrobe consistency, automated prompt assembly, full-runtime assembly, and whole-film rebuilds."
       },
       {
         "q": "Can't we just build the pipeline ourselves around a clip API?",
@@ -541,7 +541,7 @@
       },
       {
         "q": "Does a full-movie platform lock us into one model?",
-        "a": "It should not. ACT 3 is engine-agnostic by design, integrating Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, and selecting per shot — so a model improvement is an upgrade, not a migration."
+        "a": "It should not. ACT 3 is engine-agnostic by design, integrating Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and selecting per shot — so a model improvement is an upgrade, not a migration."
       },
       {
         "q": "What about finishing in our existing post pipeline?",
@@ -607,7 +607,7 @@
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
     "updated": "2026-12-11",
-    "words": 1445,
+    "words": 1444,
     "faq": [
       {
         "q": "Can multiple people work on the same production?",
@@ -650,15 +650,15 @@
     "contentType": "Comparison",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1531,
+    "words": 1539,
     "faq": [
       {
         "q": "Is ACT 3 AI a Runway competitor?",
-        "a": "Not directly. Runway is a generation model; ACT 3 AI is a production pipeline that uses generation models — Runway among them, alongside Veo 3, Flux, SDXL, Hunyuan, and Wan 2.1. The real comparison is pipeline versus point tool."
+        "a": "Not directly. Runway is a generation model; ACT 3 AI is a production pipeline that uses generation models — Seedance, Veo 3.1, Grok Imagine and Gemini Omni. The real comparison is pipeline versus point tool."
       },
       {
         "q": "Can I use Runway inside ACT 3 AI?",
-        "a": "Yes. Runway is one of the integrated engines, and multi-model routing can select it per shot based on style and complexity."
+        "a": "No. ACT 3 AI generates with Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and multi-model routing selects among them per shot based on style and complexity."
       },
       {
         "q": "Which produces better-looking shots?",
@@ -810,7 +810,7 @@
     "contentType": "Glossary",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1442,
+    "words": 1440,
     "faq": [
       {
         "q": "What is the difference between script-to-video AI and text-to-video AI?",
@@ -892,7 +892,7 @@
     "contentType": "Landing_Page",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1436,
+    "words": 1435,
     "faq": [
       {
         "q": "Can AI generate a video of my actual product?",
@@ -1009,7 +1009,7 @@
     "contentType": "Landing_Page",
     "keyValue": "Movie_In_3_Hours",
     "updated": "2026-12-11",
-    "words": 1448,
+    "words": 1444,
     "faq": [
       {
         "q": "Can AI really generate a full-length feature film from a script?",
@@ -1048,7 +1048,7 @@
     "contentType": "Comparison",
     "keyValue": "FullLength_Preview",
     "updated": "2026-12-11",
-    "words": 1406,
+    "words": 1402,
     "faq": [
       {
         "q": "What is the best AI tool for long-form video?",
@@ -1060,7 +1060,7 @@
       },
       {
         "q": "Can I use Veo or Runway for a feature?",
-        "a": "You can use them within a feature — ACT 3 routes shots to Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1. What they do not provide on their own is structure, continuity across a thousand shots, assembly, or full-runtime review."
+        "a": "You can use them within a feature — ACT 3 routes shots to Seedance, Veo 3.1, Grok Imagine and Gemini Omni. What they do not provide on their own is structure, continuity across a thousand shots, assembly, or full-runtime review."
       },
       {
         "q": "How do I keep a character consistent for 90 minutes?",
@@ -1126,7 +1126,7 @@
     "contentType": "Listicle",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1462,
+    "words": 1460,
     "faq": [
       {
         "q": "What is the best AI video generator for marketing teams?",
@@ -1165,11 +1165,11 @@
     "contentType": "Listicle",
     "keyValue": "FullLength_Preview",
     "updated": "2026-12-11",
-    "words": 1538,
+    "words": 1530,
     "faq": [
       {
         "q": "What is the best AI video generator for making an actual film?",
-        "a": "For a full-length film, the generator is the smaller half of the problem. A production platform — ACT 3 AI, in this list — is the answer, because it adds structure, consistency, assembly, and full-runtime review on top of generators like Veo 3 and Runway."
+        "a": "For a full-length film, the generator is the smaller half of the problem. A production platform — ACT 3 AI, in this list — is the answer, because it adds structure, consistency, assembly, and full-runtime review on top of generators like Seedance and Veo."
       },
       {
         "q": "Can any AI tool generate a two-hour movie in one go?",
@@ -1181,7 +1181,7 @@
       },
       {
         "q": "Do I have to pick one model?",
-        "a": "No, and you shouldn't. ACT 3 AI routes across Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, selecting per shot by style and complexity on a deliberately swappable adapter layer."
+        "a": "No, and you shouldn't. ACT 3 AI routes across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, selecting per shot by style and complexity on a deliberately swappable adapter layer."
       },
       {
         "q": "What if I only make short films?",
@@ -1204,7 +1204,7 @@
     "contentType": "Comparison",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1475,
+    "words": 1473,
     "faq": [
       {
         "q": "Is ACT 3 AI a replacement for Veo 3?",
@@ -1212,7 +1212,7 @@
       },
       {
         "q": "Can I choose Veo 3 for specific shots?",
-        "a": "Yes. Multi-model routing selects an engine per shot based on style and complexity, across Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1."
+        "a": "Yes. Multi-model routing selects an engine per shot based on style and complexity, across Seedance, Veo 3.1, Grok Imagine and Gemini Omni."
       },
       {
         "q": "Which gives better image quality?",
@@ -1243,7 +1243,7 @@
     "contentType": "Comparison",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1289,
+    "words": 1287,
     "faq": [
       {
         "q": "Can ACT 3 AI do a talking-head video?",
@@ -1360,7 +1360,7 @@
     "contentType": "How_To",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1545,
+    "words": 1544,
     "faq": [
       {
         "q": "How long does it take to make an AI short film?",
@@ -1403,7 +1403,7 @@
     "contentType": "Comparison",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1228,
+    "words": 1226,
     "faq": [
       {
         "q": "Is ACT 3 AI harder to learn than a template editor?",
@@ -1442,11 +1442,11 @@
     "contentType": "Comparison",
     "keyValue": "Movie_In_3_Hours",
     "updated": "2026-12-11",
-    "words": 1250,
+    "words": 1248,
     "faq": [
       {
         "q": "Is Kling better at photorealism than ACT 3 AI?",
-        "a": "That framing mismatches the tools. Clip-first models compete on per-clip fidelity and are excellent at it. ACT 3 AI's output quality depends on which generation engine a shot is routed to — it integrates Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1 — and its own contribution is control, consistency, and structure across the whole film."
+        "a": "That framing mismatches the tools. Clip-first models compete on per-clip fidelity and are excellent at it. ACT 3 AI's output quality depends on which generation engine a shot is routed to — it integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni — and its own contribution is control, consistency, and structure across the whole film."
       },
       {
         "q": "Can I make a feature-length film with a clip generator?",
@@ -1524,7 +1524,7 @@
     "contentType": "Comparison",
     "keyValue": "Serious_Production",
     "updated": "2026-12-11",
-    "words": 1545,
+    "words": 1543,
     "faq": [
       {
         "q": "What is the core difference between ACT 3 AI and LTX Studio?",
@@ -1544,7 +1544,7 @@
       },
       {
         "q": "Does ACT 3 AI lock us to one video model?",
-        "a": "No. It routes across Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, on a deliberately engine-agnostic, swappable adapter layer."
+        "a": "No. It routes across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, on a deliberately engine-agnostic, swappable adapter layer."
       },
       {
         "q": "What if we don't have the crew to execute?",
@@ -1645,7 +1645,7 @@
     "contentType": "Comparison",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1494,
+    "words": 1490,
     "faq": [
       {
         "q": "Is ACT 3 AI a replacement for Pika?",
@@ -1653,7 +1653,7 @@
       },
       {
         "q": "Does ACT 3 AI generate its own video, or use other models?",
-        "a": "It orchestrates. The platform integrates Flux, Stable Diffusion SDXL, Runway, Google Veo 3, Hunyuan, and Wan 2.1, and routes each shot to the engine best suited to its style and complexity — with auto-selection favoring the cheapest engine that meets your quality constraint."
+        "a": "It orchestrates. The platform integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and routes each shot to the engine best suited to its style and complexity — with auto-selection favoring the cheapest engine that meets your quality constraint."
       },
       {
         "q": "How long can a project be in ACT 3 AI?",
@@ -1684,7 +1684,7 @@
     "contentType": "Guide",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1581,
+    "words": 1578,
     "faq": [
       {
         "q": "Do I need to know filmmaking to do AI filmmaking?",
@@ -1704,7 +1704,7 @@
       },
       {
         "q": "Which AI video model is best?",
-        "a": "There is no single answer, which is why serious pipelines use several and route per shot. ACT 3 AI integrates Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1 and selects based on style and complexity."
+        "a": "There is no single answer, which is why serious pipelines use several and route per shot. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni and selects based on style and complexity."
       },
       {
         "q": "Can I combine AI with real footage or my own 3D work?",
@@ -1809,7 +1809,7 @@
     "contentType": "Comparison",
     "keyValue": "Serious_Production",
     "updated": "2026-12-11",
-    "words": 1320,
+    "words": 1319,
     "faq": [
       {
         "q": "What is the best AI video generator for professional work?",
@@ -1825,7 +1825,7 @@
       },
       {
         "q": "Does it lock me into one AI model?",
-        "a": "No. It routes across Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1, choosing per shot, with an adapter layer and engine-agnostic architecture so back-ends can be swapped as the market moves."
+        "a": "No. It routes across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, choosing per shot, with an adapter layer and engine-agnostic architecture so back-ends can be swapped as the market moves."
       },
       {
         "q": "How do studios control spend?",
@@ -1934,7 +1934,7 @@
     "contentType": "Guide",
     "keyValue": "FullLength_Preview",
     "updated": "2026-12-11",
-    "words": 1460,
+    "words": 1459,
     "faq": [
       {
         "q": "What is the single biggest thing clip-quality reviews miss?",
@@ -1950,7 +1950,7 @@
       },
       {
         "q": "Does model choice matter more than platform choice?",
-        "a": "Increasingly, no. Models change fast, and platform-level routing across Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1 with an engine-agnostic adapter layer means the platform absorbs model churn on your behalf."
+        "a": "Increasingly, no. Models change fast, and platform-level routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni with an engine-agnostic adapter layer means the platform absorbs model churn on your behalf."
       },
       {
         "q": "What should a marketing team specifically look for?",
@@ -2215,11 +2215,11 @@
     "contentType": "Landing_Page",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1480,
+    "words": 1479,
     "faq": [
       {
         "q": "Is this a replacement for our clip generator?",
-        "a": "It routes to those engines rather than replacing them — Veo 3, Runway, FLUX, Hunyuan, Wan 2.1. What it replaces is the manual pipeline around them."
+        "a": "It routes to those engines rather than replacing them — Seedance, Veo 3.1, Grok Imagine and Gemini Omni. What it replaces is the manual pipeline around them."
       },
       {
         "q": "Can we keep client work separated?",
@@ -2258,7 +2258,7 @@
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
     "updated": "2026-12-11",
-    "words": 1625,
+    "words": 1624,
     "faq": [
       {
         "q": "What is the best AI filmmaking software for a full-length movie?",
@@ -2500,7 +2500,7 @@
     "contentType": "Comparison",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1276,
+    "words": 1274,
     "faq": [
       {
         "q": "Can ACT 3 AI make a talking-head explainer?",
@@ -2656,7 +2656,7 @@
     "contentType": "Guide",
     "keyValue": "Serious_Production",
     "updated": "2026-12-11",
-    "words": 1902,
+    "words": 1894,
     "faq": [
       {
         "q": "How long does an end-to-end AI film workflow take?",
@@ -2695,7 +2695,7 @@
     "contentType": "Guide",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1523,
+    "words": 1519,
     "faq": [
       {
         "q": "Is AI filmmaking just typing prompts?",
@@ -2707,7 +2707,7 @@
       },
       {
         "q": "Which AI video model does it use?",
-        "a": "A good pipeline uses several. ACT 3 AI integrates Google Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1, and routes per shot based on style and complexity rather than locking you to one engine."
+        "a": "A good pipeline uses several. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and routes per shot based on style and complexity rather than locking you to one engine."
       },
       {
         "q": "How do characters stay consistent across hundreds of shots?",
@@ -2812,7 +2812,7 @@
     "contentType": "Comparison",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1599,
+    "words": 1596,
     "faq": [
       {
         "q": "Is cinematic AI just a more expensive avatar tool?",
@@ -2824,7 +2824,7 @@
       },
       {
         "q": "Does cinematic AI still use the same underlying video models?",
-        "a": "Often yes. ACT 3 AI integrates Google Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, and routes each shot to the engine that best fits its style and complexity. The difference is what gets sent to those models — a fully composed shot spec rather than a bare sentence."
+        "a": "Often yes. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and routes each shot to the engine that best fits its style and complexity. The difference is what gets sent to those models — a fully composed shot spec rather than a bare sentence."
       },
       {
         "q": "How do I keep a character looking the same across a whole film?",
@@ -2851,7 +2851,7 @@
     "contentType": "Use_Case",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1366,
+    "words": 1365,
     "faq": [
       {
         "q": "Can I generate a whole script's worth of shots in one action?",
@@ -2972,7 +2972,7 @@
     "contentType": "How_To",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1345,
+    "words": 1344,
     "faq": [
       {
         "q": "What is the single highest-payback thing to automate first?",
@@ -3050,7 +3050,7 @@
     "contentType": "Guide",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1528,
+    "words": 1524,
     "faq": [
       {
         "q": "What's the single most important criterion?",
@@ -3206,7 +3206,7 @@
     "contentType": "Guide",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1694,
+    "words": 1697,
     "faq": [
       {
         "q": "Is it cheaper to lock references or to regenerate video?",
@@ -3366,7 +3366,7 @@
     "contentType": "Landing_Page",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1619,
+    "words": 1617,
     "faq": [
       {
         "q": "What is automated video production software?",
@@ -3483,7 +3483,7 @@
     "contentType": "Comparison",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1449,
+    "words": 1444,
     "faq": [
       {
         "q": "Is there an AI video tool that does the whole pipeline?",
@@ -3491,7 +3491,7 @@
       },
       {
         "q": "Do pipeline tools use their own video model?",
-        "a": "Not necessarily, and that is a feature. ACT 3 AI routes across Veo 3, Runway, FLUX, SDXL, Hunyuan and Wan 2.1 with an engine-agnostic, swappable architecture — so improvements in any model reach your production without changing your workflow. Note that some prompt-to-video services come and go; Sora is winding down in 2026, which is exactly the risk a routed, multi-model approach hedges."
+        "a": "Not necessarily, and that is a feature. ACT 3 AI routes across Seedance, Veo 3.1, Grok Imagine and Gemini Omni with an engine-agnostic, swappable architecture — so improvements in any model reach your production without changing your workflow. Note that some prompt-to-video services come and go; Sora is winding down in 2026, which is exactly the risk a routed, multi-model approach hedges."
       },
       {
         "q": "Will automation take away my creative control?",
@@ -3522,7 +3522,7 @@
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
     "updated": "2026-12-11",
-    "words": 1388,
+    "words": 1384,
     "faq": [
       {
         "q": "Does ACT 3 support enterprise SSO and tenancy isolation?",
@@ -3600,7 +3600,7 @@
     "contentType": "How_To",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1534,
+    "words": 1533,
     "faq": [
       {
         "q": "Can AI turn a script into a video automatically?",
@@ -3639,7 +3639,7 @@
     "contentType": "How_To",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1326,
+    "words": 1323,
     "faq": [
       {
         "q": "What is a first frame in AI video generation?",
@@ -3651,7 +3651,7 @@
       },
       {
         "q": "Which image model should generate the frames?",
-        "a": "It depends on style and complexity, which is why routing helps more than picking one. ACT 3 AI integrates FLUX, Stable Diffusion SDXL, Runway, Google Veo 3, Hunyuan and Wan 2.1, and selects per shot."
+        "a": "It depends on style and complexity, which is why routing helps more than picking one. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and selects per shot."
       },
       {
         "q": "How do I stop characters changing between frames?",
@@ -3717,7 +3717,7 @@
     "contentType": "Comparison",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1439,
+    "words": 1435,
     "faq": [
       {
         "q": "What's the main difference between Fliki-style tools and ACT 3 AI?",
@@ -3799,7 +3799,7 @@
     "contentType": "Guide",
     "keyValue": "Serious_Production",
     "updated": "2026-12-11",
-    "words": 1887,
+    "words": 1880,
     "faq": [
       {
         "q": "Is generative AI actually used in released film and TV, or only in experiments?",
@@ -3811,7 +3811,7 @@
       },
       {
         "q": "What AI models are used to generate film shots?",
-        "a": "Production pipelines route across several rather than committing to one: Google Veo 3, Runway, Flux, Stable Diffusion SDXL, Hunyuan and Wan 2.1. Different shots suit different engines on style, complexity, and cost, which is why multi-model routing matters more than any single model choice."
+        "a": "Production pipelines route across several rather than committing to one: Seedance, Veo 3.1, Grok Imagine and Gemini Omni. Different shots suit different engines on style, complexity, and cost, which is why multi-model routing matters more than any single model choice."
       },
       {
         "q": "What is the biggest obstacle to AI in serious production?",
@@ -3994,7 +3994,7 @@
     "contentType": "How_To",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1706,
+    "words": 1705,
     "faq": [
       {
         "q": "Can I keep a character consistent with prompting alone?",
@@ -4102,7 +4102,7 @@
   },
   {
     "slug": "login_model_flux",
-    "title": "One Login, Every Model: Veo, Runway, Flux, and More",
+    "title": "One Login, Every Model: Seedance, Veo, Grok Imagine, and More",
     "description": "Yes, you can run the major AI video and image models from one tool instead of holding a separate subscription, login, and credit balance for each.",
     "targetQuery": "one tool for all ai video models",
     "persona": "Marketing Team",
@@ -4111,11 +4111,11 @@
     "contentType": "Landing_Page",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1265,
+    "words": 1299,
     "faq": [
       {
-        "q": "Is there one tool that includes Veo, Runway, and Flux together?",
-        "a": "Yes. ACT 3 AI integrates Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1 under a single account and credit pool, with routing that picks an engine per shot."
+        "q": "Is there one tool that includes Seedance, Veo and Grok Imagine together?",
+        "a": "Yes. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni for video, and Nano Banana, GPT Image and Seedream for stills, under a single account and credit pool, with routing that picks an engine per shot."
       },
       {
         "q": "Can I choose which model renders a specific shot?",
@@ -4154,7 +4154,7 @@
     "contentType": "Comparison",
     "keyValue": "Serious_Production",
     "updated": "2026-12-11",
-    "words": 1353,
+    "words": 1348,
     "faq": [
       {
         "q": "What is the best LTX Studio alternative for full-length TV production?",
@@ -4162,7 +4162,7 @@
       },
       {
         "q": "Does ACT 3 replace Runway or Veo?",
-        "a": "No — it orchestrates them. ACT 3 routes shots across Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, and contributes the layer around generation: structure, consistency, automation, assembly, and full-runtime review."
+        "a": "No — it orchestrates them. ACT 3 routes shots across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and contributes the layer around generation: structure, consistency, automation, assembly, and full-runtime review."
       },
       {
         "q": "Can our whole crew work in one production?",
@@ -4193,7 +4193,7 @@
     "contentType": "Comparison",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1295,
+    "words": 1268,
     "faq": [
       {
         "q": "What is the closest direct alternative to Luma Dream Machine?",
@@ -4201,7 +4201,7 @@
       },
       {
         "q": "Can I keep using Dream Machine inside a production platform?",
-        "a": "ACT 3 AI's adapter layer for cloud text-to-video APIs includes Luma Dream Machine, alongside Runway and Google Veo 3, with automatic selection of a suitable engine per shot."
+        "a": "Not as an engine: ACT 3 AI generates with Seedance, Veo, Grok Imagine and Gemini Omni, with automatic selection of a suitable engine per shot."
       },
       {
         "q": "Why do my characters look different in every clip?",
@@ -4232,7 +4232,7 @@
     "contentType": "Guide",
     "keyValue": "Movie_In_3_Hours",
     "updated": "2026-12-11",
-    "words": 1705,
+    "words": 1701,
     "faq": [
       {
         "q": "How many shots is a full-length AI movie?",
@@ -4466,7 +4466,7 @@
     "contentType": "Comparison",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1411,
+    "words": 1409,
     "faq": [
       {
         "q": "Is ACT 3 AI a direct Pictory replacement?",
@@ -4747,7 +4747,7 @@
     "contentType": "Guide",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1416,
+    "words": 1415,
     "faq": [
       {
         "q": "How do you calculate ROI on AI video?",
@@ -4825,7 +4825,7 @@
     "contentType": "Use_Case",
     "keyValue": "FullLength_Preview",
     "updated": "2026-12-11",
-    "words": 1726,
+    "words": 1725,
     "faq": [
       {
         "q": "What is a faceless YouTube channel?",
@@ -4864,7 +4864,7 @@
     "contentType": "Comparison",
     "keyValue": "FullLength_Preview",
     "updated": "2026-12-11",
-    "words": 1415,
+    "words": 1406,
     "faq": [
       {
         "q": "Can Runway make long videos?",
@@ -4872,7 +4872,7 @@
       },
       {
         "q": "What is the best Runway alternative for long-form video?",
-        "a": "For full-length work, a production platform rather than a generator — one with a project hierarchy, cross-shot consistency, automatic assembly, and full-runtime review. ACT 3 AI is built for that case and still includes Runway as one of its generation engines."
+        "a": "For full-length work, a production platform rather than a generator — one with a project hierarchy, cross-shot consistency, automatic assembly, and full-runtime review. ACT 3 AI is built for that case, with Seedance, Veo, Grok Imagine and Gemini Omni as its generation engines."
       },
       {
         "q": "Can I really watch a two-hour piece while it's still in production?",
@@ -4903,11 +4903,11 @@
     "contentType": "Comparison",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1394,
+    "words": 1388,
     "faq": [
       {
         "q": "Is ACT 3 AI a replacement for Runway, or does it use it?",
-        "a": "Both, depending on how you look at it. ACT 3 AI integrates Runway alongside Google Veo 3, FLUX, SDXL, Hunyuan, and Wan 2.1, and routes each shot to a suitable engine. You replace the workflow, not necessarily the model you liked."
+        "a": "A replacement. ACT 3 AI does not run Runway: it generates with Seedance, Veo 3.1, Grok Imagine and Gemini Omni and routes each shot to a suitable engine. You replace the workflow, not just the model."
       },
       {
         "q": "Can an agency keep client projects separated?",
@@ -4985,7 +4985,7 @@
     "contentType": "Guide",
     "keyValue": "Serious_Production",
     "updated": "2026-12-11",
-    "words": 1632,
+    "words": 1630,
     "faq": [
       {
         "q": "How many videos can a small agency team realistically produce?",
@@ -5063,7 +5063,7 @@
     "contentType": "Use_Case",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1662,
+    "words": 1661,
     "faq": [
       {
         "q": "How fast can I actually make a product launch video with AI?",
@@ -5141,7 +5141,7 @@
     "contentType": "Comparison",
     "keyValue": "General",
     "updated": "2026-12-11",
-    "words": 1402,
+    "words": 1395,
     "faq": [
       {
         "q": "Is Sora really being discontinued?",
@@ -5153,7 +5153,7 @@
       },
       {
         "q": "Do I have to give up the models I like?",
-        "a": "No. ACT 3 AI provides access to Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, and lets routing choose per shot — so you can keep using a preferred engine where it is strongest."
+        "a": "No. ACT 3 AI provides access to Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and lets routing choose per shot — so you can keep using a preferred engine where it is strongest."
       },
       {
         "q": "Can I still work in Blender or Premiere?",
@@ -5219,7 +5219,7 @@
     "contentType": "Use_Case",
     "keyValue": "Movie_In_3_Hours",
     "updated": "2026-12-11",
-    "words": 1738,
+    "words": 1737,
     "faq": [
       {
         "q": "How many video ad variants can I realistically test?",
@@ -5297,7 +5297,7 @@
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
     "updated": "2026-12-11",
-    "words": 1353,
+    "words": 1347,
     "faq": [
       {
         "q": "Does ACT 3 offer a white-label AI video platform?",
@@ -5309,7 +5309,7 @@
       },
       {
         "q": "Which video models does the platform run?",
-        "a": "Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, with per-shot routing chosen by style and complexity, and auto-selection of the cheapest engine meeting the quality constraint. The architecture is deliberately engine-agnostic with swappable back-ends."
+        "a": "Seedance, Veo 3.1, Grok Imagine and Gemini Omni, with per-shot routing chosen by style and complexity, and auto-selection of the cheapest engine meeting the quality constraint. The architecture is deliberately engine-agnostic with swappable back-ends."
       },
       {
         "q": "Who owns content generated on the platform?",
@@ -5414,7 +5414,7 @@
     "contentType": "Comparison",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1338,
+    "words": 1337,
     "faq": [
       {
         "q": "Is auto-generated prompting worse than a skilled human prompt?",
@@ -5453,7 +5453,7 @@
     "contentType": "Guide",
     "keyValue": "Automation",
     "updated": "2026-12-11",
-    "words": 1321,
+    "words": 1316,
     "faq": [
       {
         "q": "Can Veo prompts be generated automatically from a screenplay?",
@@ -5469,7 +5469,7 @@
       },
       {
         "q": "Does this work for models other than Veo?",
-        "a": "Yes. Routing covers Veo 3, Runway, FLUX, SDXL, Hunyuan and Wan 2.1, with an adapter layer per engine and automatic selection based on style, complexity and cost."
+        "a": "Yes. Routing covers Seedance, Veo 3.1, Grok Imagine and Gemini Omni, with an adapter layer per engine and automatic selection based on style, complexity and cost."
       },
       {
         "q": "How does prompt automation help with continuity?",

@@ -51,7 +51,7 @@ A studio-grade production platform has to survive four pressures. Score any cand
 | **Sets** | Generated environments | Set library with 2D images, 3D Blender models, procedural "City on Rails" and "Building on Rails"; sets explicitly linked to scenes |
 | **Character consistency** | Character definitions | Per-character LoRA training; wardrobe variants per scene; AI casting and clothing |
 | **Performance** | — | Marker-less full-body mocap from phone or webcam; facial capture via NVIDIA Audio2Face; script-driven TTS driving lipsync |
-| **Generation engines** | Provider-selected | Routing across Veo 3, Runway, Flux, SDXL, Hunyuan, Wan 2.1; swappable, engine-agnostic adapter layer |
+| **Generation engines** | Provider-selected | Routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni; swappable, engine-agnostic adapter layer |
 | **Assembly & review** | Sequence preview | Automatic scene/episode assembly; zoomable timeline from full-feature overview to single frame; selection-based playback |
 | **Teams & IP** | Team plans | Organization owns all projects and generated assets; permissions for Read, Modify, Run AI, Use Credits, Billing, Owner; version history; lock-down of approved scenes and shots; SAML SSO and multi-tenant isolation |
 | **Interchange** | Export video | FDX, PDF, EDL, MP4/MOV; shot-list export toward Adobe Premiere; round-trip Blender sync; 4K ProRes masters |
@@ -102,7 +102,7 @@ The Organization owns all projects, content, and generated assets, per the Terms
 
 **Does ACT 3 AI lock us to one video model?**
 
-No. It routes across Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, on a deliberately engine-agnostic, swappable adapter layer.
+No. It routes across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, on a deliberately engine-agnostic, swappable adapter layer.
 
 **What if we don't have the crew to execute?**
 

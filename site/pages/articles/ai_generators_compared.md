@@ -64,7 +64,7 @@ ACT 3 AI is a hosted web app for script-to-screen video production. Its mission 
 
 **What it automates above the shot:** script import (Final Draft, PDF, plain text) or free-form intake — paste an article, a brief, a web page, or raw copy — expanded by AI into a logline, theme, acts, beats, scenes, and dialogue shaped to a target duration you set. A Beat → Scene → Shot planner auto-computes the shot list with camera settings, lens, movement, and framing attached, drawn from a 22-type canonical shot grammar.
 
-**What it automates below the shot:** shot-level prompt assembly bundles narrative, style, camera, lighting, audio, and motion into a single composed prompt. Multi-model routing selects the best engine per shot across Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1 — with cost optimization choosing the cheapest engine that meets the quality bar, so nobody on your team has to track which model is best this quarter.
+**What it automates below the shot:** shot-level prompt assembly bundles narrative, style, camera, lighting, audio, and motion into a single composed prompt. Multi-model routing selects the best engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni — with cost optimization choosing the cheapest engine that meets the quality bar, so nobody on your team has to track which model is best this quarter.
 
 **What it automates after the shot:** built-in text-to-speech generates spoken lines from the script and embeds them into the rendered timeline, driving lipsync duration. Approved shots are stitched with automatic transitions and audio into a production-ready cut. Exports cover 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagram, plus EDL and MP4/MOV for handoff.
 

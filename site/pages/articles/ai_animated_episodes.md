@@ -78,7 +78,7 @@ Sets live in a unified directory with hierarchical organization (Country > City 
 
 ### Generation and assembly
 
-Shots route across multiple engines — Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1 — with background job queueing so high-volume renders run on GPU nodes while you keep working. Approved shots are automatically assembled into scenes and episodes with transitions and audio, then output as 4K ProRes masters per shot, scene, episode or season, with ABR encoding and immediate playback.
+Shots route across multiple engines — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — with background job queueing so high-volume renders run on GPU nodes while you keep working. Approved shots are automatically assembled into scenes and episodes with transitions and audio, then output as 4K ProRes masters per shot, scene, episode or season, with ABR encoding and immediate playback.
 
 ## Running a series, not just an episode
 

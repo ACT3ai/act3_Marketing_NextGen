@@ -78,7 +78,7 @@ This is the step that decides whether AI filmmaking is a craft or a data-entry j
 
 ## Stage 4: Generation — how a shot becomes video
 
-Each shot is dispatched to a generative engine. There is no single best model, so a pipeline routes intelligently: multi-model generative routing picks the engine per shot based on style and complexity, across engines including **Google Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1**.
+Each shot is dispatched to a generative engine. There is no single best model, so a pipeline routes intelligently: multi-model generative routing picks the engine per shot based on style and complexity, across engines including **Seedance, Veo 3.1, Grok Imagine and Gemini Omni**.
 
 Alongside the video:
 
@@ -130,7 +130,7 @@ The pre-production stage is where the collapse happens: work that traditionally 
 
 **Which AI video model does it use?**
 
-A good pipeline uses several. ACT 3 AI integrates Google Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1, and routes per shot based on style and complexity rather than locking you to one engine.
+A good pipeline uses several. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and routes per shot based on style and complexity rather than locking you to one engine.
 
 **How do characters stay consistent across hundreds of shots?**
 

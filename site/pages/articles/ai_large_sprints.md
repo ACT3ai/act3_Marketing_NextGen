@@ -86,7 +86,7 @@ Credits are the billing unit, and the platform surfaces cost at the point of dec
 - **Three-stage content moderation** scanning prompts before generation, scripts before production, and finished outputs before download, with auto-redact or admin review.
 - **Private assets** — sets can be kept private within the organization rather than shared, and community discovery is opt-in and admin-approved.
 - **Interop** — import/export across FDX, PDF, EDL, MP4/MOV and project archives, with Premiere Pro and DaVinci Resolve compatibility and shot-list export to Premiere.
-- **Multi-model access** under one contract — Veo 3, Runway, FLUX, SDXL, Hunyuan, Wan 2.1 — with routing that selects an engine per shot, so model churn is the platform's problem rather than a procurement cycle.
+- **Multi-model access** under one contract — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — with routing that selects an engine per shot, so model churn is the platform's problem rather than a procurement cycle.
 
 ## A 30-day rollout plan
 

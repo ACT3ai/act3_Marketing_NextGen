@@ -71,7 +71,7 @@ This is ACT 3 AI's central strength, so it's worth being concrete about what's u
 - **Render mode per shot.** Choose 3D characters on a 2D background, a full 3D environment, generative AI only, or a hybrid — per shot.
 - **Style presets.** Cinematic realism, 3D animated, cartoon 2D, or anime, with every parameter overridable and style-reference images for brand alignment.
 
-Underneath, shots route across Google Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1 — the platform picks a suitable engine per shot rather than locking you to one model.
+Underneath, shots route across Seedance, Veo 3.1, Grok Imagine and Gemini Omni — the platform picks a suitable engine per shot rather than locking you to one model.
 
 ## Marketing-team practicalities
 

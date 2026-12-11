@@ -57,7 +57,7 @@ Its editor timeline zooms from a full-feature overview down to single-frame deta
 
 Underneath that: script import (FDX, PDF, text) or AI expansion from a premise to a target duration; a Show ▸ Season ▸ Episode ▸ Scene ▸ Shot hierarchy; a Beat → Scene → Shot planner that auto-computes shot lists with camera, lens, movement, and framing; a 22-type canonical shot grammar; a Figma-style top-down canvas for blocking with movement splines and camera cones of vision; per-character LoRA training for consistency across dozens of renders; wardrobe variants per scene; TTS dialogue driving lipsync; and marker-less mocap from phone or webcam video.
 
-It is also model-agnostic — routing across Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1 — so it is not a bet on one engine. Exports cover FDX, PDF, EDL, MP4/MOV, 4K ProRes masters, shot-list export toward Adobe Premiere, and round-trip Blender sync.
+It is also model-agnostic — routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni — so it is not a bet on one engine. Exports cover FDX, PDF, EDL, MP4/MOV, 4K ProRes masters, shot-list export toward Adobe Premiere, and round-trip Blender sync.
 
 **Best for:** features, series, anything where shot count runs into the hundreds.
 **Not for:** a single 15-second piece, where the setup is overhead.
@@ -82,19 +82,19 @@ Node-graph generation you run yourself, with regional masking and ControlNets. N
 
 ### 5. Hunyuan Video — open-weight generation with independence
 
-An open-weight video model that can be run locally or through a provider. Attractive for filmmakers who want to avoid single-vendor dependence. Same caveat as self-hosted node workflows: it generates, it does not produce. Integrated in ACT 3 AI.
+An open-weight video model that can be run locally or through a provider. Attractive for filmmakers who want to avoid single-vendor dependence. Same caveat as self-hosted node workflows: it generates, it does not produce.
 
 ### 6. Wan 2.1 — another strong open-weight option
 
-Similar profile to Hunyuan: open-weight generation, useful as part of a multi-model strategy rather than as a pipeline. Integrated in ACT 3 AI, so you can route to it per shot.
+Similar profile to Hunyuan: open-weight generation, useful as part of a multi-model strategy rather than as a pipeline. ACT 3 AI does not offer Wan; you would self-host it or use another provider.
 
 ### 7. Luma Dream Machine — fast, accessible generation
 
-A cloud text-to-video service in the same category as Veo 3 and Runway, referenced in ACT 3 AI's adapter layer for cloud T2V APIs. Clip-scale, quick, good for iteration.
+A cloud text-to-video service in the same category as Veo 3 and Runway. Clip-scale, quick, good for iteration.
 
 ### 8. Flux / Stable Diffusion SDXL — for the first frames, not the motion
 
-Still-image models. They matter to filmmakers because a good first frame is often what determines whether a generated shot works at all. ACT 3 AI uses this layer directly — auto-generating first frames and the prompts for them — which is one of the more tedious manual steps a solo workflow carries.
+Still-image models. They matter to filmmakers because a good first frame is often what determines whether a generated shot works at all. ACT 3 AI uses this layer directly, with its own image models (Nano Banana, GPT Image, Seedream) — auto-generating first frames and the prompts for them — which is one of the more tedious manual steps a solo workflow carries.
 
 ### 9. LTX Studio — pre-visualization, not final production
 
@@ -126,7 +126,7 @@ Script-to-boards tools produce planning artifacts, not final renders. Worth a sl
 
 **What is the best AI video generator for making an actual film?**
 
-For a full-length film, the generator is the smaller half of the problem. A production platform — ACT 3 AI, in this list — is the answer, because it adds structure, consistency, assembly, and full-runtime review on top of generators like Veo 3 and Runway.
+For a full-length film, the generator is the smaller half of the problem. A production platform — ACT 3 AI, in this list — is the answer, because it adds structure, consistency, assembly, and full-runtime review on top of generators like Seedance and Veo.
 
 **Can any AI tool generate a two-hour movie in one go?**
 
@@ -138,7 +138,7 @@ Not with prompts. Structurally: per-character LoRA training, defined wardrobe va
 
 **Do I have to pick one model?**
 
-No, and you shouldn't. ACT 3 AI routes across Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, selecting per shot by style and complexity on a deliberately swappable adapter layer.
+No, and you shouldn't. ACT 3 AI routes across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, selecting per shot by style and complexity on a deliberately swappable adapter layer.
 
 **What if I only make short films?**
 

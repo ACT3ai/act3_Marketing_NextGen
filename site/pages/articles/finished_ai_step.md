@@ -103,7 +103,7 @@ ACT 3 AI is a hosted web app built around exactly that observation. It automates
 - **Automatic first frames.** First frames are generated for you, matched to the shot's set, characters, and framing — removing the single most laborious step at scale.
 - **Automatic prompt assembly.** A "Mega Prompt" composer bundles narrative, style, camera, lighting, audio, and motion data into one multi-modal prompt per shot. Prompts for both the videos and the first frames are generated automatically.
 - **Automatic character sheets with the right outfits.** Characters are defined once with wardrobe variants per scene, and per-character LoRA training keeps them identical across dozens of renders.
-- **Multi-model routing.** The platform selects an appropriate engine per shot across Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, choosing the cheapest engine that meets your quality constraints.
+- **Multi-model routing.** The platform selects an appropriate engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, choosing the cheapest engine that meets your quality constraints.
 - **Dialogue and performance.** Built-in text-to-speech generates spoken lines and drives lipsync duration, with audio-driven facial animation and markerless full-body motion capture from ordinary video.
 - **Automatic assembly and export.** Approved shots are stitched with transitions and audio into a production-ready cut, with one-click export for 16:9, 9:16, and 1:1, plus ProRes masters and shot-list export to Adobe Premiere.
 

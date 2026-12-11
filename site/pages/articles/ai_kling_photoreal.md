@@ -70,7 +70,7 @@ Three failures show up in the same order every time:
 
 **You can watch the whole thing.** An entire 1-hour TV show or 2-hour movie can be reviewed on a unified Adobe Premiere timeline — zoom around the full runtime and watch the clips flow together. Notes become pacing notes instead of clip notes.
 
-**Models are a component, not the product.** ACT 3 AI routes shots across multiple engines — Google Veo 3, Runway, FLUX, SDXL, Hunyuan, Wan 2.1 — selecting per shot by style and complexity. The generative model layer is swappable by design, which is the sane posture in a market where the best model changes every few months.
+**Models are a component, not the product.** ACT 3 AI routes shots across multiple engines — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — selecting per shot by style and complexity. The generative model layer is swappable by design, which is the sane posture in a market where the best model changes every few months.
 
 ## Can you use both?
 
@@ -95,7 +95,7 @@ If you already have a clip you love, ACT 3 AI's import/export bridge (FDX, PDF, 
 
 **Is Kling better at photorealism than ACT 3 AI?**
 
-That framing mismatches the tools. Clip-first models compete on per-clip fidelity and are excellent at it. ACT 3 AI's output quality depends on which generation engine a shot is routed to — it integrates Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1 — and its own contribution is control, consistency, and structure across the whole film.
+That framing mismatches the tools. Clip-first models compete on per-clip fidelity and are excellent at it. ACT 3 AI's output quality depends on which generation engine a shot is routed to — it integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni — and its own contribution is control, consistency, and structure across the whole film.
 
 **Can I make a feature-length film with a clip generator?**
 

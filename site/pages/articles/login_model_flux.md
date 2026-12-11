@@ -1,5 +1,5 @@
 ---
-title: "One Login, Every Model: Veo, Runway, Flux, and More"
+title: "One Login, Every Model: Seedance, Veo, Grok Imagine, and More"
 description: "Yes, you can run the major AI video and image models from one tool instead of holding a separate subscription, login, and credit balance for each."
 keywords: ["one tool for all ai video models", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
@@ -19,9 +19,9 @@ article_key_value: "General"
 {/* GENERATED FILE -- do not edit here.
     Source: <seo corpus>/login_model_flux/login_model_flux.md
     Regenerate with: node scripts/sync-articles.js */}
-# One Tool for All AI Video Models: Veo, Runway, Flux, and More Under One Login
+# One Tool for All AI Video Models: Seedance, Veo, Grok Imagine, and More Under One Login
 
-**Short answer:** yes, you can run the major AI video and image models from one tool instead of holding a separate subscription, login, and credit balance for each. ACT 3 AI integrates Google Veo 3, Runway, Flux, Stable Diffusion SDXL, Hunyuan, and Wan 2.1 behind a single account, a single credit pool, and a single project structure — and routes each shot to the engine that best fits its style and complexity, with auto-selection able to pick the cheapest engine that still meets your quality constraints.
+**Short answer:** yes, you can run the major AI video and image models from one tool instead of holding a separate subscription, login, and credit balance for each. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni behind a single account, a single credit pool, and a single project structure — and routes each shot to the engine that best fits its style and complexity, with auto-selection able to pick the cheapest engine that still meets your quality constraints.
 
 The reason this matters is not tidiness. It is three concrete costs of the multi-subscription approach:
 
@@ -35,14 +35,15 @@ An engine-agnostic layer turns model choice into a setting rather than a migrati
 
 | Model / engine | Typical role | Available in ACT 3 AI |
 | --- | --- | --- |
-| **Google Veo 3** | High-quality generative video | Yes |
-| **Runway** | Generative video | Yes |
-| **Flux** | Image generation, first frames | Yes |
-| **Stable Diffusion SDXL** | Image generation | Yes |
-| **Hunyuan** | Generative video | Yes |
-| **Wan 2.1** | Generative video | Yes |
+| **Seedance 2.0 / 2.5** | Generative video, 480p to 4K | Yes |
+| **Google Veo 3.1** | High-quality generative video with native audio | Yes |
+| **Grok Imagine** | Generative video and stills | Yes |
+| **Gemini Omni 1.2 Flash** | Fast draft-to-1080p video | Yes |
+| **Nano Banana / Nano Banana Pro** | Image generation, first frames | Yes |
+| **GPT Image** | Image generation, first frames | Yes |
+| **Seedream 5.0** | Image generation, first frames | Yes |
 
-The adapter layer spans cloud text-to-video APIs and on-prem GPU engines, so a new engine can be added without changing your project.
+The adapter layer spans cloud text-to-video APIs, so a new engine can be added without changing your project.
 
 <ArticleCTA />
 
@@ -90,9 +91,9 @@ The test to apply to any tool: *if the model you use today disappeared next quar
 
 ## FAQ
 
-**Is there one tool that includes Veo, Runway, and Flux together?**
+**Is there one tool that includes Seedance, Veo and Grok Imagine together?**
 
-Yes. ACT 3 AI integrates Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1 under a single account and credit pool, with routing that picks an engine per shot.
+Yes. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni for video, and Nano Banana, GPT Image and Seedream for stills, under a single account and credit pool, with routing that picks an engine per shot.
 
 **Can I choose which model renders a specific shot?**
 

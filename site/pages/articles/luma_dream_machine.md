@@ -67,7 +67,7 @@ For story-driven full videos, the alternative is a platform that treats a clip a
 
 **You can watch the whole thing.** An entire 1-hour TV show or 2-hour movie can be reviewed on a unified Adobe Premiere timeline — zoom around the full runtime and watch the clips flow together. That is how you find out whether the middle drags, and it is the thing no clip-first workflow can give you.
 
-**Models stay swappable.** Shots route across Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, chosen per shot by style and complexity, on a modular, engine-agnostic architecture. ACT 3 AI's adapter layer for cloud text-to-video APIs includes Luma Dream Machine among the supported engines — so moving to a platform does not mean abandoning a model you already like.
+**Models stay swappable.** Shots route across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, chosen per shot by style and complexity, on a modular, engine-agnostic architecture. Dream Machine itself is not one of them.
 
 ## Comparison at a glance
 
@@ -103,7 +103,7 @@ Other prompt-to-video models — Runway, Google Veo 3, Kling, Hunyuan, Wan 2.1 �
 
 **Can I keep using Dream Machine inside a production platform?**
 
-ACT 3 AI's adapter layer for cloud text-to-video APIs includes Luma Dream Machine, alongside Runway and Google Veo 3, with automatic selection of a suitable engine per shot.
+Not as an engine: ACT 3 AI generates with Seedance, Veo, Grok Imagine and Gemini Omni, with automatic selection of a suitable engine per shot.
 
 **Why do my characters look different in every clip?**
 

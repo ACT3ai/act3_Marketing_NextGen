@@ -81,7 +81,7 @@ Sets can be 2D image plates, 3D Blender models, or procedurally generated enviro
 
 ## Deliver every version
 
-Multi-model routing sends each shot to a suitable engine — Veo 3, Runway, FLUX, SDXL, Hunyuan, Wan 2.1 — by style and complexity. Approved shots assemble automatically with transitions and audio, cloud rendering produces 4K ProRes masters, and standard exports (MP4/MOV, EDL) carry the cut into Premiere Pro or DaVinci Resolve for final grade.
+Multi-model routing sends each shot to a suitable engine — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — by style and complexity. Approved shots assemble automatically with transitions and audio, cloud rendering produces 4K ProRes masters, and standard exports (MP4/MOV, EDL) carry the cut into Premiere Pro or DaVinci Resolve for final grade.
 
 Plan your aspect ratios before you compose shots: 16:9 for YouTube, 9:16 for TikTok and Reels, 1:1 for feed posts. Framing a close-up for vertical is a different composition, not a crop.
 

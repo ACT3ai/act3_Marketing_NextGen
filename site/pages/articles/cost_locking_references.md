@@ -35,7 +35,7 @@ All rates are ACT 3 AI credits at $1 = 500 credits. A still costs 22 credits ($0
 | Seedance 2.0 1080p | 1,946 | $3.892 | 88.5× | 19.9× |
 | Veo 3.1 1080p | 2,080 | $4.16 | 94.5× | 21.2× |
 
-The gap is not a flat hundredfold. It runs from 3.2× when a premium image model sits in front of a fast video tier, to 94.5× when a standard image model sits in front of 1080p. At 4K only Nano Banana Pro costs more (166 credits; Nano Banana 2 stays 22 at any size); even a 4K Nano Banana Pro still is about a twelfth of a 1080p video.
+The gap is not a flat hundredfold. It runs from 3.2× when a premium image model sits in front of a fast video tier, to 94.5× when a standard image model sits in front of 1080p. At 4K only Nano Banana Pro (166 credits) and GPT Image (260) cost more; Nano Banana 2 stays 22 at any size. Even a 4K GPT Image still is under a seventh of a 1080p video.
 
 <ArticleCTA />
 

@@ -62,7 +62,7 @@ ACT 3 AI is a hosted web app for script-to-screen production, and its differenti
 
 **It automates the assembly.** Approved shots are stitched with transitions and audio into a production-ready cut. Text-to-speech generates spoken lines from the script and embeds them directly into the rendered timeline, and lipsync is driven from that audio.
 
-**It routes to the right model automatically.** Rather than committing you to one engine, ACT 3 AI does multi-model generative routing across Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, selecting per shot by style and complexity — and the adapter layer is designed to pick the cheapest engine that meets the quality constraint. Your team never has to learn which model is good at what this month.
+**It routes to the right model automatically.** Rather than committing you to one engine, ACT 3 AI does multi-model generative routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, selecting per shot by style and complexity — and the adapter layer is designed to pick the cheapest engine that meets the quality constraint. Your team never has to learn which model is good at what this month.
 
 The honest scope note: automation is not autopilot. ACT 3 AI is explicitly human-in-the-loop — the machine proposes, you approve or override, at every level from act down to shot. That is a deliberate design choice, because fully unattended video is how brands ship something off-message. What you get back is review time instead of production time.
 

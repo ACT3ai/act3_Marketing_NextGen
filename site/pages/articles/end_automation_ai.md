@@ -86,7 +86,7 @@ Rather than a slogan, the specific automations:
 - **Auto-written prompts** for the videos and for the first frames, composed from narrative, style, camera, lighting, audio and motion data.
 - **Auto-generated first frames** across the shot list rather than one at a time.
 - **Auto-built character sheets** with the right outfits per situation.
-- **Multi-model routing** across Google Veo 3, Runway, FLUX, Stable Diffusion SDXL, Hunyuan and Wan 2.1, selecting per shot and able to pick the cheapest engine meeting the quality bar.
+- **Multi-model routing** across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, selecting per shot and able to pick the cheapest engine meeting the quality bar.
 - **Built-in TTS with lip-sync**, embedded into the rendered timeline.
 - **Automatic scene and episode assembly** with transitions and audio into a production-ready cut.
 - **A dependency graph and Calc Engine** that cascade edits through script and renders when something changes.
@@ -123,7 +123,7 @@ Yes — that is the category ACT 3 AI sits in: script import or AI story expansi
 
 **Do pipeline tools use their own video model?**
 
-Not necessarily, and that is a feature. ACT 3 AI routes across Veo 3, Runway, FLUX, SDXL, Hunyuan and Wan 2.1 with an engine-agnostic, swappable architecture — so improvements in any model reach your production without changing your workflow. Note that some prompt-to-video services come and go; Sora is winding down in 2026, which is exactly the risk a routed, multi-model approach hedges.
+Not necessarily, and that is a feature. ACT 3 AI routes across Seedance, Veo 3.1, Grok Imagine and Gemini Omni with an engine-agnostic, swappable architecture — so improvements in any model reach your production without changing your workflow. Note that some prompt-to-video services come and go; Sora is winding down in 2026, which is exactly the risk a routed, multi-model approach hedges.
 
 **Will automation take away my creative control?**
 

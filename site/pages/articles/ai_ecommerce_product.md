@@ -70,7 +70,7 @@ That distinction is the whole argument. A tool that generates a beautiful clip s
 - **Rough copy in, structured script out.** Import or paste product copy, an article, or a document; AI expansion turns it into a structured piece with beats, scenes, and shots.
 - **Automatic shot planning.** A beat-to-scene-to-shot planner auto-computes the shot list and embeds cinematography metadata — camera, lens, movement, framing — using a canonical grammar of 22 shot types with keyframed camera curves.
 - **Automatic prompt assembly.** A composed prompt per shot bundles narrative, style, camera, lighting, audio, and motion. Nobody on your team writes prompts by hand.
-- **Multi-model routing.** The platform selects an appropriate generative engine per shot across Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, choosing for quality constraints and cost rather than locking you to one vendor.
+- **Multi-model routing.** The platform selects an appropriate generative engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, choosing for quality constraints and cost rather than locking you to one vendor.
 - **Your product imagery as a set.** Sets can be 2D images you upload, with ground-plane alignment tools so composed elements sit correctly in the frame.
 - **Style presets and brand consistency.** Four built-in visual styles — Cinematic Realism, 3D Animated, Cartoon 2D, Anime — mapped to prompt templates, with every parameter override-able, plus uploadable style images to act as a visual mood board so a campaign holds together.
 - **Built-in narration.** Text-to-speech generates the voiceover from the script and embeds it in the timeline.

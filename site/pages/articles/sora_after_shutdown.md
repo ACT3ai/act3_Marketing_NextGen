@@ -26,7 +26,7 @@ article_key_value: "General"
 So the short answer for anyone searching "Sora alternative for filmmakers":
 
 - **If you only need clips**, Runway, Google Veo 3, Luma Dream Machine, Kling, and a self-hosted open-weights stack all generate short shots today. Pick on look and price.
-- **If you need to make a film**, the clip generator was never the hard part. Pick a platform that owns script → shot list → consistent characters → generated shots → assembled cut, and treats the underlying model as swappable. ACT 3 AI is built on exactly that architecture, with Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1 available under one roof.
+- **If you need to make a film**, the clip generator was never the hard part. Pick a platform that owns script → shot list → consistent characters → generated shots → assembled cut, and treats the underlying model as swappable. ACT 3 AI is built on exactly that architecture, with Seedance, Veo 3.1, Grok Imagine and Gemini Omni available under one roof.
 
 The rest of this page explains how to evaluate replacements without repeating the mistake.
 
@@ -69,7 +69,7 @@ There is no dishonest answer in that table. If you are cutting a 30-second exper
 
 ACT 3 AI is a hosted web app that takes a rough idea or a finished script and produces AI-generated video with control over beats, scenes, cinematography, lighting, and 3D sets. Its relevance to a Sora refugee is specific: **the model is a swappable component inside it, not the product.**
 
-**Multi-model access under one roof.** The platform integrates Google Veo 3, Runway, Flux, Stable Diffusion SDXL, Hunyuan, and Wan 2.1. Multi-model generative routing picks the best engine per shot based on style and complexity, and the adapter layer is explicitly engine-agnostic and swappable — designed so back-ends can be replaced without disturbing the project. When a model shuts down, deprecates, or gets undercut on price, your beats, scenes, shots, characters, and cinematography metadata are untouched.
+**Multi-model access under one roof.** The platform integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni. Multi-model generative routing picks the best engine per shot based on style and complexity, and the adapter layer is explicitly engine-agnostic and swappable — designed so back-ends can be replaced without disturbing the project. When a model shuts down, deprecates, or gets undercut on price, your beats, scenes, shots, characters, and cinematography metadata are untouched.
 
 **The structure you were maintaining by hand.** Import a script in Final Draft, PDF, or plain text, or start from a one-sentence premise and let AI story expansion build the beat sheet, scenes, and dialogue. The project is a real hierarchy — Show ▸ Season ▸ Episode ▸ Scene ▸ Shot — and every shot carries cinematography metadata: camera settings, lens choice, movement type, framing, drawn from a canonical grammar of 22 shot types.
 
@@ -99,7 +99,7 @@ For pure text-to-video clips, Google Veo 3, Runway, and Luma Dream Machine are t
 
 **Do I have to give up the models I like?**
 
-No. ACT 3 AI provides access to Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, and lets routing choose per shot — so you can keep using a preferred engine where it is strongest.
+No. ACT 3 AI provides access to Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and lets routing choose per shot — so you can keep using a preferred engine where it is strongest.
 
 **Can I still work in Blender or Premiere?**
 

@@ -69,7 +69,7 @@ This is the fidelity layer. Once the manor, the town, and the protagonist's coat
 
 ### Step 5 — Mass-automate the whole film
 
-This is the step that distinguishes an adaptation pipeline from a clip tool. Rather than generating shots one at a time, the platform automates the whole production: shot lists computed from beats and scenes, cinematography metadata attached per shot, first frames generated automatically, video prompts and first-frame prompts composed automatically, multi-model routing across Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1, TTS dialogue driving lipsync timing, and automatic scene and episode assembly with transitions and audio into a production-ready cut.
+This is the step that distinguishes an adaptation pipeline from a clip tool. Rather than generating shots one at a time, the platform automates the whole production: shot lists computed from beats and scenes, cinematography metadata attached per shot, first frames generated automatically, video prompts and first-frame prompts composed automatically, multi-model routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, TTS dialogue driving lipsync timing, and automatic scene and episode assembly with transitions and audio into a production-ready cut.
 
 **ACT 3 AI can import a script and build an entire three-hour movie in three hours.** For an adaptation, that number is the whole argument — because it means the full film is not a destination you reach once at the end. It is something you can have again tomorrow.
 

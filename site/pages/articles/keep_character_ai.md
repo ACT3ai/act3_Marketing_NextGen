@@ -84,7 +84,7 @@ If you want the tooling view of the same problem, see our companion guide to [AI
 
 Identity reads are contextual. Hold these steady inside a scene:
 
-* **One engine per sequence.** Do not mix models mid-scene unless you have a reason. ACT 3 AI routes across Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, but the sequence should be deliberate about it.
+* **One engine per sequence.** Do not mix models mid-scene unless you have a reason. ACT 3 AI routes across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, but the sequence should be deliberate about it.
 * **One style preset.** Cinematic Realism, 3D Animated, Cartoon 2D, and Anime read very differently; switching mid-scene destroys continuity.
 * **Consistent lighting.** Lighting that matches the background plate keeps faces reading the same.
 * **Consistent lens language.** Focal length changes apparent facial geometry.

@@ -92,7 +92,7 @@ Full-length review is only useful if the underlying film is coherent. In ACT 3 t
 - **Character consistency** — per-character LoRA training so a face stays identical across hundreds of renders, plus wardrobe variants defined per situation.
 - **Reusable sets** — 2D images, 3D Blender models, or procedural environments, organized hierarchically and linked to scenes.
 - **Automated assembly** — approved shots stitched into scenes and episodes with transitions and audio, and 4K ProRes masters produced per shot, scene, episode, or season.
-- **Multi-model routing** — Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, selected per shot rather than a single-model bet.
+- **Multi-model routing** — Seedance, Veo 3.1, Grok Imagine and Gemini Omni, selected per shot rather than a single-model bet.
 - **Export bridges** — FDX, PDF, EDL, MP4/MOV and post-production compatibility with Premiere Pro and DaVinci Resolve.
 
 ## Practical limits to plan around

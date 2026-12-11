@@ -86,7 +86,7 @@ ACT 3 AI is built around exactly this pipeline, and its defining strength is tha
 
 **Auto character sheets with the right outfits.** Characters carry appearance, personality, voice, and wardrobe variants per scene ("Evening Party," "Working in Office"). Per-character LoRA training keeps a face identical across dozens of renders — the thing that makes a batch of 200 shots look like one film instead of 200 experiments.
 
-**Batch execution.** Background job queueing keeps the UI responsive while high-volume renders run on dedicated GPU nodes. Multi-model routing selects a suitable engine per shot across Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1. A render queue shows predicted spend so you approve or postpone by budget. A progress panel gives live logs, percent complete, and a cancel button that reclaims credits instantly. Tagging enables bulk operations — render everything tagged at once.
+**Batch execution.** Background job queueing keeps the UI responsive while high-volume renders run on dedicated GPU nodes. Multi-model routing selects a suitable engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni. A render queue shows predicted spend so you approve or postpone by budget. A progress panel gives live logs, percent complete, and a cancel button that reclaims credits instantly. Tagging enables bulk operations — render everything tagged at once.
 
 **Assembly and delivery.** Approved shots are stitched with transitions and audio into a production-ready cut. Built-in TTS generates dialogue and drives lip-sync duration. Export covers FDX, PDF, EDL, MP4/MOV and project archives, with one-click social formats at 16:9, 9:16, and 1:1.
 

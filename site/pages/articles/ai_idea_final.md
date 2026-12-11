@@ -109,7 +109,7 @@ Steps 3, 4 and 5 are the ones that kill first projects, and they are the ones [A
 - **First frames are generated automatically**, and so are the prompts: the prompt for the video *and* the prompt for the first frame. You do not write them.
 - **Character sheets are generated with the correct outfits**, and per-character LoRA training keeps faces consistent across every render.
 - **TTS and lipsync are built in**, generating spoken dialogue from the script and driving mouth shapes automatically.
-- **Multi-model rendering** routes each shot to the right engine among Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1.
+- **Multi-model rendering** routes each shot to the right engine among Seedance, Veo 3.1, Grok Imagine and Gemini Omni.
 - **Automatic scene and episode assembly** stitches approved shots with transitions and audio into a production-ready cut.
 
 That automation is why a whole film can be rebuilt from a day's feedback instead of a month's. ACT 3 AI is built for real production runtimes — full-length movies and shows worked on in sustained two-to-three-hour sprints — so a ten-minute short is comfortably inside its range rather than at its limit.

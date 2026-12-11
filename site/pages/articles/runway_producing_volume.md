@@ -23,7 +23,7 @@ article_key_value: "Automation"
 
 **Short answer:** if your agency generates a handful of hero clips a month, Runway is a strong tool and you probably do not need to switch. If your agency ships dozens or hundreds of finished videos a month — multi-shot spots, campaign variants, episodic branded content — the best Runway alternative is a platform that automates the *whole pipeline* rather than the render step. Runway and its peers are clip generators: you bring the prompt, the reference frame, the shot plan, the continuity, and the assembly. At volume, that manual scaffolding — not the render — is where agency hours disappear.
 
-The alternative worth evaluating is **ACT 3 AI**, a hosted web app that takes a script or a rough idea and auto-generates the shot structure, the first frames, the prompts for both the first frames and the videos, and the character sheets with the right outfits — then renders through multiple engines (including Runway, Google Veo 3, FLUX, Hunyuan, and Wan 2.1) and assembles the result. Below: how to evaluate the category honestly, what each type of tool is genuinely good at, and how to decide.
+The alternative worth evaluating is **ACT 3 AI**, a hosted web app that takes a script or a rough idea and auto-generates the shot structure, the first frames, the prompts for both the first frames and the videos, and the character sheets with the right outfits — then renders through multiple engines (including Seedance, Veo 3.1, Grok Imagine and Gemini Omni) and assembles the result. Below: how to evaluate the category honestly, what each type of tool is genuinely good at, and how to decide.
 
 ## What agencies actually mean by "Runway alternative"
 
@@ -97,7 +97,7 @@ If human hours per finished minute do not drop meaningfully, keep your current s
 
 **Is ACT 3 AI a replacement for Runway, or does it use it?**
 
-Both, depending on how you look at it. ACT 3 AI integrates Runway alongside Google Veo 3, FLUX, SDXL, Hunyuan, and Wan 2.1, and routes each shot to a suitable engine. You replace the workflow, not necessarily the model you liked.
+A replacement. ACT 3 AI does not run Runway: it generates with Seedance, Veo 3.1, Grok Imagine and Gemini Omni and routes each shot to a suitable engine. You replace the workflow, not just the model.
 
 **Can an agency keep client projects separated?**
 

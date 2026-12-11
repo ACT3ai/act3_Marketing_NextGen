@@ -63,7 +63,7 @@ The usual objection to generative filmmaking is labor: original shots mean autho
 - **Automatic prompts for both the videos and the first frames.** The "Mega Prompt" composer bundles narrative, style, camera, lighting, audio, and motion into one prompt per shot — and you can open, edit, or copy any of them.
 - **Automatic character sheets with the correct outfits**, with wardrobe variants per scene and per-character LoRA training so a face stays identical across dozens of renders.
 - **Automatic structure.** Import a script (FDX, PDF, plain text) or expand a rough idea into a full screenplay; the Beat → Scene → Shot planner computes the shot list with camera, lens, movement, and framing attached, paced to a target duration you set.
-- **Automatic engine routing** across Google Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, chosen per shot by style and complexity.
+- **Automatic engine routing** across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, chosen per shot by style and complexity.
 - **Automatic assembly.** Approved shots stitch into scenes with transitions and audio; built-in TTS generates dialogue and drives lip-sync.
 - **Background job queueing** so renders run while you keep working, with live progress, a credit estimate before you commit, and cancel-to-reclaim.
 

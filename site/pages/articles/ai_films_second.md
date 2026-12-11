@@ -78,7 +78,7 @@ Everything else exists to make that screening meaningful:
 - **Real cinematography** — 22 canonical shot types with key-framed camera curves, explicit lens, movement, framing, lighting, and a Figma-style top-down canvas for blocking characters and cameras.
 - **Consistency machinery** — per-character LoRA training, named wardrobe variants per situation, auto-generated character sheets with the correct outfits, and reusable hierarchical sets.
 - **Automation across the pipeline** — auto-generated first frames, first-frame prompts, and video prompts per shot, composed into a single mega prompt from your structured shot data.
-- **Multi-model routing** — Google Veo 3, Runway, FLUX, Stable Diffusion SDXL, Hunyuan, Wan 2.1, selected per shot.
+- **Multi-model routing** — Seedance, Veo 3.1, Grok Imagine and Gemini Omni, selected per shot.
 - **Automatic assembly** — approved shots stitch into scenes and episodes with transitions and audio; 4K ProRes masters per shot, scene, episode, or season.
 - **Whole-film iteration** — rebuild the entire movie from the prior day's feedback rather than patching shot by shot.
 - **Finishing** — EDL, MP4/MOV, FDX, PDF, and project archives, with Premiere Pro and DaVinci Resolve compatibility, plus Blender round-trip sync.
@@ -118,7 +118,7 @@ Seconds, in every current model. Long-form is achieved by generating many shots 
 
 **Can I use Veo or Runway for a feature?**
 
-You can use them *within* a feature — ACT 3 routes shots to Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1. What they do not provide on their own is structure, continuity across a thousand shots, assembly, or full-runtime review.
+You can use them *within* a feature — ACT 3 routes shots to Seedance, Veo 3.1, Grok Imagine and Gemini Omni. What they do not provide on their own is structure, continuity across a thousand shots, assembly, or full-runtime review.
 
 **How do I keep a character consistent for 90 minutes?**
 

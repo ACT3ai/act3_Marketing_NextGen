@@ -94,7 +94,7 @@ Approved shots stitch into scenes and episodes automatically with transitions an
 1. **Series bible** — create the show, seasons, and episode slots; define style, cast, and standing sets once.
 2. **Episode breakdown** — import or expand each script; auto-generate scene and shot lists to target runtime.
 3. **Sprints** — work in 2–3 hour sprints; the platform is designed around real runtime sessions, not one-off prompts.
-4. **Generation** — mass-automate shots; multi-model routing across Veo 3, Runway, FLUX, SDXL, Hunyuan, Wan 2.1.
+4. **Generation** — mass-automate shots; multi-model routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni.
 5. **Review** — screen the full episode on a unified timeline with the team.
 6. **Iterate** — apply notes structurally and rebuild; lock approved scenes as you converge.
 7. **Deliver** — assemble the episode, render masters, export to post.

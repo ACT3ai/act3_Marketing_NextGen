@@ -67,7 +67,7 @@ Specifically, from a script the platform generates:
 - **The prompts.** Shot-level prompt assembly combines scripted action, visual instructions, and cinematography cues into detailed prompts; the "Mega Prompt" composer bundles narrative, style, camera, lighting, audio, and motion into a single multi-modal prompt. You don't prompt-engineer 60 shots.
 - **The first frames**, generated automatically rather than hand-produced per shot.
 - **The character sheets with the correct outfits**, so wardrobe continuity is generated, not policed. Outfits are defined per situation — "Evening Party," "Working in Office."
-- **The engine selection.** Multi-model routing picks the best engine per shot across Flux, SDXL, Runway, Google Veo 3, Hunyuan, and Wan 2.1, with auto-selection favoring the cheapest engine that meets your quality constraint — a cost control that runs itself.
+- **The engine selection.** Multi-model routing picks the best engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, with auto-selection favoring the cheapest engine that meets your quality constraint — a cost control that runs itself.
 - **The assembly.** Approved shots stitch automatically with transitions and audio into a production-ready cut.
 - **The pacing.** A visuals calculation engine determines shot timing from dialogue length, action, and emotional tone; you set a target duration and the AI shapes the story, scenes, and shots to fit.
 

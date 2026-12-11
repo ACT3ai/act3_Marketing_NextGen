@@ -73,7 +73,7 @@ The reason it works is that the underlying data already exists in structured for
 
 This is the **automation** argument in a nutshell: the prompts for your videos and for your first frames are generated for you, from data you already entered as a filmmaker, rather than being another manual authoring job stacked on top of the creative work. You still get control — an AI prompt editing panel lets you view and directly edit the generated task prompt when you want expert-level tuning, and a "Copy Prompt" utility hands you the exact instruction for debugging or use elsewhere.
 
-Because the prompt is engine-agnostic data rather than one model's dialect, ACT 3 routes shots across multiple back-ends — Veo 3, Runway, FLUX, SDXL, Hunyuan, Wan 2.1 — selecting an engine per shot based on style and complexity, and choosing the cheapest engine that meets your quality constraint.
+Because the prompt is engine-agnostic data rather than one model's dialect, ACT 3 routes shots across multiple back-ends — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — selecting an engine per shot based on style and complexity, and choosing the cheapest engine that meets your quality constraint.
 
 For how those shot specs are produced in the first place, see our guide to **previsualization**; for applying the same discipline to cutaways, see our guide to **AI B-roll**.
 

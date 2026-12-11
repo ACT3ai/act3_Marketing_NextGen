@@ -86,7 +86,7 @@ Digital actors support open-standard imports — MetaHuman, Reallusion, and Daz 
 
 ## From scenes to a full film
 
-ACT 3 structures productions up to two-hour runtimes as Show ▸ Season ▸ Episode ▸ Scene ▸ Shot. Import a script, or expand a premise into one; the beat → scene → shot planner auto-computes the shot list with cinematography metadata attached. A mega prompt composer bundles each shot's narrative, style, camera, lighting, audio, and motion into one instruction, and shots are routed across multiple generative engines — Veo 3, Runway, FLUX, SDXL, Hunyuan, Wan 2.1 — chosen per shot by style and complexity.
+ACT 3 structures productions up to two-hour runtimes as Show ▸ Season ▸ Episode ▸ Scene ▸ Shot. Import a script, or expand a premise into one; the beat → scene → shot planner auto-computes the shot list with cinematography metadata attached. A mega prompt composer bundles each shot's narrative, style, camera, lighting, audio, and motion into one instruction, and shots are routed across multiple generative engines — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — chosen per shot by style and complexity.
 
 Approved shots assemble automatically into scenes and episodes with transitions and audio. Cloud rendering produces 4K ProRes masters per shot, scene, episode, or season, and export formats (FDX, PDF, EDL, MP4/MOV) carry the cut into Premiere Pro or DaVinci Resolve.
 

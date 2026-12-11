@@ -46,7 +46,7 @@ If your channel is informational and your visuals are illustrative — B-roll un
 ### 1. It selects footage; it doesn't author it
 Stock assembly matches your script's keywords to clips someone else shot. The clip is approximately about your sentence. It's never *your* moment — never this character, in this room, doing this specific thing.
 
-Authored footage means the frame is generated for your shot spec. ACT 3 AI composes a "Mega Prompt" per shot bundling narrative, style, camera, lighting, audio, and motion data, then routes it to whichever generative engine fits — Flux, Stable Diffusion SDXL, Runway, Google Veo 3, Hunyuan, or Wan 2.1 — chosen per shot on style and complexity.
+Authored footage means the frame is generated for your shot spec. ACT 3 AI composes a "Mega Prompt" per shot bundling narrative, style, camera, lighting, audio, and motion data, then routes it to whichever generative engine fits — Seedance, Veo 3.1, Grok Imagine or Gemini Omni — chosen per shot on style and complexity.
 
 ### 2. There's no camera to direct
 "Cinematic" isn't a filter. It's shot choice, lens, movement, framing, and light. In ACT 3 AI those are fields on the shot:

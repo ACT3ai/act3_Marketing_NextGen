@@ -107,7 +107,7 @@ ACT 3 is designed to sit inside a real post organization rather than replace it:
 - **Post**: compatibility with Adobe Premiere Pro and DaVinci Resolve, plus a unified Premiere timeline for full-runtime review.
 - **3D/VFX**: Blender Sync round trip — send a shot or set to local Blender, do custom work, sync back.
 - **Assets**: open-standard character imports (MetaHuman, Reallusion, Daz — FBX/USD) with rigs, textures, and facial blend-shapes usable immediately.
-- **Models**: engine-agnostic routing across Google Veo 3, Runway, FLUX, Stable Diffusion SDXL, Hunyuan, and Wan 2.1, reducing single-vendor exposure.
+- **Models**: engine-agnostic routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, reducing single-vendor exposure.
 
 ## Optional: the ACT 3 Assistant Director Team
 

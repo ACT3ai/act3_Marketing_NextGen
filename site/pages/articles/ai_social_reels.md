@@ -54,7 +54,7 @@ ACT 3 AI is a hosted web app built for script-to-finished-video production. The 
 - **Automatic shot lists with real cinematography.** The Beat → Scene → Shot planner computes the shots and attaches camera settings, lens choice, movement type, and framing — 22 canonical shot types with key-framed camera curves.
 - **Automatic prompts, including first frames.** The "Mega Prompt" composer bundles narrative, style, camera, lighting, audio, and motion into one instruction per shot, and first frames and their prompts are generated too. Your team edits instead of authoring — and can open any prompt directly in the AI Prompt Editing Panel.
 - **Automatic character sheets with the right outfits.** Wardrobe is managed as named outfits per scene, and per-character LoRA training keeps a face identical across dozens of renders. That is how a recurring brand character survives a whole quarter of content.
-- **Multi-model routing.** Shots route to a suitable engine among Google Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, with selection based on style and complexity. One workflow, many engines — useful insurance in a market where models come and go.
+- **Multi-model routing.** Shots route to a suitable engine among Seedance, Veo 3.1, Grok Imagine and Gemini Omni, with selection based on style and complexity. One workflow, many engines — useful insurance in a market where models come and go.
 - **Automatic narration and lipsync.** Built-in text-to-speech generates dialogue from the script with per-character language and accent, embedded in the timeline, with dialogue-driven lipsync.
 - **Automatic assembly and export.** Approved shots stitch with transitions and audio into a production-ready cut; one-click export to 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagram, plus MP4/MOV and EDL for finishing elsewhere.
 - **Batch operations.** Tag scenes and shots ("shots for review," a client name, a campaign) and render everything tagged in one action.
@@ -99,7 +99,7 @@ Agency notes: every plan allows commercial use; every plan runs every model, so 
 
 **Is this a replacement for our clip generator?**
 
-It routes to those engines rather than replacing them — Veo 3, Runway, FLUX, Hunyuan, Wan 2.1. What it replaces is the manual pipeline around them.
+It routes to those engines rather than replacing them — Seedance, Veo 3.1, Grok Imagine and Gemini Omni. What it replaces is the manual pipeline around them.
 
 **Can we keep client work separated?**
 

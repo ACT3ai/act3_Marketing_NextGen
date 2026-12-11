@@ -88,7 +88,7 @@ Script-to-video AI is genuinely useful and genuinely constrained. The constraint
 - **Automatic first frames and automatic prompts.** Both the video prompts and the first-frame prompts are generated for you — this is the labour that otherwise consumes the project.
 - **Automatic character sheets with the correct outfits**, plus per-character LoRA training so a character renders identically across dozens of shots.
 - **Built-in speech and lipsync.** Text-to-speech generates dialogue per shot from the script and embeds it in the timeline; audio-driven lipsync produces the mouth shapes.
-- **Multi-model rendering.** Shots route to the best engine among Google Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1 based on style and complexity.
+- **Multi-model rendering.** Shots route to the best engine among Seedance, Veo 3.1, Grok Imagine and Gemini Omni based on style and complexity.
 - **Automatic assembly and export.** Approved shots stitch with transitions and audio into a production-ready cut, with one-click export to 16:9, 9:16 and 1:1, plus EDL, MP4/MOV, ProRes and DCP for professional delivery.
 - **Full length.** Content is structured up to two-hour movies and TV shows — not just clips.
 

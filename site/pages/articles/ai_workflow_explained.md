@@ -91,7 +91,7 @@ Four traditionally siloed departments unify here, and the decisions become struc
 
 ## Stage 5 — Generation
 
-All of the above collapses into a **"Mega Prompt"** — narrative, style, camera, lighting, audio, and motion bundled into a single multi-modal prompt for the generative engine. An adapter layer routes to cloud text-to-video APIs or on-prem GPU engines, and multi-model routing selects the best engine per shot across Flux, Stable Diffusion SDXL, Runway, Google Veo 3, Hunyuan, and Wan 2.1 based on style and complexity, with auto-selection favoring the cheapest engine that meets the quality constraint.
+All of the above collapses into a **"Mega Prompt"** — narrative, style, camera, lighting, audio, and motion bundled into a single multi-modal prompt for the generative engine. An adapter layer routes to cloud text-to-video APIs, and multi-model routing selects the best engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni based on style and complexity, with auto-selection favoring the cheapest engine that meets the quality constraint.
 
 Operationally this stage is a queue, and a studio should treat it like one:
 

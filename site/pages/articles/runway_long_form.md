@@ -66,7 +66,7 @@ ACT 3 AI is a hosted web app for script-to-screen production, and for long-form 
 
 **Consistency you don't have to police.** Per-character LoRA training keeps a character's appearance identical across dozens of renders; wardrobe variants are defined per scene; lighting is automatically matched to background plates. These are the drift problems that only show up at length.
 
-**And it still gives you Runway.** ACT 3 AI integrates Runway alongside Google Veo 3, Flux, SDXL, Hunyuan, and Wan 2.1, with routing that selects an engine per shot by style and complexity. Moving to a long-form platform does not mean giving up the generator you like — it means putting it inside a pipeline.
+**And it gives you several generators, not one.** ACT 3 AI generates with Seedance, Veo 3.1, Grok Imagine and Gemini Omni, with routing that selects an engine per shot by style and complexity. Moving to a long-form platform means putting generation inside a pipeline.
 
 **Then it hands off cleanly.** Shot lists export to Adobe Premiere, and the import/export bridge covers FDX, PDF, EDL, and MP4/MOV, so a finishing pass in Premiere or Resolve is a normal part of the workflow rather than an escape hatch.
 
@@ -91,7 +91,7 @@ Runway generates short clips; long pieces are assembled by you from many generat
 
 **What is the best Runway alternative for long-form video?**
 
-For full-length work, a production platform rather than a generator — one with a project hierarchy, cross-shot consistency, automatic assembly, and full-runtime review. ACT 3 AI is built for that case and still includes Runway as one of its generation engines.
+For full-length work, a production platform rather than a generator — one with a project hierarchy, cross-shot consistency, automatic assembly, and full-runtime review. ACT 3 AI is built for that case, with Seedance, Veo, Grok Imagine and Gemini Omni as its generation engines.
 
 **Can I really watch a two-hour piece while it's still in production?**
 

@@ -68,7 +68,7 @@ That combination is the difference between editing a video and *auditioning* it.
 | Assembly | You do it in an NLE | Auto, but rigid | Automatic scene and episode assembly with transitions and audio |
 | Handoff to your editor | Export clips | Export a render | FDX, PDF, EDL, MP4/MOV; 4K ProRes masters; Premiere and Resolve compatibility |
 
-Clip generators aren't bad — several produce excellent footage, and ACT 3 AI routes to them (Veo 3, Runway, FLUX, SDXL, Hunyuan, Wan 2.1) shot by shot. The gap is what surrounds the clip.
+Clip generators aren't bad — several produce excellent footage, and ACT 3 AI routes to them (Seedance, Veo 3.1, Grok Imagine and Gemini Omni) shot by shot. The gap is what surrounds the clip.
 
 ## A practical retention pass for a long-form AI video
 

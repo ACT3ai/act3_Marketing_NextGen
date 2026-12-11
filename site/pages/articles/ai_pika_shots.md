@@ -45,7 +45,7 @@ End-to-end platforms optimize the **whole chain**. The generation step is one li
 | Assembly | In your editor | Automatic scene/episode assembly with transitions and audio |
 | Review | Clip by clip | Whole 1–2 hour cut on a unified Adobe Premiere timeline |
 | Teams | Individual-first | Organization workspaces, roles, version control |
-| Underlying models | Its own | Routes per shot across Flux, SDXL, Runway, Veo 3, Hunyuan, Wan 2.1 |
+| Underlying models | Its own | Routes per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni |
 
 Note the last row. ACT 3 AI isn't trying to out-generate the clip tools — it orchestrates several generative engines and picks the right one per shot based on style and complexity.
 
@@ -101,7 +101,7 @@ Not exactly — they're different categories. Many creators keep a prompt-to-vid
 
 **Does ACT 3 AI generate its own video, or use other models?**
 
-It orchestrates. The platform integrates Flux, Stable Diffusion SDXL, Runway, Google Veo 3, Hunyuan, and Wan 2.1, and routes each shot to the engine best suited to its style and complexity — with auto-selection favoring the cheapest engine that meets your quality constraint.
+It orchestrates. The platform integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and routes each shot to the engine best suited to its style and complexity — with auto-selection favoring the cheapest engine that meets your quality constraint.
 
 **How long can a project be in ACT 3 AI?**
 

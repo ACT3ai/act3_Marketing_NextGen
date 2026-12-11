@@ -71,7 +71,7 @@ ACT 3 AI is designed against exactly that failure. Its stated aim is to collapse
 - **First frames and prompts generated.** The platform auto-generates first frames, the prompts for those first frames, and the prompts for the videos — plus character sheets with the correct outfits per scene.
 - **Voice and lipsync built in.** Text-to-speech generates spoken lines from the script directly into the rendered timeline and drives lipsync duration.
 - **Assembly automated.** Approved shots stitch with transitions and audio into a production-ready cut, with exports at 16:9, 9:16, and 1:1 plus EDL and MP4/MOV for finishing in Premiere or Resolve.
-- **Model choice handled for you.** Multi-model routing selects among Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1 per shot, with the adapter layer choosing the cheapest engine that meets the quality constraint.
+- **Model choice handled for you.** Multi-model routing selects among Seedance, Veo 3.1, Grok Imagine and Gemini Omni per shot, with the adapter layer choosing the cheapest engine that meets the quality constraint.
 
 That automation is what makes the in-house column of the table realistic rather than theoretical.
 

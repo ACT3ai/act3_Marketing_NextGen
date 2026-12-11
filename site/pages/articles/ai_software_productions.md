@@ -84,7 +84,7 @@ Granular permissions — Read, Modify/Edit, Run AI, Use Credits, Billing, Owner 
 - **Real cinematography.** A canonical shot grammar of 22 standard shot types, extended with key-framed camera curves; lens, movement and framing recorded as structured metadata that feeds generation.
 - **Sets and 3D.** 2D image sets, 3D Blender models, and procedural "Building on Rails" / "City on Rails" generation, plus a Figma-style top-down canvas for blocking characters and cameras with movement splines.
 - **Digital actors.** Per-character LoRA training for visual consistency across dozens of renders, wardrobe variants per scene, hardware-free motion capture from ordinary video, and dialogue-driven lipsync via Audio2Face-class technology.
-- **Multi-model routing.** Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1 under one roof, with routing that picks an engine per shot — so no single vendor's roadmap owns your film.
+- **Multi-model routing.** Seedance, Veo 3.1, Grok Imagine and Gemini Omni under one roof, with routing that picks an engine per shot — so no single vendor's roadmap owns your film.
 - **Assembly and export.** Automated scene and episode assembly with transitions and audio, plus FDX, PDF, EDL and MP4/MOV export and clean handoff to Premiere Pro and DaVinci Resolve.
 - **Cost transparency.** Every generate button shows its exact credit cost before you commit, with a render queue and live progress.
 

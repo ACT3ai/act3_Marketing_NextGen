@@ -79,7 +79,7 @@ ACT 3 AI sits in the third category, and prompt automation is its core mechanic 
 
 **Notes are cheap.** Edits cascade through a story-factor dependency graph, and an automated calc engine re-runs affected structure — so a client note changes the source and the prompts recompose.
 
-**Agency-shaped extras.** Multi-model routing across Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1 picks a suitable engine per shot. Background job queueing runs high-volume renders while you keep working, with credit cost shown before commit. Multi-platform export covers 16:9, 9:16, and 1:1, plus EDL/MP4/MOV handoff into Premiere Pro or DaVinci Resolve. Multi-tenant isolation and granular roles (Read, Modify, Run AI, Use Credits, Billing, Owner) keep client work walled off.
+**Agency-shaped extras.** Multi-model routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni picks a suitable engine per shot. Background job queueing runs high-volume renders while you keep working, with credit cost shown before commit. Multi-platform export covers 16:9, 9:16, and 1:1, plus EDL/MP4/MOV handoff into Premiere Pro or DaVinci Resolve. Multi-tenant isolation and granular roles (Read, Modify, Run AI, Use Credits, Billing, Owner) keep client work walled off.
 
 For the underlying economics of automating setup work rather than render speed, see our guide on cutting video busywork with AI automation.
 

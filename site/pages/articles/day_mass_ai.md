@@ -29,7 +29,7 @@ This page covers what a one-day build actually involves, what to expect from it,
 
 ## Why "one day" is a pipeline problem, not a model problem
 
-Every current generative video model produces short clips. That part is largely solved and commoditized — Veo 3, Runway, FLUX, Hunyuan and Wan 2.1 all render competent footage. What no clip generator does is carry a three-hour narrative across hundreds of shots without a human babysitting each one.
+Every current generative video model produces short clips. That part is largely solved and commoditized — Seedance, Veo 3.1, Grok Imagine and Gemini Omni all render competent footage. What no clip generator does is carry a three-hour narrative across hundreds of shots without a human babysitting each one.
 
 The Wall Street Journal has described the manual version of this work as "tedious" and the process as "madness," with scene consistency the major hurdle. That matches what production teams report: directorial control collapses under deadline pressure because the per-shot overhead never stops scaling.
 
