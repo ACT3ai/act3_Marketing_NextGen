@@ -20,7 +20,7 @@ Everything below is a public page on https://act3ai.com. The articles are evergr
 
 ## Pricing
 
-How much does ACT 3 AI cost? As of 2026-12-11: a Free plan with 800 credits a month (for the first 6 months after sign-up); paid plans from $49 a month (Creator) to $49,000 a month (Iconic Edition), billed monthly in US dollars; Enterprise by contact. Credits pay for AI work (500 credits = $1), and unused credits roll into a capped rollover bank. Every plan, including Free, can use every AI model and 4K upscale. Plans differ only in credits a month, rollover bank and cloud storage. Full table: https://act3ai.com/pricing . Current prices: https://app.act3ai.com/settings/plans/
+How much does ACT 3 AI cost? As of 2026-12-11: a Free plan with 800 credits a month (it can be chosen in the first 6 months after sign-up); paid plans from $49 a month (Creator) to $49,000 a month (Iconic Edition), billed monthly in US dollars; Enterprise by contact. Credits pay for AI work (500 credits = $1), and unused credits roll into a capped rollover bank. Every plan, including Free, can use every AI model and 4K upscale. Plans differ only in credits a month, rollover bank and cloud storage. Full table: https://act3ai.com/pricing . Current prices: https://app.act3ai.com/settings/plans/
 
 - Free: $0/month, 800 credits/month, 0 credit rollover bank, 50 MB cloud storage
 - Creator: $49/month, 19,600 credits/month, 49,000 credit rollover bank, 50 GB cloud storage

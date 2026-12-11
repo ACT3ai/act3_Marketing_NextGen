@@ -91,7 +91,7 @@ export default function Pricing(): React.ReactNode {
               {free ? (
                 <>
                   ACT 3 AI has a <strong>free plan</strong> with {count(free.creditsPerMonth ?? 0)} credits a month
-                  {free.firstMonthsOnly ? `, available for your first ${free.firstMonthsOnly} months after sign-up` : ""}.{" "}
+                  {free.firstMonthsOnly ? `, which you can choose in your first ${free.firstMonthsOnly} months after sign-up and keep after that` : ""}.{" "}
                 </>
               ) : null}
               {lowestPaid ? (
@@ -122,7 +122,7 @@ export default function Pricing(): React.ReactNode {
                 text={
                   p.contactUs
                     ? "High monthly credits, a high rollover bank and high cloud storage, set up with our team."
-                    : `${count(p.creditsPerMonth ?? 0)} credits a month · ${count(p.rolloverBankCredits ?? 0)} credit rollover bank${p.storage ? ` · ${p.storage} cloud storage` : ""}${p.firstMonthsOnly ? ` · for your first ${p.firstMonthsOnly} months after sign-up` : ""}`
+                    : `${count(p.creditsPerMonth ?? 0)} credits a month · ${count(p.rolloverBankCredits ?? 0)} credit rollover bank${p.storage ? ` · ${p.storage} cloud storage` : ""}${p.firstMonthsOnly ? ` · choose it in your first ${p.firstMonthsOnly} months after sign-up` : ""}`
                 }
                 href={p.contactUs ? "/contact" : LINKS.plans}
               />
