@@ -12,7 +12,7 @@ description: Official Terms of Service for ACT 3 AI, Inc.
 
 **Effective Date:** July 1, 2025
 
-**Last Updated:** December 8, 2026
+**Last Updated:** December 11, 2026
 
 **What changed:** In this December 8, 2026 update we name one page for current Plans and prices, the Pricing Page in the app (Sections 2.2, 4.1 and 14.2); we made clear that creating extra Organizations to get more free monthly Credits is abuse (Section 6.7); and that the fee refunds in Section 4.8 are the exception to "no cash refunds" (Section 6.6). In the December 4, 2026 update we added what happens to the images and videos of a Free Organization whose members have not signed in for three months (Sections 2.3(d) and 4.6). In the December 3, 2026 update we made clear that after six months on a Free Plan, ACT 3 AI may require a paid Plan to keep generating new assets (Section 4.4). In the November 26, 2026 update we reworded the security of faces, voices and files (Section 13.3(g)), made the AI Credit rules consistent (Sections 4.5, 6.3, 6.4 and 6.6), removed descriptions of features that are not available, fixed broken links and drafting errors, and added more prohibited uses from our AI Providers' policies (Section 5.2). In the November 24, 2026 update we linked our list of the other AI companies whose services make your video, images, voices and text, and say plainly that their terms apply (Section 2.5); we spelled out what you own, what ACT 3 AI keeps and does not promise, and that ACT 3 AI does not indemnify you or your buyers (Sections 9, 15, 16 and 17); we made clear the Service is for making your own films, not for reselling AI generation (Section 5.13); that money spent on a generation that has started is not refunded (Section 6.6); and what happens to your files if ACT 3 AI stops operating (Section 19.13). We also added a numbered list of prohibited content and uses that follows the rules of the AI companies we use, including that a real person's face or voice needs their written consent (Section 5.2), and raised the minimum age to 18 (Section 3.1).
 
@@ -143,7 +143,7 @@ An authorized representative of the Owner of an Organization Account may initiat
 
 ### 3.5 Security Responsibilities
 
-You are responsible for all activity conducted under your credentials, for safeguarding your password, and for enabling available security features (e.g., two-factor authentication). ACT 3 AI is not liable for loss or damage arising from your failure to secure the Account. Alert us immediately at legal@ACT3ai.com if you suspect unauthorized access.
+You are responsible for all activity conducted under your credentials, for safeguarding your password, and for enabling available security features (e.g., two-factor authentication). ACT 3 AI is not liable for loss or damage arising from your failure to secure the Account. Alert us immediately at contactus@act3ai.com if you suspect unauthorized access.
 
 ### 3.6 Usage Limits & Compliance
 
@@ -165,7 +165,7 @@ Upon cancellation or termination of an Account, access to the Platform ceases im
 
 ### 3.9 Electronic Communications & Legal Notice
 
-By creating an Account, you consent to receive notices and disclosures electronically at the email address associated with the Account. Electronic communications satisfy any legal requirement that such communications be in writing. Formal legal notices must be delivered to: ACT 3 AI, Inc., Attn: Legal Department, 411 108th Ave NE, Suite 200, Bellevue, WA 98004 USA, with a copy via email to legal@ACT3ai.com.
+By creating an Account, you consent to receive notices and disclosures electronically at the email address associated with the Account. Electronic communications satisfy any legal requirement that such communications be in writing. Formal legal notices must be delivered to: ACT 3 AI, Inc., Attn: Legal Department, 16430 NE 50th St, Redmond, WA 98052 USA, with a copy via email to contactus@act3ai.com.
 
 ## 4. Subscriptions
 
