@@ -1,5 +1,6 @@
 import React from "react";
 import Head from "@docusaurus/Head";
+import { plan, planPrice, planFeats, SAME_ON_EVERY_PLAN, PLAN_RANGE } from "../../../data/planFacts";
 
 /**
  * Route: /v/2
@@ -421,34 +422,31 @@ const POSITION = [
   },
 ];
 
+// Prices, credits and storage come from site/data/plans.json (never typed here).
+// Plans differ only in credits, rollover bank and storage, so no card lists a
+// model, 4K or rendering-speed feature.
 const TIERS = [
   {
     name: "Creator",
-    price: "$49",
+    price: planPrice(plan("Creator")),
     per: "per month",
-    feats: ["19,600 credits / month", "49,000 credit rollover bank", "Cloud storage 50 GB"],
+    feats: planFeats(plan("Creator")),
     href: PLANS + "?plan=Creator",
     solid: true,
   },
   {
     name: "Pro",
-    price: "$175",
+    price: planPrice(plan("Pro")),
     per: "per month",
-    feats: [
-      "70,000 credits / month",
-      "175,000 credit rollover bank",
-      "Cloud storage 740 GB",
-      "All AI video models",
-      "Priority rendering",
-    ],
+    feats: planFeats(plan("Pro")),
     href: PLANS + "?plan=Pro",
     solid: false,
   },
   {
     name: "Enterprise",
-    price: "Custom",
+    price: planPrice(plan("Enterprise")),
     per: "Agencies, studios, teams",
-    feats: ["High credits / month", "High rollover bank", "High cloud storage"],
+    feats: planFeats(plan("Enterprise")),
     href: "mailto:ContactUs@ACT3ai.com",
     solid: false,
   },
@@ -758,6 +756,9 @@ export default function SlateVariation(): React.JSX.Element {
                 </div>
               ))}
             </div>
+            <p className="v2-tier__per" style={{ marginTop: 28 }}>
+              {SAME_ON_EVERY_PLAN} All {PLAN_RANGE}: <a href="/pricing">pricing</a>.
+            </p>
           </section>
 
           {/* ============ CLOSE ============ */}
