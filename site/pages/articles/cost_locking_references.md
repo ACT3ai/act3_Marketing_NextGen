@@ -1,6 +1,6 @@
 ---
 title: "Cost of Locking References vs Regenerating Video"
-description: "A rejected still first frame costs 25 to 98 credits, while a rejected 8-second video costs 314 to 2,080, so settle each decision on the still."
+description: "A rejected still first frame costs 22 to 98 credits, while a rejected 8-second video costs 314 to 2,080, so settle each decision on the still."
 keywords: ["cost of locking references vs regenerating video", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
@@ -21,21 +21,21 @@ article_key_value: "Automation"
     Regenerate with: node scripts/sync-articles.js */}
 # Cost of Locking References vs Regenerating Video
 
-**Short answer:** a rejected still first frame costs 25 to 98 credits, while a rejected 8-second video costs 314 to 2,080, so settle each decision on the still. Lock your references before paying for motion: if that halves motion attempts, 100 shots at Seedance 2.0 1080p drop from 583,800 credits ($1,167.60) to 299,400 ($598.80), a 49% saving.
+**Short answer:** a rejected still first frame costs 22 to 98 credits, while a rejected 8-second video costs 314 to 2,080, so settle each decision on the still. Lock your references before paying for motion: if that halves motion attempts, 100 shots at Seedance 2.0 1080p drop from 583,800 credits ($1,167.60) to 298,500 ($597.00), a 49% saving.
 
 Locking a reference means settling a decision once, on something cheap, and reusing it: the character sheet with the right outfit, the location, and the approved first frame for the shot. Regenerating means buying another motion take because one of those decisions was still open when the video ran. Below, both are priced in ACT 3 AI credits.
 
 ## What does one rejection cost at each stage?
 
-All rates are ACT 3 AI credits at $1 = 500 credits. A still costs 25 credits ($0.05) on Nano Banana 2 or 98 ($0.196) on Nano Banana Pro, per 1K image. Video rates are per 8-second shot (Seedance at 16:9), and cost scales with duration.
+All rates are ACT 3 AI credits at $1 = 500 credits. A still costs 22 credits ($0.044) on Nano Banana 2 or 98 ($0.196) on Nano Banana Pro, per 1K image. Video rates are per 8-second shot (Seedance at 16:9), and cost scales with duration.
 
 | Rejected 8 s video | Credits | USD | × a Nano Banana 2 still | × a Nano Banana Pro still |
 | --- | --- | --- | --- | --- |
-| Seedance 2.0 Fast 720p | 314 | $0.628 | 12.6× | 3.2× |
-| Seedance 2.0 1080p | 1,946 | $3.892 | 77.8× | 19.9× |
-| Veo 3.1 1080p | 2,080 | $4.16 | 83.2× | 21.2× |
+| Seedance 2.0 Fast 720p | 314 | $0.628 | 14.3× | 3.2× |
+| Seedance 2.0 1080p | 1,946 | $3.892 | 88.5× | 19.9× |
+| Veo 3.1 1080p | 2,080 | $4.16 | 94.5× | 21.2× |
 
-The gap is not a flat hundredfold. It runs from 3.2× when a premium image model sits in front of a fast video tier, to 83.2× when a standard image model sits in front of 1080p. 4K stills cost double (50 and 196 credits); even a 4K Nano Banana Pro still is about a tenth of a 1080p video.
+The gap is not a flat hundredfold. It runs from 3.2× when a premium image model sits in front of a fast video tier, to 94.5× when a standard image model sits in front of 1080p. At 4K a Nano Banana 2 still stays 22 credits and a Nano Banana Pro still is 166 credits ($0.332); even a 4K Nano Banana Pro still is under a tenth of a 1080p video.
 
 <ArticleCTA />
 
@@ -47,7 +47,7 @@ Log why takes get thrown away and they sort into two piles.
 
 **Only motion can show it:** action that does not fit the time, a camera move that does not read, broken physics or morphing props, a flat performance, audio that sits wrong.
 
-Everything in the first pile can be settled on a 25-credit image, yet a blind retry pays up to 2,080 credits to discover it. The second pile genuinely needs motion, and regenerating is the right call there.
+Everything in the first pile can be settled on a 22-credit image, yet a blind retry pays up to 2,080 credits to discover it. The second pile genuinely needs motion, and regenerating is the right call there.
 
 One rule keeps the saving: once a first frame is approved, leave it alone. If the video is wrong, fix the motion prompt. Regenerating the frame reopens every decision it had settled.
 
@@ -70,30 +70,30 @@ Inputs, stated so you can swap in your own:
 
 These attempt counts are illustrative assumptions, not measured averages.
 
-Worked once in full, for Seedance 2.0 1080p with Nano Banana 2 stills: blind is 100 × 3 × 1,946 = 583,800 credits. Frame-first is 100 × (3 × 25 + 1.5 × 1,946) = 100 × (75 + 2,919) = 299,400 credits.
+Worked once in full, for Seedance 2.0 1080p with Nano Banana 2 stills: blind is 100 × 3 × 1,946 = 583,800 credits. Frame-first is 100 × (3 × 22 + 1.5 × 1,946) = 100 × (66 + 2,919) = 298,500 credits.
 
 | Video model | Still model | Blind | Frame-first | Saving |
 | --- | --- | --- | --- | --- |
-| Seedance 2.0 Fast 720p | Nano Banana 2 | 94,200 ($188.40) | 54,600 ($109.20) | 39,600 ($79.20), 42% |
+| Seedance 2.0 Fast 720p | Nano Banana 2 | 94,200 ($188.40) | 53,700 ($107.40) | 40,500 ($81.00), 43% |
 | Seedance 2.0 Fast 720p | Nano Banana Pro | 94,200 ($188.40) | 76,500 ($153.00) | 17,700 ($35.40), 19% |
-| Seedance 2.0 1080p | Nano Banana 2 | 583,800 ($1,167.60) | 299,400 ($598.80) | 284,400 ($568.80), 49% |
+| Seedance 2.0 1080p | Nano Banana 2 | 583,800 ($1,167.60) | 298,500 ($597.00) | 285,300 ($570.60), 49% |
 | Seedance 2.0 1080p | Nano Banana Pro | 583,800 ($1,167.60) | 321,300 ($642.60) | 262,500 ($525.00), 45% |
-| Veo 3.1 1080p | Nano Banana 2 | 624,000 ($1,248.00) | 319,500 ($639.00) | 304,500 ($609.00), 49% |
+| Veo 3.1 1080p | Nano Banana 2 | 624,000 ($1,248.00) | 318,600 ($637.20) | 305,400 ($610.80), 49% |
 | Veo 3.1 1080p | Nano Banana Pro | 624,000 ($1,248.00) | 341,400 ($682.80) | 282,600 ($565.20), 45% |
 
-At 1080p the stills are almost free: 7,500 credits of Nano Banana 2 is 2.5% of the 299,400 frame-first total, so nearly all of the saving is the halved motion attempts. At Seedance 2.0 Fast 720p with Nano Banana Pro, the stills are 29,400 of 76,500 credits, 38%, and the saving falls to 19%.
+At 1080p the stills are almost free: 6,600 credits of Nano Banana 2 is 2.2% of the 298,500 frame-first total, so nearly all of the saving is the halved motion attempts. At Seedance 2.0 Fast 720p with Nano Banana Pro, the stills are 29,400 of 76,500 credits, 38%, and the saving falls to 19%.
 
 ## How many rejections must a still prevent to pay for itself?
 
 Frame-first pays for itself when the motion attempts it saves per shot exceed still credits per shot ÷ video credits.
 
-| Video model | 3 Nano Banana 2 stills (75) | 3 Nano Banana Pro stills (294) |
+| Video model | 3 Nano Banana 2 stills (66) | 3 Nano Banana Pro stills (294) |
 | --- | --- | --- |
-| Seedance 2.0 Fast 720p | 0.24 | 0.94 |
-| Seedance 2.0 1080p | 0.039 | 0.15 |
-| Veo 3.1 1080p | 0.036 | 0.14 |
+| Seedance 2.0 Fast 720p | 0.21 | 0.94 |
+| Seedance 2.0 1080p | 0.034 | 0.15 |
+| Veo 3.1 1080p | 0.032 | 0.14 |
 
-At either 1080p model, three Nano Banana 2 stills per shot pay for themselves if they prevent one rejected video in every 25 shots. Nano Banana Pro in front of Seedance 2.0 Fast 720p must prevent almost one rejection per shot, which is why the cheaper image model suits the cheaper video tier.
+At either 1080p model, three Nano Banana 2 stills per shot pay for themselves if they prevent one rejected video in every 29 shots. Nano Banana Pro in front of Seedance 2.0 Fast 720p must prevent almost one rejection per shot, which is why the cheaper image model suits the cheaper video tier.
 
 ## What does an accidental regeneration cost?
 
@@ -112,8 +112,8 @@ Frame-first only saves money if it happens on shot 90 as reliably as on shot 1. 
 
 The 100-shot example against the [published plans](https://app.act3ai.com/settings/plans/):
 
-* **Pro, $175 a month, 70,000 credits.** At Seedance 2.0 Fast 720p with Nano Banana 2, frame-first uses 54,600, leaving 15,400 to roll into the bank. Blind needs 94,200, 24,200 more than the month holds.
-* **Premiere Edition, $795 a month, 318,000 credits.** At Seedance 2.0 1080p with Nano Banana 2, frame-first uses 299,400, leaving 18,600. Blind needs 583,800, 265,800 more, which means banked credits or Blockbuster Edition ($1,950, 780,000 credits).
+* **Pro, $175 a month, 70,000 credits.** At Seedance 2.0 Fast 720p with Nano Banana 2, frame-first uses 53,700, leaving 16,300 to roll into the bank. Blind needs 94,200, 24,200 more than the month holds.
+* **Premiere Edition, $795 a month, 318,000 credits.** At Seedance 2.0 1080p with Nano Banana 2, frame-first uses 298,500, leaving 19,500. Blind needs 583,800, 265,800 more, which means banked credits or Blockbuster Edition ($1,950, 780,000 credits).
 * **Per month on a series.** One extra motion attempt per shot, × 100 shots × 4 episodes a month at Seedance 2.0 1080p, is 1 × 100 × 4 × 1,946 = 778,400 extra credits ($1,556.80) every month.
 
 Every plan, including Free, can use every video model in the model picker; plans differ in credits, roll-over bank and storage. For the whole-film version of this budget, see [how much an AI movie costs to make](/articles/ai_movie_cost). Or the [Assistant Director Team](/level2) can produce the film for you inside ACT 3 AI from your script and notes.
@@ -122,7 +122,7 @@ Every plan, including Free, can use every video model in the model picker; plans
 
 **Is it cheaper to lock references or to regenerate video?**
 
-Locking. A rejected still costs 25 to 98 credits; a rejected 8-second video costs 314 to 2,080. If approving stills first halves motion attempts from 3 to 1.5, 100 shots at Seedance 2.0 1080p drop from 583,800 credits ($1,167.60) to 299,400 ($598.80), a 49% saving.
+Locking. A rejected still costs 22 to 98 credits; a rejected 8-second video costs 314 to 2,080. If approving stills first halves motion attempts from 3 to 1.5, 100 shots at Seedance 2.0 1080p drop from 583,800 credits ($1,167.60) to 298,500 ($597.00), a 49% saving.
 
 **How much does a rejected AI video attempt cost?**
 
@@ -130,7 +130,7 @@ The full shot price. For 8 seconds: 314 credits ($0.628) at Seedance 2.0 Fast 72
 
 **How many rejections does a first frame need to prevent to pay for itself?**
 
-Divide the still credits per shot by the video credits. Three Nano Banana 2 stills (75 credits) break even at 0.039 saved attempts per shot on Seedance 2.0 1080p, roughly one prevented rejection in every 25 shots.
+Divide the still credits per shot by the video credits. Three Nano Banana 2 stills (66 credits) break even at 0.034 saved attempts per shot on Seedance 2.0 1080p, roughly one prevented rejection in every 29 shots.
 
 **Should I regenerate the first frame if the video is wrong?**
 

@@ -738,7 +738,7 @@ llms.push("");
     "How much does ACT 3 AI cost? As of " + catalog.asOf + ": " +
       (free
         ? "a Free plan with " + free.creditsPerMonth.toLocaleString("en-US") + " credits a month" +
-          (free.firstMonthsOnly ? " (for the first " + free.firstMonthsOnly + " months after sign-up)" : "") + "; "
+          (free.firstMonthsOnly ? " (it can be chosen in the first " + free.firstMonthsOnly + " months after sign-up)" : "") + "; "
         : "") +
       "paid plans from " + usd(paid[0].priceUsd) + " a month (" + paid[0].name + ") to " +
       usd(paid[paid.length - 1].priceUsd) + " a month (" + paid[paid.length - 1].name + "), " +
