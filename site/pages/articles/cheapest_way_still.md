@@ -5,7 +5,7 @@ keywords: ["cheapest way to make cinematic video", "AI filmmaking", "AI video ge
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "cheapest_way_still"
 article_target_query: "cheapest way to make cinematic video"
@@ -84,18 +84,18 @@ For the adjacent read, see our guides to AI cinematography and lens control and 
 
 ## What it costs, honestly
 
-Pricing is a subscription plus credits, where credits are spent on generation and not on planning:
+Pricing is a subscription plus credits, where most credits go to generation rather than planning:
 
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
-| Free | $0 | 800 | Try it out |
-| Creator | $49 | 19,600 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 6 concurrent jobs |
+| Free | $0 | 800 | Try it out (50 MB storage) |
+| Creator | $49 | 19,600 | 50 GB storage |
+| Pro | $175 | 70,000 | 740 GB storage |
 
 Two budget levers matter more than the plan you pick:
 
-1. **Quality tier per shot.** The interface prices the tradeoff openly — `Generate: [Q=1 C=80]`, `[Q=2 C=200]`, `[Q=3 C=400]`. Block out your whole piece at the cheapest tier, watch it, and only spend the high tier on the shots that survive.
-2. **Plan before you render.** Scene planning, script expansion, and storyboarding are negligible in credit terms. Iterate structure for free; pay only for pixels.
+1. **Quality tier per shot.** The interface shows the price before you generate: per 8-second clip, Seedance 2.0 Mini 480p is 73 credits, Seedance 2.5 480p 535 and Seedance 2.5 1080p 2,957. Block out your whole piece at the cheapest tier, watch it, and only spend the high tier on the shots that survive.
+2. **Plan before you render.** Scene planning, script expansion and storyboarding cost far fewer credits than video (Generate Scenes & Shots is 1,000 credits per beat). Iterate structure while it is cheap; spend on pixels last.
 
 Do those two things and your cost per finished minute drops far more than switching plans ever would.
 
@@ -136,7 +136,7 @@ Use a system that trains a per-character model and tracks wardrobe as named outf
 
 **Can I use the output commercially?**
 
-Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 ---
 

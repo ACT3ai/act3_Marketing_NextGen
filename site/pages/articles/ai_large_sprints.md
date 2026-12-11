@@ -5,7 +5,7 @@ keywords: ["ai video for large marketing teams", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_large_sprints"
 article_target_query: "ai video for large marketing teams"
@@ -78,7 +78,7 @@ Credits are the billing unit, and the platform surfaces cost at the point of dec
 - A GPU-minute billing dashboard gives real-time spend forecasts and budget alerts.
 - The progress panel lets you cancel a running job and reclaim credits instantly.
 - Unused credits roll into a Rollover Bank up to a per-plan cap, used after the monthly allocation is exhausted.
-- Concurrency scales by plan: 3 jobs on Creator, 6 on Pro and 10 on Enterprise. 4K upscaling is on every plan.
+- Every plan can use every video model and 4K upscaling, and no plan caps how many jobs run at once.
 
 ## Enterprise plumbing your IT team will ask about
 
@@ -86,7 +86,7 @@ Credits are the billing unit, and the platform surfaces cost at the point of dec
 - **Three-stage content moderation** scanning prompts before generation, scripts before production, and finished outputs before download, with auto-redact or admin review.
 - **Private assets** — sets can be kept private within the organization rather than shared, and community discovery is opt-in and admin-approved.
 - **Interop** — import/export across FDX, PDF, EDL, MP4/MOV and project archives, with Premiere Pro and DaVinci Resolve compatibility and shot-list export to Premiere.
-- **Multi-model access** under one contract — Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, Wan 2.1 — with routing that selects an engine per shot, so model churn is the platform's problem rather than a procurement cycle.
+- **Multi-model access** under one contract — Veo 3, Runway, FLUX, SDXL, Hunyuan, Wan 2.1 — with routing that selects an engine per shot, so model churn is the platform's problem rather than a procurement cycle.
 
 ## A 30-day rollout plan
 
@@ -110,7 +110,7 @@ Not every marketing organization wants to staff an AI video practice. The option
 
 **Who owns the content our team creates?**
 
-The Organization legally owns all projects, created content, and generated assets per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+The Organization legally owns all projects, created content, and generated assets per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **Can multiple people work on the same production at the same time?**
 
@@ -122,7 +122,7 @@ Granular lock-down controls let project owners freeze approved pages, scenes, an
 
 **What are the enterprise-tier capabilities?**
 
-Enterprise is priced on request and covers high-volume credits, unlimited storage and ten concurrent jobs.
+Enterprise is priced on request and covers high-volume credits and unlimited storage.
 
 **Can we separate brands, divisions, or clients?**
 

@@ -5,7 +5,7 @@ keywords: ["best ai video generator for professionals", "AI filmmaking", "AI vid
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-07
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_professionals_productions"
 article_target_query: "best ai video generator for professionals"
@@ -53,7 +53,7 @@ Amateur criteria are "does it look good." Professional criteria are operational:
 | Character consistency across hundreds of shots | Manual | N/A | Manual | Per-character LoRA training |
 | Team roles and permissions | Limited | Varies | Project-file based | Organization model with granular roles |
 | Full-length assembly | No | No | Manual | Automated scene and episode assembly |
-| Multi-model routing | Single vendor | N/A | N/A | Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, Wan 2.1 |
+| Multi-model routing | Single vendor | N/A | N/A | Veo 3, Runway, Flux, SDXL, Hunyuan, Wan 2.1 |
 | Learning curve | Very low | Low | Steep | Designed for storytellers, not engineers |
 
 Nothing here says the other categories are bad. Prompt-to-video models are the state of the art at what they do, and ACT 3 *uses* several of them. Blender is extraordinarily powerful, and ACT 3 syncs with it. The point is that none of them spans scriptwriting, visual planning, generative render and iterative directing — and a production needs all four.
@@ -113,7 +113,7 @@ Per-character LoRA models are trained behind the scenes so a character looks ide
 
 **Does it lock me into one AI model?**
 
-No. It routes across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan and Wan 2.1, choosing per shot, with an adapter layer and engine-agnostic architecture so back-ends can be swapped as the market moves.
+No. It routes across Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1, choosing per shot, with an adapter layer and engine-agnostic architecture so back-ends can be swapped as the market moves.
 
 **How do studios control spend?**
 

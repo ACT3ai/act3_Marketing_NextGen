@@ -5,7 +5,7 @@ keywords: ["what is script to video ai", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_definition_uses"
 article_target_query: "what is script to video ai"
@@ -88,7 +88,7 @@ Script-to-video AI is genuinely useful and genuinely constrained. The constraint
 - **Automatic first frames and automatic prompts.** Both the video prompts and the first-frame prompts are generated for you — this is the labour that otherwise consumes the project.
 - **Automatic character sheets with the correct outfits**, plus per-character LoRA training so a character renders identically across dozens of shots.
 - **Built-in speech and lipsync.** Text-to-speech generates dialogue per shot from the script and embeds it in the timeline; audio-driven lipsync produces the mouth shapes.
-- **Multi-model rendering.** Shots route to the best engine among Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan and Wan 2.1 based on style and complexity.
+- **Multi-model rendering.** Shots route to the best engine among Google Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1 based on style and complexity.
 - **Automatic assembly and export.** Approved shots stitch with transitions and audio into a production-ready cut, with one-click export to 16:9, 9:16 and 1:1, plus EDL, MP4/MOV, ProRes and DCP for professional delivery.
 - **Full length.** Content is structured up to two-hour movies and TV shows — not just clips.
 

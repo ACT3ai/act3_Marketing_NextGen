@@ -5,7 +5,7 @@ keywords: ["act3 ai vs veo 3", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_google_system"
 article_target_query: "act3 ai vs veo 3"
@@ -21,7 +21,7 @@ article_key_value: "General"
     Regenerate with: node scripts/sync-articles.js */}
 # ACT 3 AI vs Google Veo 3: One Model or a Whole Movie System
 
-**Veo 3 is a model. ACT 3 AI is a system that uses models — Veo 3 included.** That sentence resolves most of the confusion behind this comparison. Google Veo 3 is a state-of-the-art text-to-video foundation model: you give it a prompt, it returns a generated shot. ACT 3 AI is a hosted web app that turns a script or a story idea into a produced film — building the beats, scenes, shot list, cinematography, character sheets, first frames, generation prompts, voice, and assembled cut — and dispatches the actual video generation to whichever engine is best for each shot, choosing among Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1.
+**Veo 3 is a model. ACT 3 AI is a system that uses models — Veo 3 included.** That sentence resolves most of the confusion behind this comparison. Google Veo 3 is a state-of-the-art text-to-video foundation model: you give it a prompt, it returns a generated shot. ACT 3 AI is a hosted web app that turns a script or a story idea into a produced film — building the beats, scenes, shot list, cinematography, character sheets, first frames, generation prompts, voice, and assembled cut — and dispatches the actual video generation to whichever engine is best for each shot, choosing among Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1.
 
 So the practical answer for an indie filmmaker: **if you want great individual shots, Veo 3 is one of the best places to get them. If you want a movie, you need the system around the model, and you can keep using Veo 3 inside it.**
 
@@ -61,7 +61,7 @@ A single video can take six weeks of manual effort, and ACT 3 AI's own product d
 | **Performance capture** | None | Marker-less full-body mocap from phone or webcam video; facial capture via NVIDIA Audio2Face |
 | **Assembly** | None | Automatic scene and episode assembly with transitions and audio |
 | **Full-runtime review** | None | Zoomable timeline from full-feature overview to single frame |
-| **Model choice** | Veo 3 | Routing across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, Wan 2.1 |
+| **Model choice** | Veo 3 | Routing across Veo 3, Runway, Flux, SDXL, Hunyuan, Wan 2.1 |
 | **Collaboration** | Individual | Organizations, granular roles, version history, IP ownership |
 
 ## When Veo 3 alone is the right answer
@@ -102,7 +102,7 @@ Model access is typically priced per generation. ACT 3 AI is a SaaS subscription
 | Free | $0 | 800 |
 | Creator | $49 | 19,600 |
 | Pro | $175 | 70,000 |
-| Enterprise | Contact | High volume, 10 concurrent jobs |
+| Enterprise | Contact | High volume |
 
 Every generate action shows its exact credit cost before you commit, with quality levels priced separately (draft through 4K), a render queue showing predicted spend, and a cancel that reclaims credits instantly.
 
@@ -114,7 +114,7 @@ No. ACT 3 AI is a production platform that uses Veo 3 as one of its generation e
 
 **Can I choose Veo 3 for specific shots?**
 
-Yes. Multi-model routing selects an engine per shot based on style and complexity, across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1.
+Yes. Multi-model routing selects an engine per shot based on style and complexity, across Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1.
 
 **Which gives better image quality?**
 
@@ -130,7 +130,7 @@ Built-in text-to-speech generates spoken lines from your script and embeds them 
 
 **Who owns the output?**
 
-In ACT 3 AI, the Organization — your workspace — legally owns projects, content, and generated assets, with versioning and a change history. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+In ACT 3 AI, the Organization — your workspace — legally owns projects, content, and generated assets, with versioning and a change history. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 ---
 

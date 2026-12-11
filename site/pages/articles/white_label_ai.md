@@ -5,7 +5,7 @@ keywords: ["white label ai video platform", "AI filmmaking", "AI video generatio
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "white_label_ai"
 article_target_query: "white label ai video platform"
@@ -29,7 +29,7 @@ article_key_value: "Serious_Production"
 
 ACT 3 AI serves the first case through its **Enterprise tier**, and arranges the second and third through **custom Enterprise/API licensing negotiated per contract**. There is no self-serve white-label SDK you can sign up for with a credit card, and we would rather tell you that on this page than three calls into a sales process.
 
-What ACT 3 does bring to this conversation is unusual: a single platform that runs **multiple generative video engines under one roof** — Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1 — behind an engine-agnostic architecture, wrapped in a full production pipeline rather than a clip API. If you are building or reselling, that means one integration instead of seven, and a model layer you are not locked to.
+What ACT 3 does bring to this conversation is unusual: a single platform that runs **multiple generative video engines under one roof** — Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1 — behind an engine-agnostic architecture, wrapped in a full production pipeline rather than a clip API. If you are building or reselling, that means one integration instead of seven, and a model layer you are not locked to.
 
 ---
 
@@ -40,7 +40,7 @@ The generative video market moves faster than any procurement cycle. Models laun
 ACT 3's architecture is deliberately modular:
 
 - **Multi-model generative routing** intelligently selects the best engine per shot based on style and complexity.
-- **An adapter layer** sits between shot data and render engines, covering local ComfyUI node graphs and cloud text-to-video APIs.
+- **An adapter layer** sits between shot data and render engines, covering cloud text-to-video APIs and on-prem GPU engines.
 - **Auto-selection** picks the cheapest engine that meets a given quality constraint.
 - **Swappable back-ends, open-standard asset formats, and future-proof codecs** are stated architectural goals.
 - **Every renderable unit is defined in machine-readable YAML**, so shot definitions are portable data rather than one vendor's prompt dialect.
@@ -57,8 +57,7 @@ The practical consequence for a platform buyer: your integration targets ACT 3's
 | **SAML SSO** | Optional single sign-on |
 | **Granular roles** | Read, Modify/Edit, Run AI, Use Credits, Billing, Owner |
 | **Invitation-only access** | Project-level access control |
-| **4K upscale** | Available from the Pro plan |
-| **10 concurrent jobs** | Enterprise render concurrency |
+| **4K upscale** | Available on every plan (72 credits/sec) |
 | **IP ownership** | The Organization legally owns all projects, content, and generated assets |
 | **Import/export bridge** | FDX, PDF, EDL, MP4/MOV, and proprietary project archives |
 | **Content moderation** | Three-stage scanning of prompts, scripts, and finished outputs |
@@ -69,10 +68,10 @@ The Organization model is the unit of tenancy: an isolated workspace owning proj
 
 | Plan | Price | Monthly credits | Rollover cap | Notes |
 |---|---|---|---|---|
-| Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 19,600 | 49,000 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 175,000 | 6 concurrent jobs |
-| Enterprise | Contact | High volume | High | 10 concurrent jobs |
+| Free | $0 | 800 | 0 | Try it out (50 MB storage) |
+| Creator | $49 | 19,600 | 49,000 | 50 GB storage |
+| Pro | $175 | 70,000 | 175,000 | 740 GB storage |
+| Enterprise | Contact | High volume | High | Unlimited storage |
 
 Enterprise arrangements are quoted per contract. For higher volume without a contract, the Editions start at $395/month (Advanced) and run to $49,000/month (Iconic).
 
@@ -114,7 +113,7 @@ Ask every vendor on your shortlist:
 
 **Does ACT 3 offer a white-label AI video platform?**
 
-ACT 3 offers Enterprise licensing, quoted per contract, with unlimited storage and ten concurrent jobs. There is no self-serve white-label SDK available on a public plan.
+ACT 3 offers Enterprise licensing, quoted per contract, with high-volume credits and unlimited storage. There is no self-serve white-label SDK available on a public plan.
 
 **Is there an API?**
 
@@ -122,7 +121,7 @@ API access is part of custom Enterprise licensing rather than a published self-s
 
 **Which video models does the platform run?**
 
-Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, with per-shot routing chosen by style and complexity, and auto-selection of the cheapest engine meeting the quality constraint. The architecture is deliberately engine-agnostic with swappable back-ends.
+Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, with per-shot routing chosen by style and complexity, and auto-selection of the cheapest engine meeting the quality constraint. The architecture is deliberately engine-agnostic with swappable back-ends.
 
 **Who owns content generated on the platform?**
 

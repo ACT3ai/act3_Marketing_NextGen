@@ -5,7 +5,7 @@ keywords: ["runway alternative for long videos", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "runway_long_form"
 article_target_query: "runway alternative for long videos"
@@ -66,7 +66,7 @@ ACT 3 AI is a hosted web app for script-to-screen production, and for long-form 
 
 **Consistency you don't have to police.** Per-character LoRA training keeps a character's appearance identical across dozens of renders; wardrobe variants are defined per scene; lighting is automatically matched to background plates. These are the drift problems that only show up at length.
 
-**And it still gives you Runway.** ACT 3 AI integrates Runway alongside Google Veo 3, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1, with routing that selects an engine per shot by style and complexity. Moving to a long-form platform does not mean giving up the generator you like — it means putting it inside a pipeline.
+**And it still gives you Runway.** ACT 3 AI integrates Runway alongside Google Veo 3, Flux, SDXL, Hunyuan, and Wan 2.1, with routing that selects an engine per shot by style and complexity. Moving to a long-form platform does not mean giving up the generator you like — it means putting it inside a pipeline.
 
 **Then it hands off cleanly.** Shot lists export to Adobe Premiere, and the import/export bridge covers FDX, PDF, EDL, and MP4/MOV, so a finishing pass in Premiere or Resolve is a normal part of the workflow rather than an escape hatch.
 

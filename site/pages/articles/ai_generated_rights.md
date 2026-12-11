@@ -5,7 +5,7 @@ keywords: ["who owns ai generated film copyright", "AI filmmaking", "AI video ge
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_generated_rights"
 article_target_query: "who owns ai generated film copyright"
@@ -63,7 +63,7 @@ That is the "store all the IP" principle behind building for serious production:
 
 **The Organization owns the work.** Legal ownership of all projects, content, and generated assets sits with the Organization per the Terms of Service, with a confirmed two-party ownership transfer process.
 
-**Commercial rights come with every plan.** Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage, concurrency and model access, not in your right to use your output.
+**Commercial rights come with every plan.** Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage, not in your right to use your output.
 
 **Access is granular and revocable.** Six permission levels — Read, Modify/Edit, Run AI, Use Credits, Billing, Owner — mean a contractor or reviewer can be given exactly what they need. Removing a member revokes access to the Organization's projects and resources immediately. Multi-tenant security isolates each company's workspace, with optional SAML SSO and invitation-only project access, and per-character permissions extend control to the asset level.
 

@@ -5,7 +5,7 @@ keywords: ["ai avatar tools vs cinematic ai", "AI filmmaking", "AI video generat
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "avatar_ai_fits"
 article_target_query: "ai avatar tools vs cinematic ai"
@@ -80,7 +80,7 @@ This is the value proposition that decides the comparison for narrative work, so
 - **Lighting design before rendering**, with automatic matching to background plates.
 - **Character focus control** — the cinematography panel sets "Camera Focus To" a specific character, a group, or whoever the character is speaking with, and one character can be designated primary focus to guide the AI's framing choices.
 
-All of that is bundled by a "Mega Prompt" composer that assembles narrative, style, camera, lighting, audio, and motion data into a single multi-modal prompt for the generative engine. Then a multi-model router picks the right engine per shot from Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, or Wan 2.1.
+All of that is bundled by a "Mega Prompt" composer that assembles narrative, style, camera, lighting, audio, and motion data into a single multi-modal prompt for the generative engine. Then a multi-model router picks the right engine per shot from Veo 3, Runway, FLUX, SDXL, Hunyuan, or Wan 2.1.
 
 The point is not the feature count. The point is that a director's decisions survive the trip to the render, which is exactly the thing an avatar tool has no mechanism for.
 
@@ -113,7 +113,7 @@ For a monologue-driven piece, sometimes. The moment you need a second angle, a r
 
 **Does cinematic AI still use the same underlying video models?**
 
-Often yes. ACT 3 AI integrates Google Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, and routes each shot to the engine that best fits its style and complexity. The difference is what gets sent to those models — a fully composed shot spec rather than a bare sentence.
+Often yes. ACT 3 AI integrates Google Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, and routes each shot to the engine that best fits its style and complexity. The difference is what gets sent to those models — a fully composed shot spec rather than a bare sentence.
 
 **How do I keep a character looking the same across a whole film?**
 

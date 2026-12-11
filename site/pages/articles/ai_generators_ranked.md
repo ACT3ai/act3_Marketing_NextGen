@@ -5,7 +5,7 @@ keywords: ["best ai video generators for filmmakers", "AI filmmaking", "AI video
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_generators_ranked"
 article_target_query: "best ai video generators for filmmakers"
@@ -27,7 +27,7 @@ The short version:
 
 - **For a full film or series:** ACT 3 AI — because it is the only entry here that structures a project up to feature length, keeps characters consistent across hundreds of shots, assembles the cut, and lets you review the entire runtime on one zoomable timeline while you are still producing.
 - **For the best individual shots:** Google Veo 3 and Runway.
-- **For control and no vendor risk:** a self-hosted ComfyUI stack with Hunyuan or Wan 2.1.
+- **For control and no vendor risk:** a self-hosted open-weights stack with Hunyuan or Wan 2.1.
 - **For pitch and pre-viz only:** LTX Studio, Previs Pro.
 - **Note for 2026:** Sora is winding down, which is a reminder to keep your pipeline independent of any single model.
 
@@ -57,7 +57,7 @@ Its editor timeline zooms from a full-feature overview down to single-frame deta
 
 Underneath that: script import (FDX, PDF, text) or AI expansion from a premise to a target duration; a Show ▸ Season ▸ Episode ▸ Scene ▸ Shot hierarchy; a Beat → Scene → Shot planner that auto-computes shot lists with camera, lens, movement, and framing; a 22-type canonical shot grammar; a Figma-style top-down canvas for blocking with movement splines and camera cones of vision; per-character LoRA training for consistency across dozens of renders; wardrobe variants per scene; TTS dialogue driving lipsync; and marker-less mocap from phone or webcam video.
 
-It is also model-agnostic — routing across Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1 — so it is not a bet on one engine. Exports cover FDX, PDF, EDL, MP4/MOV, 4K ProRes masters, shot-list export toward Adobe Premiere, and round-trip Blender sync.
+It is also model-agnostic — routing across Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1 — so it is not a bet on one engine. Exports cover FDX, PDF, EDL, MP4/MOV, 4K ProRes masters, shot-list export toward Adobe Premiere, and round-trip Blender sync.
 
 **Best for:** features, series, anything where shot count runs into the hundreds.
 **Not for:** a single 15-second piece, where the setup is overhead.
@@ -74,15 +74,15 @@ Runway's prompt-to-video generation is a category leader, with a broader creativ
 
 **Best for:** short-form, VFX elements, fast iteration.
 
-### 4. ComfyUI (self-hosted) — maximum control, maximum labor
+### 4. Self-hosted node workflows — maximum control, maximum labor
 
-Node-graph generation you run yourself, with regional masking and ControlNets. No vendor can shut it down and no per-generation fee applies, but you own the GPUs, the ops, and a steep learning curve. ACT 3 AI supports ComfyUI node graphs as a local adapter, including in-house VRAM optimization, which is a way to get the control without running the whole stack alone.
+Node-graph generation you run yourself, with regional masking and ControlNets. No vendor can shut it down and no per-generation fee applies, but you own the GPUs, the ops, and a steep learning curve.
 
 **Best for:** technical filmmakers who want deterministic control.
 
 ### 5. Hunyuan Video — open-weight generation with independence
 
-An open-weight video model that can be run locally or through a provider. Attractive for filmmakers who want to avoid single-vendor dependence. Same caveat as ComfyUI: it generates, it does not produce. Integrated in ACT 3 AI.
+An open-weight video model that can be run locally or through a provider. Attractive for filmmakers who want to avoid single-vendor dependence. Same caveat as self-hosted node workflows: it generates, it does not produce. Integrated in ACT 3 AI.
 
 ### 6. Wan 2.1 — another strong open-weight option
 
@@ -115,7 +115,7 @@ Script-to-boards tools produce planning artifacts, not final renders. Worth a sl
 | ACT 3 AI | Production platform | Yes — unified zoomable timeline | Show ▸ Season ▸ Episode ▸ Scene ▸ Shot | Per-character LoRA + wardrobe variants |
 | Google Veo 3 | Foundation model | No | No | Prompt/reference discipline |
 | Runway | Clip generator | No | No | Prompt/reference discipline |
-| ComfyUI | Self-hosted generation | No | No | Manual (ControlNets, LoRAs you manage) |
+| Self-hosted node workflows | Self-hosted generation | No | No | Manual (ControlNets, LoRAs you manage) |
 | Hunyuan / Wan 2.1 | Open-weight models | No | No | Manual |
 | Luma Dream Machine | Clip generator | No | No | Prompt/reference discipline |
 | Flux / SDXL | Still images | n/a | No | n/a |
@@ -138,7 +138,7 @@ Not with prompts. Structurally: per-character LoRA training, defined wardrobe va
 
 **Do I have to pick one model?**
 
-No, and you shouldn't. ACT 3 AI routes across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1, selecting per shot by style and complexity on a deliberately swappable adapter layer.
+No, and you shouldn't. ACT 3 AI routes across Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, selecting per shot by style and complexity on a deliberately swappable adapter layer.
 
 **What if I only make short films?**
 

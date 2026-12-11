@@ -5,7 +5,7 @@ keywords: ["product launch video with ai", "AI filmmaking", "AI video generation
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ship_launch_ai"
 article_target_query: "product launch video with ai"
@@ -75,7 +75,7 @@ This is the specific claim worth understanding, because "AI makes video fast" is
 - **Automatic character sheets with the correct outfits.** If your video has a recurring presenter, customer, or mascot, their appearance and wardrobe stay fixed across every shot, backed by per-character LoRA training.
 - **Automatic shot timing.** The calc engine determines shot duration and pacing from dialogue length, action, and emotional tone — which is exactly the work that makes a 90-second video feel tight instead of baggy.
 - **Automatic scene assembly.** Approved shots are stitched with transitions and audio into a production-ready cut, rather than exported individually and hand-assembled.
-- **Automatic multi-model routing.** The right engine is chosen per shot across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1, including selecting the cheapest engine that meets your quality constraint.
+- **Automatic multi-model routing.** The right engine is chosen per shot across Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, including selecting the cheapest engine that meets your quality constraint.
 - **Built-in text-to-speech.** Spoken lines generated directly from the script and embedded into the rendered timeline — no booth, no scheduling, no ADR.
 
 The compounding effect is what matters for a deadline. A traditional pre-production pipeline runs roughly **80 to 200 hours**; this collapses it to around two. That is not the difference between a fast video and a slow one. It is the difference between shipping and slipping.
@@ -140,7 +140,7 @@ One-click export covers 16:9, vertical 9:16, and 1:1 from the same production, s
 
 **Can I use AI-generated launch video commercially?**
 
-Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **What happens when my CEO wants changes the day before launch?**
 

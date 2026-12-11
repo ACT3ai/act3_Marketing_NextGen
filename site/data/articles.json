@@ -9,8 +9,8 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-10-09",
-    "words": 1804,
+    "updated": "2026-12-11",
+    "words": 1803,
     "faq": [
       {
         "q": "Can AI turn a novel directly into a screenplay?",
@@ -87,8 +87,8 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1529,
+    "updated": "2026-12-11",
+    "words": 1522,
     "faq": [
       {
         "q": "How long does a 30-second ad actually take?",
@@ -112,7 +112,7 @@
       },
       {
         "q": "Can I use the output commercially?",
-        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       }
     ]
   },
@@ -126,8 +126,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1347,
+    "updated": "2026-12-11",
+    "words": 1385,
     "faq": [
       {
         "q": "What is the cheapest way to try ACT 3 AI?",
@@ -139,7 +139,7 @@
       },
       {
         "q": "Do I get commercial rights on the cheap plans?",
-        "a": "Yes. Every plan, including Free, allows commercial use of what you make. Plans differ in credits, storage and concurrent jobs, so if you're running ads or delivering client work, budget by the volume you produce."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make. Plans differ in monthly credits, roll-over bank and storage, so if you're running ads or delivering client work, budget by the volume you produce."
       },
       {
         "q": "What happens to credits I don't use?",
@@ -147,7 +147,7 @@
       },
       {
         "q": "Is there a catch with the Free plan?",
-        "a": "Free is for trying the product: 800 credits a month and no rollover. For regular publishing, Creator at $49/month is the first paid plan, and Pro at $175/month adds more credits and concurrent jobs."
+        "a": "Free is for trying the product: 800 credits a month, no rollover and 50 MB of storage, and it is free for the first 6 months. For regular publishing, Creator at $49/month is the first paid plan, and Pro at $175/month adds more credits, a bigger rollover bank and more storage."
       },
       {
         "q": "Can a non-technical person on my team actually run this?",
@@ -165,8 +165,8 @@
     "searchIntent": "Transactional",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-12-09",
-    "words": 1710,
+    "updated": "2026-12-11",
+    "words": 1709,
     "faq": [
       {
         "q": "How much does AI video production cost compared to an agency?",
@@ -190,7 +190,7 @@
       },
       {
         "q": "Who owns the videos we make?",
-        "a": "The Organization — your workspace — legally owns the projects, content, and generated assets, per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "The Organization — your workspace — legally owns the projects, content, and generated assets, per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "How fast is a video, realistically?",
@@ -201,39 +201,39 @@
   {
     "slug": "ai_ads_production",
     "title": "AI Ads Production Cost Per Variant in 2026",
-    "description": "In 2026 a 30-second AI ad variant costs roughly $12 to $83 to generate and finish on ACT 3 AI credits, averaged across a batch of ten.",
+    "description": "In 2026 a 30-second AI ad variant costs roughly $5 to $76 to generate and finish on ACT 3 AI credits, averaged across a batch of ten.",
     "targetQuery": "ai ads production cost per variant 2026",
     "persona": "Agency Commercials",
     "funnelStage": "Buy",
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1696,
+    "updated": "2026-12-11",
+    "words": 1708,
     "faq": [
       {
         "q": "How much does an AI ad variant cost in 2026?",
-        "a": "Roughly $12 to $83 per 30-second variant to generate and finish on ACT 3 AI credits, averaged across a batch of ten: about $12 with a locked product, location and presenter on Seedance 2.0 Fast 720p, about $83 rebuilt from scratch on Veo 3.1 1080p."
+        "a": "Roughly $5 to $76 per 30-second variant to generate and finish on ACT 3 AI credits, averaged across a batch of ten: about $5 with a locked product, location and presenter on Seedance 2.0 Fast 720p, about $76 rebuilt from scratch on Veo 3.1 1080p."
       },
       {
         "q": "Why does the tenth ad variant cost less than the first?",
-        "a": "The first pays to approve the product shots, location, presenter and voice. Later variants reuse shared shots and approved first frames, so they need fewer new shots and attempts: 5,679 credits against 9,936 on Seedance 2.0 Fast 720p."
+        "a": "The first pays to approve the product shots, location, presenter and voice. Later variants reuse shared shots and approved first frames, so they need fewer new shots and attempts: 2,216 credits against 6,448 on Seedance 2.0 Fast 720p."
       },
       {
         "q": "How many variants before batching pays off?",
-        "a": "Most of the fall comes early. On Seedance 2.0 Fast 720p the average drops from $19.87 for one variant to $14.20 for three and $12.21 for ten, then only to $11.70 for twenty-five."
+        "a": "Most of the fall comes early. On Seedance 2.0 Fast 720p the average drops from $12.90 for one variant to $7.25 for three and $5.28 for ten, then only to $4.77 for twenty-five."
       },
       {
         "q": "Should I switch to a cheaper model or lock the base?",
-        "a": "Lock the base first. It cuts a Veo 3.1 1080p variant from $83.45 to $32.55 without changing how the ad looks; a model switch does change it."
+        "a": "Lock the base first. It cuts a Veo 3.1 1080p variant from $76.47 to $25.62 without changing how the ad looks; a model switch does change it."
       },
       {
         "q": "How do I budget for ad variants that never ship?",
-        "a": "Divide the credits for every variant rendered by the number shipped. Rendering 12 Seedance 2.0 Fast 720p variants from a locked base to ship 10 raises the average from $12.21 to $14.48."
+        "a": "Divide the credits for every variant rendered by the number shipped. Rendering 12 Seedance 2.0 Fast 720p variants from a locked base to ship 10 raises the average from $5.28 to $6.16."
       },
       {
         "q": "Can I make client ads on the ACT 3 AI Creator plan?",
-        "a": "Yes. Every plan, including Free and Creator, allows commercial use of what you make; plans differ in credits, models and concurrent jobs."
+        "a": "Yes. Every plan, including Free and Creator, allows commercial use of what you make; plans differ in credits, roll-over bank and storage."
       }
     ]
   },
@@ -247,8 +247,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1322,
+    "updated": "2026-12-11",
+    "words": 1321,
     "faq": [
       {
         "q": "Can AI generate a full animated episode?",
@@ -325,8 +325,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1460,
+    "updated": "2026-12-11",
+    "words": 1461,
     "faq": [
       {
         "q": "Can I lock brand colors, logo, and typography?",
@@ -342,7 +342,7 @@
       },
       {
         "q": "Who owns the video we make?",
-        "a": "The Organization legally owns all projects, created content, and generated assets, as stated in the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "The Organization legally owns all projects, created content, and generated assets, as stated in the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "Is there a way to control cost before we commit?",
@@ -364,8 +364,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "FullLength_Preview",
-    "updated": "2026-10-09",
-    "words": 1390,
+    "updated": "2026-12-11",
+    "words": 1389,
     "faq": [
       {
         "q": "What is the maximum length of a single AI video generation?",
@@ -403,8 +403,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-10-09",
-    "words": 1356,
+    "updated": "2026-12-11",
+    "words": 1355,
     "faq": [
       {
         "q": "What is the best AI movie generator for a full-length film?",
@@ -442,8 +442,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "FullLength_Preview",
-    "updated": "2026-10-09",
-    "words": 1384,
+    "updated": "2026-12-11",
+    "words": 1380,
     "faq": [
       {
         "q": "Is there an AI video tool with a built-in editor and timeline?",
@@ -524,8 +524,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-10-09",
-    "words": 1404,
+    "updated": "2026-12-11",
+    "words": 1402,
     "faq": [
       {
         "q": "Is an AI movie generator just a clip generator with extra steps?",
@@ -541,7 +541,7 @@
       },
       {
         "q": "Does a full-movie platform lock us into one model?",
-        "a": "It should not. ACT 3 is engine-agnostic by design, integrating Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, and selecting per shot — so a model improvement is an upgrade, not a migration."
+        "a": "It should not. ACT 3 is engine-agnostic by design, integrating Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, and selecting per shot — so a model improvement is an upgrade, not a migration."
       },
       {
         "q": "What about finishing in our existing post pipeline?",
@@ -606,8 +606,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
-    "words": 1420,
+    "updated": "2026-12-11",
+    "words": 1445,
     "faq": [
       {
         "q": "Can multiple people work on the same production?",
@@ -623,7 +623,7 @@
       },
       {
         "q": "How many client jobs can we run at once?",
-        "a": "Concurrency scales by plan: three concurrent jobs on Creator, six on Pro, and ten on Enterprise. This is usually the deciding factor for an agency rather than credit volume."
+        "a": "No plan caps it: jobs queue on GPU nodes and run in parallel on every plan. Plans differ in monthly credits, roll-over bank and storage, so credit volume is usually the deciding factor for an agency."
       },
       {
         "q": "How do we stop creatives from burning the budget?",
@@ -649,12 +649,12 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-12-09",
-    "words": 1535,
+    "updated": "2026-12-11",
+    "words": 1531,
     "faq": [
       {
         "q": "Is ACT 3 AI a Runway competitor?",
-        "a": "Not directly. Runway is a generation model; ACT 3 AI is a production pipeline that uses generation models — Runway among them, alongside Veo 3, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1. The real comparison is pipeline versus point tool."
+        "a": "Not directly. Runway is a generation model; ACT 3 AI is a production pipeline that uses generation models — Runway among them, alongside Veo 3, Flux, SDXL, Hunyuan, and Wan 2.1. The real comparison is pipeline versus point tool."
       },
       {
         "q": "Can I use Runway inside ACT 3 AI?",
@@ -674,7 +674,7 @@
       },
       {
         "q": "What about ownership and rights?",
-        "a": "In ACT 3 AI, the Organization legally owns the projects and generated assets, stated in the Terms of Service, with ownership transfer requiring confirmation from both parties. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "In ACT 3 AI, the Organization legally owns the projects and generated assets, stated in the Terms of Service, with ownership transfer requiring confirmation from both parties. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       }
     ]
   },
@@ -688,8 +688,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1358,
+    "updated": "2026-12-11",
+    "words": 1357,
     "faq": [
       {
         "q": "What is the best AI commercial generator for agencies?",
@@ -727,8 +727,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-12-08",
-    "words": 1453,
+    "updated": "2026-12-11",
+    "words": 1459,
     "faq": [
       {
         "q": "Is an AI commercial always cheaper than a traditional shoot?",
@@ -809,8 +809,8 @@
     "searchIntent": "Informational",
     "contentType": "Glossary",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1443,
+    "updated": "2026-12-11",
+    "words": 1442,
     "faq": [
       {
         "q": "What is the difference between script-to-video AI and text-to-video AI?",
@@ -852,8 +852,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "FullLength_Preview",
-    "updated": "2026-12-09",
-    "words": 1508,
+    "updated": "2026-12-11",
+    "words": 1513,
     "faq": [
       {
         "q": "Can AI make a full-length documentary, or only short clips?",
@@ -891,8 +891,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1439,
+    "updated": "2026-12-11",
+    "words": 1436,
     "faq": [
       {
         "q": "Can AI generate a video of my actual product?",
@@ -930,8 +930,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
-    "words": 1792,
+    "updated": "2026-12-11",
+    "words": 1789,
     "faq": [
       {
         "q": "Is AI film production secure enough for enterprise use?",
@@ -969,8 +969,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1391,
+    "updated": "2026-12-11",
+    "words": 1397,
     "faq": [
       {
         "q": "Can AI make a video tour of a real property?",
@@ -990,7 +990,7 @@
       },
       {
         "q": "What does it cost per listing?",
-        "a": "It depends on shot count and render quality. ACT 3 AI shows the exact credit cost on every generation button before you commit and predicted spend in the render queue, so you can price a listing video precisely after your first test. Plans run from $0 to $175/month, with Enterprise quoted for higher volume."
+        "a": "It depends on shot count and render quality. ACT 3 AI shows the exact credit cost on every generation button before you commit and predicted spend in the render queue, so you can price a listing video precisely after your first test. Plans run from $0 (Free) and $49 (Creator) through Pro at $175 and Editions from $395/month, with Enterprise quoted for higher volume."
       },
       {
         "q": "Can a brokerage put several agents on one account?",
@@ -1008,8 +1008,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-10-09",
-    "words": 1450,
+    "updated": "2026-12-11",
+    "words": 1448,
     "faq": [
       {
         "q": "Can AI really generate a full-length feature film from a script?",
@@ -1047,8 +1047,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "FullLength_Preview",
-    "updated": "2026-09-15",
-    "words": 1408,
+    "updated": "2026-12-11",
+    "words": 1406,
     "faq": [
       {
         "q": "What is the best AI tool for long-form video?",
@@ -1060,7 +1060,7 @@
       },
       {
         "q": "Can I use Veo or Runway for a feature?",
-        "a": "You can use them within a feature — ACT 3 routes shots to Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1. What they do not provide on their own is structure, continuity across a thousand shots, assembly, or full-runtime review."
+        "a": "You can use them within a feature — ACT 3 routes shots to Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1. What they do not provide on their own is structure, continuity across a thousand shots, assembly, or full-runtime review."
       },
       {
         "q": "How do I keep a character consistent for 90 minutes?",
@@ -1086,7 +1086,7 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "words": 1474,
     "faq": [
       {
@@ -1125,8 +1125,8 @@
     "searchIntent": "Commercial",
     "contentType": "Listicle",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1482,
+    "updated": "2026-12-11",
+    "words": 1462,
     "faq": [
       {
         "q": "What is the best AI video generator for marketing teams?",
@@ -1164,8 +1164,8 @@
     "searchIntent": "Commercial",
     "contentType": "Listicle",
     "keyValue": "FullLength_Preview",
-    "updated": "2026-09-15",
-    "words": 1565,
+    "updated": "2026-12-11",
+    "words": 1538,
     "faq": [
       {
         "q": "What is the best AI video generator for making an actual film?",
@@ -1181,7 +1181,7 @@
       },
       {
         "q": "Do I have to pick one model?",
-        "a": "No, and you shouldn't. ACT 3 AI routes across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1, selecting per shot by style and complexity on a deliberately swappable adapter layer."
+        "a": "No, and you shouldn't. ACT 3 AI routes across Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, selecting per shot by style and complexity on a deliberately swappable adapter layer."
       },
       {
         "q": "What if I only make short films?",
@@ -1203,8 +1203,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-12-09",
-    "words": 1480,
+    "updated": "2026-12-11",
+    "words": 1475,
     "faq": [
       {
         "q": "Is ACT 3 AI a replacement for Veo 3?",
@@ -1212,7 +1212,7 @@
       },
       {
         "q": "Can I choose Veo 3 for specific shots?",
-        "a": "Yes. Multi-model routing selects an engine per shot based on style and complexity, across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1."
+        "a": "Yes. Multi-model routing selects an engine per shot based on style and complexity, across Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1."
       },
       {
         "q": "Which gives better image quality?",
@@ -1228,7 +1228,7 @@
       },
       {
         "q": "Who owns the output?",
-        "a": "In ACT 3 AI, the Organization — your workspace — legally owns projects, content, and generated assets, with versioning and a change history. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "In ACT 3 AI, the Organization — your workspace — legally owns projects, content, and generated assets, with versioning and a change history. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       }
     ]
   },
@@ -1242,8 +1242,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-07-21",
-    "words": 1290,
+    "updated": "2026-12-11",
+    "words": 1289,
     "faq": [
       {
         "q": "Can ACT 3 AI do a talking-head video?",
@@ -1281,8 +1281,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "FullLength_Preview",
-    "updated": "2026-07-21",
-    "words": 1468,
+    "updated": "2026-12-11",
+    "words": 1467,
     "faq": [
       {
         "q": "Can AI actually generate a full-length YouTube video?",
@@ -1320,8 +1320,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-12-09",
-    "words": 1397,
+    "updated": "2026-12-11",
+    "words": 1403,
     "faq": [
       {
         "q": "Can AI generate a full horror movie, not just clips?",
@@ -1341,7 +1341,7 @@
       },
       {
         "q": "Can I use the output commercially?",
-        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "Will content moderation block horror?",
@@ -1359,8 +1359,8 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1546,
+    "updated": "2026-12-11",
+    "words": 1545,
     "faq": [
       {
         "q": "How long does it take to make an AI short film?",
@@ -1402,8 +1402,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1230,
+    "updated": "2026-12-11",
+    "words": 1228,
     "faq": [
       {
         "q": "Is ACT 3 AI harder to learn than a template editor?",
@@ -1441,12 +1441,12 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-09-15",
-    "words": 1252,
+    "updated": "2026-12-11",
+    "words": 1250,
     "faq": [
       {
         "q": "Is Kling better at photorealism than ACT 3 AI?",
-        "a": "That framing mismatches the tools. Clip-first models compete on per-clip fidelity and are excellent at it. ACT 3 AI's output quality depends on which generation engine a shot is routed to — it integrates Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1 — and its own contribution is control, consistency, and structure across the whole film."
+        "a": "That framing mismatches the tools. Clip-first models compete on per-clip fidelity and are excellent at it. ACT 3 AI's output quality depends on which generation engine a shot is routed to — it integrates Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1 — and its own contribution is control, consistency, and structure across the whole film."
       },
       {
         "q": "Can I make a feature-length film with a clip generator?",
@@ -1480,8 +1480,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-09",
-    "words": 1465,
+    "updated": "2026-12-11",
+    "words": 1461,
     "faq": [
       {
         "q": "How do we stop uncontrolled spending across a big team?",
@@ -1489,7 +1489,7 @@
       },
       {
         "q": "Who owns the content our team creates?",
-        "a": "The Organization legally owns all projects, created content, and generated assets per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "The Organization legally owns all projects, created content, and generated assets per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "Can multiple people work on the same production at the same time?",
@@ -1501,7 +1501,7 @@
       },
       {
         "q": "What are the enterprise-tier capabilities?",
-        "a": "Enterprise is priced on request and covers high-volume credits, unlimited storage and ten concurrent jobs."
+        "a": "Enterprise is priced on request and covers high-volume credits and unlimited storage."
       },
       {
         "q": "Can we separate brands, divisions, or clients?",
@@ -1523,8 +1523,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1547,
+    "updated": "2026-12-11",
+    "words": 1545,
     "faq": [
       {
         "q": "What is the core difference between ACT 3 AI and LTX Studio?",
@@ -1544,7 +1544,7 @@
       },
       {
         "q": "Does ACT 3 AI lock us to one video model?",
-        "a": "No. It routes across Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1, on a deliberately engine-agnostic, swappable adapter layer."
+        "a": "No. It routes across Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, on a deliberately engine-agnostic, swappable adapter layer."
       },
       {
         "q": "What if we don't have the crew to execute?",
@@ -1562,7 +1562,7 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "words": 1988,
     "faq": [
       {
@@ -1605,8 +1605,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-12-09",
-    "words": 1323,
+    "updated": "2026-12-11",
+    "words": 1327,
     "faq": [
       {
         "q": "Does ACT 3 generate the music too?",
@@ -1644,8 +1644,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-12-09",
-    "words": 1498,
+    "updated": "2026-12-11",
+    "words": 1494,
     "faq": [
       {
         "q": "Is ACT 3 AI a replacement for Pika?",
@@ -1653,7 +1653,7 @@
       },
       {
         "q": "Does ACT 3 AI generate its own video, or use other models?",
-        "a": "It orchestrates. The platform integrates Flux, Stable Diffusion SDXL, Runway, Google Veo 3, ComfyUI, Hunyuan, and Wan 2.1, and routes each shot to the engine best suited to its style and complexity — with auto-selection favoring the cheapest engine that meets your quality constraint."
+        "a": "It orchestrates. The platform integrates Flux, Stable Diffusion SDXL, Runway, Google Veo 3, Hunyuan, and Wan 2.1, and routes each shot to the engine best suited to its style and complexity — with auto-selection favoring the cheapest engine that meets your quality constraint."
       },
       {
         "q": "How long can a project be in ACT 3 AI?",
@@ -1683,8 +1683,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-12-08",
-    "words": 1584,
+    "updated": "2026-12-11",
+    "words": 1581,
     "faq": [
       {
         "q": "Do I need to know filmmaking to do AI filmmaking?",
@@ -1704,7 +1704,7 @@
       },
       {
         "q": "Which AI video model is best?",
-        "a": "There is no single answer, which is why serious pipelines use several and route per shot. ACT 3 AI integrates Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan and Wan 2.1 and selects based on style and complexity."
+        "a": "There is no single answer, which is why serious pipelines use several and route per shot. ACT 3 AI integrates Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1 and selects based on style and complexity."
       },
       {
         "q": "Can I combine AI with real footage or my own 3D work?",
@@ -1722,12 +1722,12 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-09",
-    "words": 1347,
+    "updated": "2026-12-11",
+    "words": 1350,
     "faq": [
       {
         "q": "What does enterprise AI video pricing typically include?",
-        "a": "A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds unlimited storage and ten concurrent jobs."
+        "a": "A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds unlimited storage."
       },
       {
         "q": "Is pricing per seat or per workspace?",
@@ -1765,8 +1765,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-09",
-    "words": 1300,
+    "updated": "2026-12-11",
+    "words": 1347,
     "faq": [
       {
         "q": "Is there a per-minute or per-movie price?",
@@ -1778,11 +1778,11 @@
       },
       {
         "q": "Which plan do we need for commercial work?",
-        "a": "Any of them. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "Any of them. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "What does Enterprise add?",
-        "a": "Custom high-volume credits, unlimited storage and ten concurrent jobs."
+        "a": "Custom high-volume credits and unlimited storage."
       },
       {
         "q": "Who owns the footage and the project?",
@@ -1808,8 +1808,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-07",
-    "words": 1322,
+    "updated": "2026-12-11",
+    "words": 1320,
     "faq": [
       {
         "q": "What is the best AI video generator for professional work?",
@@ -1825,7 +1825,7 @@
       },
       {
         "q": "Does it lock me into one AI model?",
-        "a": "No. It routes across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan and Wan 2.1, choosing per shot, with an adapter layer and engine-agnostic architecture so back-ends can be swapped as the market moves."
+        "a": "No. It routes across Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1, choosing per shot, with an adapter layer and engine-agnostic architecture so back-ends can be swapped as the market moves."
       },
       {
         "q": "How do studios control spend?",
@@ -1847,8 +1847,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1384,
+    "updated": "2026-12-11",
+    "words": 1385,
     "faq": [
       {
         "q": "Can AI create a video tour from my listing photos?",
@@ -1860,7 +1860,7 @@
       },
       {
         "q": "How many listings can I do in one session?",
-        "a": "The pipeline steps are automated, so throughput is limited mainly by review time and your plan's concurrent job count — 3 on Creator, 6 on Pro."
+        "a": "The pipeline steps are automated, so throughput is limited mainly by review time and how many shots you queue at once."
       },
       {
         "q": "Can I keep a consistent brand look across every listing?",
@@ -1872,7 +1872,7 @@
       },
       {
         "q": "Can I use these in paid ads?",
-        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "What if a listing changes — price drop, new photos?",
@@ -1890,8 +1890,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1521,
+    "updated": "2026-12-11",
+    "words": 1532,
     "faq": [
       {
         "q": "Can AI generate video of my actual restaurant and my actual food?",
@@ -1911,7 +1911,7 @@
       },
       {
         "q": "Is this legal to use in paid ads?",
-        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs. A three-stage content scanner also checks prompts, scripts, and finished output before download."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage. A three-stage content scanner also checks prompts, scripts, and finished output before download."
       },
       {
         "q": "What if I only have a rough idea, not a script?",
@@ -1933,8 +1933,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "FullLength_Preview",
-    "updated": "2026-10-09",
-    "words": 1461,
+    "updated": "2026-12-11",
+    "words": 1460,
     "faq": [
       {
         "q": "What is the single biggest thing clip-quality reviews miss?",
@@ -1950,7 +1950,7 @@
       },
       {
         "q": "Does model choice matter more than platform choice?",
-        "a": "Increasingly, no. Models change fast, and platform-level routing across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1 with an engine-agnostic adapter layer means the platform absorbs model churn on your behalf."
+        "a": "Increasingly, no. Models change fast, and platform-level routing across Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1 with an engine-agnostic adapter layer means the platform absorbs model churn on your behalf."
       },
       {
         "q": "What should a marketing team specifically look for?",
@@ -2015,12 +2015,12 @@
     "searchIntent": "Commercial",
     "contentType": "Listicle",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-09",
-    "words": 1498,
+    "updated": "2026-12-11",
+    "words": 1453,
     "faq": [
       {
         "q": "What is the best AI video tool for an agency running many clients at once?",
-        "a": "The one with a real workspace model. ACT 3 AI's Organizations give each client an isolated workspace with its own projects, members, credit pool, and billing, plus granular permissions and concurrency that scales by plan."
+        "a": "The one with a real workspace model. ACT 3 AI's Organizations give each client an isolated workspace with its own projects, members, credit pool, and billing, plus granular permissions."
       },
       {
         "q": "How do we keep client work separated?",
@@ -2054,8 +2054,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1457,
+    "updated": "2026-12-11",
+    "words": 1461,
     "faq": [
       {
         "q": "Can it generate a demo of our actual product UI?",
@@ -2063,7 +2063,7 @@
       },
       {
         "q": "How fast can we turn a script into a finished video?",
-        "a": "The pipeline steps — script structure, shot list, prompts, first frames, narration, assembly — are automated, so the human time is review time. Total wall-clock depends on how many render passes you want and your plan's job concurrency."
+        "a": "The pipeline steps — script structure, shot list, prompts, first frames, narration, assembly — are automated, so the human time is review time. Total wall-clock depends mainly on how many render passes you want."
       },
       {
         "q": "Does it write the voiceover?",
@@ -2097,8 +2097,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-12-09",
-    "words": 1410,
+    "updated": "2026-12-11",
+    "words": 1414,
     "faq": [
       {
         "q": "Can an AI sci-fi movie generator keep the same ship or city across a whole film?",
@@ -2175,8 +2175,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
-    "words": 1444,
+    "updated": "2026-12-11",
+    "words": 1445,
     "faq": [
       {
         "q": "Can ACT 3 produce full-length TV episodes, not just clips?",
@@ -2214,12 +2214,12 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "words": 1480,
     "faq": [
       {
         "q": "Is this a replacement for our clip generator?",
-        "a": "It routes to those engines rather than replacing them — Veo 3, Runway, FLUX, ComfyUI, Hunyuan, Wan 2.1. What it replaces is the manual pipeline around them."
+        "a": "It routes to those engines rather than replacing them — Veo 3, Runway, FLUX, Hunyuan, Wan 2.1. What it replaces is the manual pipeline around them."
       },
       {
         "q": "Can we keep client work separated?",
@@ -2257,8 +2257,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1626,
+    "updated": "2026-12-11",
+    "words": 1625,
     "faq": [
       {
         "q": "What is the best AI filmmaking software for a full-length movie?",
@@ -2296,8 +2296,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
-    "words": 1733,
+    "updated": "2026-12-11",
+    "words": 1727,
     "faq": [
       {
         "q": "Does ACT 3 AI support single sign-on?",
@@ -2321,7 +2321,7 @@
       },
       {
         "q": "What if IT wants us off the free tier for compliance reasons?",
-        "a": "That is the normal outcome. Paid plans start at Creator ($49/month), and Enterprise adds unlimited storage, ten concurrent jobs and custom terms. Enterprise pricing is quoted rather than listed."
+        "a": "That is the normal outcome. Paid plans start at Creator ($49/month), and Enterprise adds unlimited storage and custom terms. Enterprise pricing is quoted rather than listed."
       }
     ]
   },
@@ -2335,8 +2335,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1315,
+    "updated": "2026-12-11",
+    "words": 1332,
     "faq": [
       {
         "q": "Can a one-person marketing team really ship weekly video?",
@@ -2417,8 +2417,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-09",
-    "words": 1510,
+    "updated": "2026-12-11",
+    "words": 1509,
     "faq": [
       {
         "q": "Can AI production software handle a full TV series?",
@@ -2442,7 +2442,7 @@
       },
       {
         "q": "What does it cost at studio scale?",
-        "a": "Pro is $175/month with six concurrent jobs; larger Editions start at $395/month, and Enterprise is quoted for ten concurrent jobs. Every plan allows commercial use. Metered usage is estimated before each job runs."
+        "a": "Pro is $175/month with 70,000 credits; larger Editions start at $395/month, and Enterprise is quoted individually with unlimited storage. Every plan allows commercial use. Metered usage is estimated before each job runs."
       },
       {
         "q": "Can we get help staffing a production?",
@@ -2499,8 +2499,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-12-07",
-    "words": 1277,
+    "updated": "2026-12-11",
+    "words": 1276,
     "faq": [
       {
         "q": "Can ACT 3 AI make a talking-head explainer?",
@@ -2538,8 +2538,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-09-15",
-    "words": 1649,
+    "updated": "2026-12-11",
+    "words": 1646,
     "faq": [
       {
         "q": "Is AI video actually cheaper than traditional production?",
@@ -2577,8 +2577,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1524,
+    "updated": "2026-12-11",
+    "words": 1535,
     "faq": [
       {
         "q": "Can we use existing course material as the source?",
@@ -2602,7 +2602,7 @@
       },
       {
         "q": "What does a pilot look like?",
-        "a": "One department, one course, three modules, on Free or Standard. Measure credits consumed per finished minute and hours of media-services time per module — those two numbers size the institutional deployment better than any quote."
+        "a": "One department, one course, three modules, on Free or Creator. Measure credits consumed per finished minute and hours of media-services time per module — those two numbers size the institutional deployment better than any quote."
       }
     ]
   },
@@ -2655,8 +2655,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-07",
-    "words": 1904,
+    "updated": "2026-12-11",
+    "words": 1902,
     "faq": [
       {
         "q": "How long does an end-to-end AI film workflow take?",
@@ -2694,8 +2694,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-07-21",
-    "words": 1539,
+    "updated": "2026-12-11",
+    "words": 1523,
     "faq": [
       {
         "q": "Is AI filmmaking just typing prompts?",
@@ -2707,7 +2707,7 @@
       },
       {
         "q": "Which AI video model does it use?",
-        "a": "A good pipeline uses several. ACT 3 AI integrates Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan and Wan 2.1, and routes per shot based on style and complexity rather than locking you to one engine."
+        "a": "A good pipeline uses several. ACT 3 AI integrates Google Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1, and routes per shot based on style and complexity rather than locking you to one engine."
       },
       {
         "q": "How do characters stay consistent across hundreds of shots?",
@@ -2772,8 +2772,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1316,
+    "updated": "2026-12-11",
+    "words": 1321,
     "faq": [
       {
         "q": "Which aspect ratios does ACT 3 AI export?",
@@ -2785,7 +2785,7 @@
       },
       {
         "q": "What file formats can I get out?",
-        "a": "The import/export bridge supports MP4/MOV, EDL, FDX, PDF, and proprietary project archives. Cloud rendering produces 4K ProRes masters per shot, scene, episode, and season; 4K upscaling is available from the Pro plan."
+        "a": "The import/export bridge supports MP4/MOV, EDL, FDX, PDF, and proprietary project archives. Cloud rendering produces 4K ProRes masters per shot, scene, episode, and season; 4K upscaling is available on every plan (72 credits per second of shot)."
       },
       {
         "q": "Can I finish in Premiere or DaVinci Resolve?",
@@ -2811,8 +2811,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-07-21",
-    "words": 1601,
+    "updated": "2026-12-11",
+    "words": 1599,
     "faq": [
       {
         "q": "Is cinematic AI just a more expensive avatar tool?",
@@ -2824,7 +2824,7 @@
       },
       {
         "q": "Does cinematic AI still use the same underlying video models?",
-        "a": "Often yes. ACT 3 AI integrates Google Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, and routes each shot to the engine that best fits its style and complexity. The difference is what gets sent to those models — a fully composed shot spec rather than a bare sentence."
+        "a": "Often yes. ACT 3 AI integrates Google Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, and routes each shot to the engine that best fits its style and complexity. The difference is what gets sent to those models — a fully composed shot spec rather than a bare sentence."
       },
       {
         "q": "How do I keep a character looking the same across a whole film?",
@@ -2850,12 +2850,12 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "Automation",
-    "updated": "2026-07-21",
-    "words": 1364,
+    "updated": "2026-12-11",
+    "words": 1366,
     "faq": [
       {
         "q": "Can I generate a whole script's worth of shots in one action?",
-        "a": "That is the point of a batch pipeline: structure the script into shots, then run the batch as queued background jobs. Throughput is governed by job concurrency, which scales with your plan."
+        "a": "That is the point of a batch pipeline: structure the script into shots, then run the batch as queued background jobs. Throughput is governed by how many jobs you queue and the credits you have."
       },
       {
         "q": "Do I still write prompts?",
@@ -2971,8 +2971,8 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1346,
+    "updated": "2026-12-11",
+    "words": 1345,
     "faq": [
       {
         "q": "What is the single highest-payback thing to automate first?",
@@ -3010,8 +3010,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-12-09",
-    "words": 1415,
+    "updated": "2026-12-11",
+    "words": 1443,
     "faq": [
       {
         "q": "What is genuinely the cheapest way to make cinematic video?",
@@ -3035,7 +3035,7 @@
       },
       {
         "q": "Can I use the output commercially?",
-        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       }
     ]
   },
@@ -3049,8 +3049,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-12-08",
-    "words": 1529,
+    "updated": "2026-12-11",
+    "words": 1528,
     "faq": [
       {
         "q": "What's the single most important criterion?",
@@ -3088,12 +3088,12 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1421,
+    "updated": "2026-12-11",
+    "words": 1415,
     "faq": [
       {
         "q": "How many people can work on one AI production at once?",
-        "a": "Collaboration is per-Organization with invited members and role-based permissions; concurrency of render jobs is what scales by plan — from a single concurrent job on Free up to 6+ on Business and 10+ on Enterprise."
+        "a": "Collaboration is per-Organization with invited members and role-based permissions; plans differ in monthly credits, roll-over bank and storage; every plan can use every model and run jobs in parallel."
       },
       {
         "q": "Can I stop a team member from burning render credits?",
@@ -3198,19 +3198,19 @@
   {
     "slug": "cost_locking_references",
     "title": "Cost of Locking References vs Regenerating Video",
-    "description": "A rejected still first frame costs 25 to 98 credits, while a rejected 8-second video costs 314 to 2,080, so settle each decision on the still.",
+    "description": "A rejected still first frame costs 22 to 98 credits, while a rejected 8-second video costs 314 to 2,080, so settle each decision on the still.",
     "targetQuery": "cost of locking references vs regenerating video",
     "persona": "Studio Production",
     "funnelStage": "Learn",
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1676,
+    "updated": "2026-12-11",
+    "words": 1694,
     "faq": [
       {
         "q": "Is it cheaper to lock references or to regenerate video?",
-        "a": "Locking. A rejected still costs 25 to 98 credits; a rejected 8-second video costs 314 to 2,080. If approving stills first halves motion attempts from 3 to 1.5, 100 shots at Seedance 2.0 1080p drop from 583,800 credits ($1,167.60) to 299,400 ($598.80), a 49% saving."
+        "a": "Locking. A rejected still costs 22 to 98 credits; a rejected 8-second video costs 314 to 2,080. If approving stills first halves motion attempts from 3 to 1.5, 100 shots at Seedance 2.0 1080p drop from 583,800 credits ($1,167.60) to 298,500 ($597.00), a 49% saving."
       },
       {
         "q": "How much does a rejected AI video attempt cost?",
@@ -3218,7 +3218,7 @@
       },
       {
         "q": "How many rejections does a first frame need to prevent to pay for itself?",
-        "a": "Divide the still credits per shot by the video credits. Three Nano Banana 2 stills (75 credits) break even at 0.039 saved attempts per shot on Seedance 2.0 1080p, roughly one prevented rejection in every 25 shots."
+        "a": "Divide the still credits per shot by the video credits. Three Nano Banana 2 stills (66 credits) break even at 0.034 saved attempts per shot on Seedance 2.0 1080p, roughly one prevented rejection in every 29 shots."
       },
       {
         "q": "Should I regenerate the first frame if the video is wrong?",
@@ -3230,7 +3230,7 @@
       },
       {
         "q": "Does a more expensive image model still save money?",
-        "a": "Usually, but less. In the same 100-shot example at Seedance 2.0 Fast 720p, Nano Banana Pro stills saved 19% against 42% with Nano Banana 2."
+        "a": "Usually, but less. In the same 100-shot example at Seedance 2.0 Fast 720p, Nano Banana Pro stills saved 19% against 43% with Nano Banana 2."
       },
       {
         "q": "When is regenerating the video the right call?",
@@ -3241,19 +3241,19 @@
   {
     "slug": "cost_run_faceless",
     "title": "Cost to Run a Faceless AI YouTube Channel in 2026",
-    "description": "A weekly 15-minute faceless AI YouTube channel with every shot generated costs about $1,342 to $1,933 a month in 2026, before music licensing.",
+    "description": "A weekly 15-minute faceless AI YouTube channel with every shot generated costs about $646 to $1,238 a month in 2026, before music licensing.",
     "targetQuery": "cost to run a faceless ai youtube channel 2026",
     "persona": "Content Creator",
     "funnelStage": "Buy",
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-12-09",
-    "words": 1694,
+    "updated": "2026-12-11",
+    "words": 1775,
     "faq": [
       {
         "q": "How much does it cost to run a faceless AI YouTube channel per month in 2026?",
-        "a": "About $1,342 to $1,933 a month for four fully generated 15-minute episodes, before music licensing. The low end assumes 1.5 attempts per shot and one voice pass; the high end, 3 attempts and two voice passes, with one render per episode in both."
+        "a": "About $646 to $1,238 a month for four fully generated 15-minute episodes, before music licensing. The low end assumes 1.5 attempts per shot and one voice pass; the high end, 3 attempts and two voice passes, with one free final render per episode in both."
       },
       {
         "q": "How many shots are in a 15-minute YouTube episode?",
@@ -3261,7 +3261,7 @@
       },
       {
         "q": "What is the most expensive part of a faceless AI channel?",
-        "a": "At lean habits, the final render. At 72 credits per generated second, 600 eight-second shots are quoted at 345,600 credits ($691.20) a month, just over half the lean bill."
+        "a": "Motion. At lean habits, 600 shots × 1.5 attempts × 314 credits = 282,600 credits ($565.20) a month, about 88 percent of the bill. The final render is free."
       },
       {
         "q": "How much does one extra attempt per shot cost?",
@@ -3269,11 +3269,11 @@
       },
       {
         "q": "Can I run a monetised faceless channel on the ACT 3 AI Creator plan?",
-        "a": "Yes. Every plan, including Free and Creator, allows commercial use of what you make; plans differ in credits, models and concurrent jobs."
+        "a": "Yes. Every plan, including Free and Creator, allows commercial use of what you make; every plan can use every video model, and plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "Which ACT 3 AI plan fits a weekly faceless channel?",
-        "a": "At 1,097 credits per finished shot, Pro covers about 1.5 minutes a week and Premiere Edition about 7. A weekly 15-minute episode needs Blockbuster Edition's 780,000 credits."
+        "a": "At 515 credits per finished shot, Pro covers about 3.4 minutes a week and Advanced Edition about 7.5. A weekly 15-minute episode needs Premiere Edition's 318,000 credits at lean habits (plus 4,792 banked credits for voice and thumbnails), or Blockbuster Edition's 780,000 at typical habits."
       }
     ]
   },
@@ -3287,8 +3287,8 @@
     "searchIntent": "Informational",
     "contentType": "Use_Case",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-09-15",
-    "words": 1379,
+    "updated": "2026-12-11",
+    "words": 1388,
     "faq": [
       {
         "q": "What is a daily movie rebuild?",
@@ -3326,12 +3326,12 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-10-09",
-    "words": 1440,
+    "updated": "2026-12-11",
+    "words": 1428,
     "faq": [
       {
         "q": "How long does an AI movie actually take to generate?",
-        "a": "The generation itself runs as queued background jobs on GPU nodes, with concurrency depending on your plan — higher tiers run more simultaneous jobs. ACT 3 AI's target is a full three-hour movie built inside a three-hour window via mass automation, and the platform is designed around 2–3 hour work sprints."
+        "a": "The generation itself runs as queued background jobs, in parallel on GPU nodes. ACT 3 AI's target is a full three-hour movie built inside a three-hour window via mass automation, and the platform is designed around 2–3 hour work sprints."
       },
       {
         "q": "Do I need a finished script?",
@@ -3365,8 +3365,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1613,
+    "updated": "2026-12-11",
+    "words": 1619,
     "faq": [
       {
         "q": "What is automated video production software?",
@@ -3390,7 +3390,7 @@
       },
       {
         "q": "Does the team own the output?",
-        "a": "The Organization — your workspace — owns the projects, content, and generated assets, with ownership transfer available between members. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "The Organization — your workspace — owns the projects, content, and generated assets, with ownership transfer available between members. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       }
     ]
   },
@@ -3482,8 +3482,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Automation",
-    "updated": "2026-07-21",
-    "words": 1451,
+    "updated": "2026-12-11",
+    "words": 1449,
     "faq": [
       {
         "q": "Is there an AI video tool that does the whole pipeline?",
@@ -3491,7 +3491,7 @@
       },
       {
         "q": "Do pipeline tools use their own video model?",
-        "a": "Not necessarily, and that is a feature. ACT 3 AI routes across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan and Wan 2.1 with an engine-agnostic, swappable architecture — so improvements in any model reach your production without changing your workflow. Note that some prompt-to-video services come and go; Sora is winding down in 2026, which is exactly the risk a routed, multi-model approach hedges."
+        "a": "Not necessarily, and that is a feature. ACT 3 AI routes across Veo 3, Runway, FLUX, SDXL, Hunyuan and Wan 2.1 with an engine-agnostic, swappable architecture — so improvements in any model reach your production without changing your workflow. Note that some prompt-to-video services come and go; Sora is winding down in 2026, which is exactly the risk a routed, multi-model approach hedges."
       },
       {
         "q": "Will automation take away my creative control?",
@@ -3521,8 +3521,8 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
-    "words": 1395,
+    "updated": "2026-12-11",
+    "words": 1388,
     "faq": [
       {
         "q": "Does ACT 3 support enterprise SSO and tenancy isolation?",
@@ -3546,7 +3546,7 @@
       },
       {
         "q": "What does Enterprise pricing include?",
-        "a": "Enterprise is priced on request and includes high-volume credits, unlimited storage and ten concurrent jobs."
+        "a": "Enterprise is priced on request and includes high-volume credits and unlimited storage."
       }
     ]
   },
@@ -3599,8 +3599,8 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Automation",
-    "updated": "2026-09-15",
-    "words": 1535,
+    "updated": "2026-12-11",
+    "words": 1534,
     "faq": [
       {
         "q": "Can AI turn a script into a video automatically?",
@@ -3638,8 +3638,8 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Automation",
-    "updated": "2026-07-21",
-    "words": 1328,
+    "updated": "2026-12-11",
+    "words": 1326,
     "faq": [
       {
         "q": "What is a first frame in AI video generation?",
@@ -3651,7 +3651,7 @@
       },
       {
         "q": "Which image model should generate the frames?",
-        "a": "It depends on style and complexity, which is why routing helps more than picking one. ACT 3 AI integrates FLUX, Stable Diffusion SDXL, ComfyUI, Runway, Google Veo 3, Hunyuan and Wan 2.1, and selects per shot."
+        "a": "It depends on style and complexity, which is why routing helps more than picking one. ACT 3 AI integrates FLUX, Stable Diffusion SDXL, Runway, Google Veo 3, Hunyuan and Wan 2.1, and selects per shot."
       },
       {
         "q": "How do I stop characters changing between frames?",
@@ -3677,8 +3677,8 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
-    "words": 1698,
+    "updated": "2026-12-11",
+    "words": 1705,
     "faq": [
       {
         "q": "How much does it cost to use five AI tools for one video?",
@@ -3690,7 +3690,7 @@
       },
       {
         "q": "How many credits does a two-minute AI video cost on ACT 3 AI?",
-        "a": "In one worked example, 15,570 credits ($31.14): 15 eight-second shots on Seedance 2.0 Fast at 720p, 5 retakes, 15 first frames, a 1,000-character voiceover, one character profile and a final render of 120 generated seconds. Your shot count and retake rate will change the total."
+        "a": "In one worked example, 6,900 credits ($13.80): 15 eight-second shots on Seedance 2.0 Fast at 720p, 5 retakes, 15 first frames, a 1,000-character voiceover and one character profile. The final render that merges the shots is free. Your shot count and retake rate will change the total."
       },
       {
         "q": "Which ACT 3 AI plan includes all AI video models?",
@@ -3716,8 +3716,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-12-08",
-    "words": 1440,
+    "updated": "2026-12-11",
+    "words": 1439,
     "faq": [
       {
         "q": "What's the main difference between Fliki-style tools and ACT 3 AI?",
@@ -3755,8 +3755,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-12-09",
-    "words": 1268,
+    "updated": "2026-12-11",
+    "words": 1289,
     "faq": [
       {
         "q": "Do free AI video generators watermark everything?",
@@ -3764,7 +3764,7 @@
       },
       {
         "q": "Can I use free AI video output commercially?",
-        "a": "Often not on free tools, so check the specific terms rather than assume. On ACT 3 AI, every plan, including Free, allows commercial use of what you make; plans differ in credits, storage, concurrency and model access."
+        "a": "Often not on free tools, so check the specific terms rather than assume. On ACT 3 AI, every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage, and every plan can use every video model."
       },
       {
         "q": "What is the cheapest paid ACT 3 AI plan?",
@@ -3780,7 +3780,7 @@
       },
       {
         "q": "How long can I stay on a free plan?",
-        "a": "Free plans are meant for trying a product. ACT 3 AI's Free plan gives 800 credits a month with no rollover; for regular work, the first paid plan is Creator at $49/month."
+        "a": "Free plans are meant for trying a product. ACT 3 AI's Free plan is free for the first 6 months and gives 800 credits a month, no rollover and 50 MB of storage; for regular work, the first paid plan is Creator at $49/month."
       },
       {
         "q": "When is a free tool genuinely the right answer?",
@@ -3798,8 +3798,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1895,
+    "updated": "2026-12-11",
+    "words": 1887,
     "faq": [
       {
         "q": "Is generative AI actually used in released film and TV, or only in experiments?",
@@ -3811,7 +3811,7 @@
       },
       {
         "q": "What AI models are used to generate film shots?",
-        "a": "Production pipelines route across several rather than committing to one: Google Veo 3, Runway, Flux, Stable Diffusion SDXL, Hunyuan, Wan 2.1, and local ComfyUI node graphs. Different shots suit different engines on style, complexity, and cost, which is why multi-model routing matters more than any single model choice."
+        "a": "Production pipelines route across several rather than committing to one: Google Veo 3, Runway, Flux, Stable Diffusion SDXL, Hunyuan and Wan 2.1. Different shots suit different engines on style, complexity, and cost, which is why multi-model routing matters more than any single model choice."
       },
       {
         "q": "What is the biggest obstacle to AI in serious production?",
@@ -3837,8 +3837,8 @@
     "searchIntent": "Informational",
     "contentType": "Use_Case",
     "keyValue": "Assistant_Director_Team",
-    "updated": "2026-10-09",
-    "words": 1434,
+    "updated": "2026-12-11",
+    "words": 1439,
     "faq": [
       {
         "q": "Can I really produce a feature-length screenplay with AI?",
@@ -3876,8 +3876,8 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "Assistant_Director_Team",
-    "updated": "2026-12-08",
-    "words": 1276,
+    "updated": "2026-12-11",
+    "words": 1277,
     "faq": [
       {
         "q": "Can I hire someone to turn my script into a video?",
@@ -3993,8 +3993,8 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Automation",
-    "updated": "2026-07-21",
-    "words": 1707,
+    "updated": "2026-12-11",
+    "words": 1706,
     "faq": [
       {
         "q": "Can I keep a character consistent with prompting alone?",
@@ -4110,12 +4110,12 @@
     "searchIntent": "Commercial",
     "contentType": "Landing_Page",
     "keyValue": "General",
-    "updated": "2026-12-08",
-    "words": 1310,
+    "updated": "2026-12-11",
+    "words": 1265,
     "faq": [
       {
         "q": "Is there one tool that includes Veo, Runway, and Flux together?",
-        "a": "Yes. ACT 3 AI integrates Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1 under a single account and credit pool, with routing that picks an engine per shot."
+        "a": "Yes. ACT 3 AI integrates Google Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1 under a single account and credit pool, with routing that picks an engine per shot."
       },
       {
         "q": "Can I choose which model renders a specific shot?",
@@ -4153,8 +4153,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Serious_Production",
-    "updated": "2026-10-09",
-    "words": 1355,
+    "updated": "2026-12-11",
+    "words": 1353,
     "faq": [
       {
         "q": "What is the best LTX Studio alternative for full-length TV production?",
@@ -4162,7 +4162,7 @@
       },
       {
         "q": "Does ACT 3 replace Runway or Veo?",
-        "a": "No — it orchestrates them. ACT 3 routes shots across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, and contributes the layer around generation: structure, consistency, automation, assembly, and full-runtime review."
+        "a": "No — it orchestrates them. ACT 3 routes shots across Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, and contributes the layer around generation: structure, consistency, automation, assembly, and full-runtime review."
       },
       {
         "q": "Can our whole crew work in one production?",
@@ -4192,12 +4192,12 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-09-15",
-    "words": 1291,
+    "updated": "2026-12-11",
+    "words": 1295,
     "faq": [
       {
         "q": "What is the closest direct alternative to Luma Dream Machine?",
-        "a": "Other prompt-to-video models — Runway, Google Veo 3, Kling, Hunyuan, Wan 2.1 — plus ComfyUI if you want to assemble your own pipeline. They differ on fidelity, motion, prompt adherence, and speed, and the ranking shifts often."
+        "a": "Other prompt-to-video models — Runway, Google Veo 3, Kling, Hunyuan, Wan 2.1 — plus a self-hosted node-based workflow if you want to assemble your own pipeline. They differ on fidelity, motion, prompt adherence, and speed, and the ranking shifts often."
       },
       {
         "q": "Can I keep using Dream Machine inside a production platform?",
@@ -4231,8 +4231,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-10-09",
-    "words": 1706,
+    "updated": "2026-12-11",
+    "words": 1705,
     "faq": [
       {
         "q": "How many shots is a full-length AI movie?",
@@ -4309,8 +4309,8 @@
     "searchIntent": "Informational",
     "contentType": "Glossary",
     "keyValue": "Automation",
-    "updated": "2026-10-09",
-    "words": 1454,
+    "updated": "2026-12-11",
+    "words": 1453,
     "faq": [
       {
         "q": "Is a mega prompt just a very long prompt?",
@@ -4348,8 +4348,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-12-08",
-    "words": 1595,
+    "updated": "2026-12-11",
+    "words": 1592,
     "faq": [
       {
         "q": "Can you really make a feature-length film with AI?",
@@ -4387,8 +4387,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "General",
-    "updated": "2026-12-09",
-    "words": 1478,
+    "updated": "2026-12-11",
+    "words": 1477,
     "faq": [
       {
         "q": "How much does one minute of AI video cost?",
@@ -4465,7 +4465,7 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Automation",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "words": 1411,
     "faq": [
       {
@@ -4490,7 +4490,7 @@
       },
       {
         "q": "What's the cheapest way to compare them?",
-        "a": "Run the same script through both. ACT 3 AI's Free plan is $0 with 800 credits — enough to generate a scene and see the difference between authored shots and matched stock."
+        "a": "Run the same script through both. ACT 3 AI's Free plan is $0 with 800 credits — enough for a few first frames and a draft clip, so you can see the difference between authored shots and matched stock."
       }
     ]
   },
@@ -4504,8 +4504,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
-    "words": 1708,
+    "updated": "2026-12-11",
+    "words": 1709,
     "faq": [
       {
         "q": "Can AI really produce a full 22-minute pilot, not just a trailer?",
@@ -4525,7 +4525,7 @@
       },
       {
         "q": "Who owns the pilot I produce?",
-        "a": "Your Organization legally owns all projects, content and generated assets created in it, as stated in the Terms of Service, with ownership transfer available between members. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "Your Organization legally owns all projects, content and generated assets created in it, as stated in the Terms of Service, with ownership transfer available between members. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "What if I have the script but not the capacity to produce it?",
@@ -4625,8 +4625,8 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1544,
+    "updated": "2026-12-11",
+    "words": 1539,
     "faq": [
       {
         "q": "Is 100 videos a month realistic for a small team?",
@@ -4634,7 +4634,7 @@
       },
       {
         "q": "What actually limits throughput?",
-        "a": "Two things: render concurrency (a plan-tier setting) and reviewer capacity (a process problem you solve with batch review, tagging, and lock-down controls). Generation speed itself is rarely the constraint."
+        "a": "Two things: monthly credits (a plan-tier setting) and reviewer capacity (a process problem you solve with batch review, tagging, and lock-down controls). Generation speed itself is rarely the constraint."
       },
       {
         "q": "How do we keep brand consistency across 100 videos?",
@@ -4650,7 +4650,7 @@
       },
       {
         "q": "Do we get commercial-use rights?",
-        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "Where does this approach not fit?",
@@ -4746,8 +4746,8 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1413,
+    "updated": "2026-12-11",
+    "words": 1416,
     "faq": [
       {
         "q": "How do you calculate ROI on AI video?",
@@ -4824,8 +4824,8 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "FullLength_Preview",
-    "updated": "2026-11-16",
-    "words": 1727,
+    "updated": "2026-12-11",
+    "words": 1726,
     "faq": [
       {
         "q": "What is a faceless YouTube channel?",
@@ -4863,8 +4863,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "FullLength_Preview",
-    "updated": "2026-10-09",
-    "words": 1416,
+    "updated": "2026-12-11",
+    "words": 1415,
     "faq": [
       {
         "q": "Can Runway make long videos?",
@@ -4902,12 +4902,12 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1398,
+    "updated": "2026-12-11",
+    "words": 1394,
     "faq": [
       {
         "q": "Is ACT 3 AI a replacement for Runway, or does it use it?",
-        "a": "Both, depending on how you look at it. ACT 3 AI integrates Runway alongside Google Veo 3, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, and routes each shot to a suitable engine. You replace the workflow, not necessarily the model you liked."
+        "a": "Both, depending on how you look at it. ACT 3 AI integrates Runway alongside Google Veo 3, FLUX, SDXL, Hunyuan, and Wan 2.1, and routes each shot to a suitable engine. You replace the workflow, not necessarily the model you liked."
       },
       {
         "q": "Can an agency keep client projects separated?",
@@ -4923,7 +4923,7 @@
       },
       {
         "q": "What about commercial-use rights?",
-        "a": "Every ACT 3 AI plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "Every ACT 3 AI plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "Do we lose creative control by automating the prompts?",
@@ -4941,8 +4941,8 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
-    "words": 1868,
+    "updated": "2026-12-11",
+    "words": 1867,
     "faq": [
       {
         "q": "How many training videos can we realistically produce this way?",
@@ -4984,12 +4984,12 @@
     "searchIntent": "Commercial",
     "contentType": "Guide",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-08",
-    "words": 1643,
+    "updated": "2026-12-11",
+    "words": 1632,
     "faq": [
       {
         "q": "How many videos can a small agency team realistically produce?",
-        "a": "It depends on complexity, but the constraint moves from headcount to concurrency and credits. Concurrent job limits are 3 on Creator ($49/mo), 6 on Pro ($175/mo), and 10 on Enterprise — that's the ceiling to plan against, not team size."
+        "a": "It depends on complexity, but the constraint moves from headcount to credits: 19,600 a month on Creator ($49/mo), 70,000 on Pro ($175/mo), and more on the Editions and Enterprise — that's the ceiling to plan against, not team size."
       },
       {
         "q": "Can multiple people work on the same production at once?",
@@ -5001,7 +5001,7 @@
       },
       {
         "q": "Who owns the work we produce for clients?",
-        "a": "The Organization legally owns all projects, content, and generated assets per the Terms of Service, and ownership can be transferred to another member with confirmation from both parties. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "The Organization legally owns all projects, content, and generated assets per the Terms of Service, and ownership can be transferred to another member with confirmation from both parties. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "How do we control spend across many concurrent projects?",
@@ -5062,7 +5062,7 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "Automation",
-    "updated": "2026-12-08",
+    "updated": "2026-12-11",
     "words": 1662,
     "faq": [
       {
@@ -5083,7 +5083,7 @@
       },
       {
         "q": "Can I use AI-generated launch video commercially?",
-        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs."
+        "a": "Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage."
       },
       {
         "q": "What happens when my CEO wants changes the day before launch?",
@@ -5140,8 +5140,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "General",
-    "updated": "2026-07-21",
-    "words": 1406,
+    "updated": "2026-12-11",
+    "words": 1402,
     "faq": [
       {
         "q": "Is Sora really being discontinued?",
@@ -5153,7 +5153,7 @@
       },
       {
         "q": "Do I have to give up the models I like?",
-        "a": "No. ACT 3 AI provides access to Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1, and lets routing choose per shot — so you can keep using a preferred engine where it is strongest."
+        "a": "No. ACT 3 AI provides access to Veo 3, Runway, Flux, SDXL, Hunyuan, and Wan 2.1, and lets routing choose per shot — so you can keep using a preferred engine where it is strongest."
       },
       {
         "q": "Can I still work in Blender or Premiere?",
@@ -5218,8 +5218,8 @@
     "searchIntent": "Commercial",
     "contentType": "Use_Case",
     "keyValue": "Movie_In_3_Hours",
-    "updated": "2026-12-08",
-    "words": 1739,
+    "updated": "2026-12-11",
+    "words": 1738,
     "faq": [
       {
         "q": "How many video ad variants can I realistically test?",
@@ -5296,12 +5296,12 @@
     "searchIntent": "Transactional",
     "contentType": "Landing_Page",
     "keyValue": "Serious_Production",
-    "updated": "2026-12-09",
-    "words": 1363,
+    "updated": "2026-12-11",
+    "words": 1353,
     "faq": [
       {
         "q": "Does ACT 3 offer a white-label AI video platform?",
-        "a": "ACT 3 offers Enterprise licensing, quoted per contract, with unlimited storage and ten concurrent jobs. There is no self-serve white-label SDK available on a public plan."
+        "a": "ACT 3 offers Enterprise licensing, quoted per contract, with high-volume credits and unlimited storage. There is no self-serve white-label SDK available on a public plan."
       },
       {
         "q": "Is there an API?",
@@ -5309,7 +5309,7 @@
       },
       {
         "q": "Which video models does the platform run?",
-        "a": "Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, with per-shot routing chosen by style and complexity, and auto-selection of the cheapest engine meeting the quality constraint. The architecture is deliberately engine-agnostic with swappable back-ends."
+        "a": "Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, with per-shot routing chosen by style and complexity, and auto-selection of the cheapest engine meeting the quality constraint. The architecture is deliberately engine-agnostic with swappable back-ends."
       },
       {
         "q": "Who owns content generated on the platform?",
@@ -5335,8 +5335,8 @@
     "searchIntent": "Informational",
     "contentType": "How_To",
     "keyValue": "Serious_Production",
-    "updated": "2026-07-21",
-    "words": 1424,
+    "updated": "2026-12-11",
+    "words": 1400,
     "faq": [
       {
         "q": "How long should an AI filmmaking work session be?",
@@ -5413,8 +5413,8 @@
     "searchIntent": "Commercial",
     "contentType": "Comparison",
     "keyValue": "Automation",
-    "updated": "2026-09-15",
-    "words": 1339,
+    "updated": "2026-12-11",
+    "words": 1338,
     "faq": [
       {
         "q": "Is auto-generated prompting worse than a skilled human prompt?",
@@ -5452,8 +5452,8 @@
     "searchIntent": "Informational",
     "contentType": "Guide",
     "keyValue": "Automation",
-    "updated": "2026-09-15",
-    "words": 1323,
+    "updated": "2026-12-11",
+    "words": 1321,
     "faq": [
       {
         "q": "Can Veo prompts be generated automatically from a screenplay?",
@@ -5469,7 +5469,7 @@
       },
       {
         "q": "Does this work for models other than Veo?",
-        "a": "Yes. Routing covers Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan and Wan 2.1, with an adapter layer per engine and automatic selection based on style, complexity and cost."
+        "a": "Yes. Routing covers Veo 3, Runway, FLUX, SDXL, Hunyuan and Wan 2.1, with an adapter layer per engine and automatic selection based on style, complexity and cost."
       },
       {
         "q": "How does prompt automation help with continuity?",

@@ -5,7 +5,7 @@ keywords: ["automatically write veo prompts from script", "AI filmmaking", "AI v
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "writing_claude_straight"
 article_target_query: "automatically write veo prompts from script"
@@ -71,7 +71,7 @@ Both the video prompt and the first-frame prompt are generated this way, which i
 
 ### Stage 4 — Route to the right model
 
-Prompts are not universal. Multi-model generative routing selects the best video engine per shot based on style and complexity, across Google Veo 3, Runway, FLUX, Stable Diffusion SDXL, ComfyUI, Hunyuan and Wan 2.1, with an adapter layer that can choose the cheapest engine meeting the quality constraint. Automating prompt writing without automating routing leaves you hand-porting prompts between services — which is most of the work you were trying to avoid.
+Prompts are not universal. Multi-model generative routing selects the best video engine per shot based on style and complexity, across Google Veo 3, Runway, FLUX, Stable Diffusion SDXL, Hunyuan and Wan 2.1, with an adapter layer that can choose the cheapest engine meeting the quality constraint. Automating prompt writing without automating routing leaves you hand-porting prompts between services — which is most of the work you were trying to avoid.
 
 ## Keeping your hands on the wheel
 
@@ -113,7 +113,7 @@ Yes. The AI prompt editing panel exposes it for direct editing, and a "Copy Prom
 
 **Does this work for models other than Veo?**
 
-Yes. Routing covers Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan and Wan 2.1, with an adapter layer per engine and automatic selection based on style, complexity and cost.
+Yes. Routing covers Veo 3, Runway, FLUX, SDXL, Hunyuan and Wan 2.1, with an adapter layer per engine and automatic selection based on style, complexity and cost.
 
 **How does prompt automation help with continuity?**
 

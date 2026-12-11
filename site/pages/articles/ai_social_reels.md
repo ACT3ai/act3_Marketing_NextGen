@@ -5,7 +5,7 @@ keywords: ["ai video generator for social media agencies", "AI filmmaking", "AI 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_social_reels"
 article_target_query: "ai video generator for social media agencies"
@@ -54,7 +54,7 @@ ACT 3 AI is a hosted web app built for script-to-finished-video production. The 
 - **Automatic shot lists with real cinematography.** The Beat → Scene → Shot planner computes the shots and attaches camera settings, lens choice, movement type, and framing — 22 canonical shot types with key-framed camera curves.
 - **Automatic prompts, including first frames.** The "Mega Prompt" composer bundles narrative, style, camera, lighting, audio, and motion into one instruction per shot, and first frames and their prompts are generated too. Your team edits instead of authoring — and can open any prompt directly in the AI Prompt Editing Panel.
 - **Automatic character sheets with the right outfits.** Wardrobe is managed as named outfits per scene, and per-character LoRA training keeps a face identical across dozens of renders. That is how a recurring brand character survives a whole quarter of content.
-- **Multi-model routing.** Shots route to a suitable engine among Google Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, with selection based on style and complexity. One workflow, many engines — useful insurance in a market where models come and go.
+- **Multi-model routing.** Shots route to a suitable engine among Google Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, with selection based on style and complexity. One workflow, many engines — useful insurance in a market where models come and go.
 - **Automatic narration and lipsync.** Built-in text-to-speech generates dialogue from the script with per-character language and accent, embedded in the timeline, with dialogue-driven lipsync.
 - **Automatic assembly and export.** Approved shots stitch with transitions and audio into a production-ready cut; one-click export to 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagram, plus MP4/MOV and EDL for finishing elsewhere.
 - **Batch operations.** Tag scenes and shots ("shots for review," a client name, a campaign) and render everything tagged in one action.
@@ -75,15 +75,15 @@ Volume is only half the agency problem; the other half is separation.
 
 ## Pricing for agency volume
 
-| Plan | Price | Monthly credits | Rollover cap | Concurrent jobs |
+| Plan | Price | Monthly credits | Rollover cap | Cloud storage |
 |---|---|---|---|---|
-| Free | $0 | 800 | 0 | — |
-| Creator | $49 | 19,600 | 49,000 | 3 |
-| Pro | $175 | 70,000 | 175,000 | 6 |
-| Editions | from $395 | 158,000+ | 2.5 months of credits | — |
-| Enterprise | Custom | High volume | High | 10 |
+| Free | $0 | 800 | 0 | 50 MB |
+| Creator | $49 | 19,600 | 49,000 | 50 GB |
+| Pro | $175 | 70,000 | 175,000 | 740 GB |
+| Editions | from $395 | 158,000+ | 2.5 months of credits | 1.6 TB and up |
+| Enterprise | Custom | High volume | High | Unlimited |
 
-Agency notes: every plan allows commercial use; concurrency is throughput, so size on jobs as much as on credits; planning and scripting consume negligible credits while generation does not, so draft everything at the cheapest tier and finish selectively; and rollover smooths the lumpy month where three clients launch at once.
+Agency notes: every plan allows commercial use; every plan runs every model, so size on credits; planning and scripting cost far fewer credits than generation, so draft everything at the cheapest tier and finish selectively; and rollover smooths the lumpy month where three clients launch at once.
 
 ## A volume workflow that holds up
 
@@ -99,7 +99,7 @@ Agency notes: every plan allows commercial use; concurrency is throughput, so si
 
 **Is this a replacement for our clip generator?**
 
-It routes to those engines rather than replacing them — Veo 3, Runway, FLUX, ComfyUI, Hunyuan, Wan 2.1. What it replaces is the manual pipeline around them.
+It routes to those engines rather than replacing them — Veo 3, Runway, FLUX, Hunyuan, Wan 2.1. What it replaces is the manual pipeline around them.
 
 **Can we keep client work separated?**
 

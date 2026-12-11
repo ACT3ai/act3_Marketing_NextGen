@@ -5,7 +5,7 @@ keywords: ["how does ai filmmaking work", "AI filmmaking", "AI video generation"
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_works_beats"
 article_target_query: "how does ai filmmaking work"
@@ -78,7 +78,7 @@ This is the step that decides whether AI filmmaking is a craft or a data-entry j
 
 ## Stage 4: Generation — how a shot becomes video
 
-Each shot is dispatched to a generative engine. There is no single best model, so a pipeline routes intelligently: multi-model generative routing picks the engine per shot based on style and complexity, across engines including **Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan and Wan 2.1**, with local ComfyUI node graphs available for work that needs regional masking or ControlNets.
+Each shot is dispatched to a generative engine. There is no single best model, so a pipeline routes intelligently: multi-model generative routing picks the engine per shot based on style and complexity, across engines including **Google Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1**.
 
 Alongside the video:
 
@@ -130,7 +130,7 @@ The pre-production stage is where the collapse happens: work that traditionally 
 
 **Which AI video model does it use?**
 
-A good pipeline uses several. ACT 3 AI integrates Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan and Wan 2.1, and routes per shot based on style and complexity rather than locking you to one engine.
+A good pipeline uses several. ACT 3 AI integrates Google Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1, and routes per shot based on style and complexity rather than locking you to one engine.
 
 **How do characters stay consistent across hundreds of shots?**
 

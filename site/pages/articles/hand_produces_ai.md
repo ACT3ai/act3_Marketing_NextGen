@@ -5,7 +5,7 @@ keywords: ["hire team to make video from my script", "AI filmmaking", "AI video 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "hand_produces_ai"
 article_target_query: "hire team to make video from my script"
@@ -80,7 +80,7 @@ A common and sensible hybrid: we produce the first videos while your team learns
 ## Ownership, rights and the things procurement will ask
 
 - **Ownership.** The Organization — your workspace — legally owns the projects, created content and generated assets, as stated in the Terms of Service. Ownership can be transferred to another member with confirmation from both parties.
-- **Commercial use.** Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+- **Commercial use.** Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 - **Content safety.** Three-stage moderation scans prompts before generation, scripts before production and finished outputs before download, with redaction or admin review options.
 - **Access control.** Isolated multi-tenant workspaces, optional SAML SSO, invitation-only project access, and per-role permissions from Read up to Owner. Reviewers can watch without being able to change anything.
 - **Retention.** Storage quotas scale by plan — worth checking if you plan to archive rather than export.

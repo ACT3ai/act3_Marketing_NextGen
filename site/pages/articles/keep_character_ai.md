@@ -5,7 +5,7 @@ keywords: ["how to keep character consistent in ai video", "AI filmmaking", "AI 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "keep_character_ai"
 article_target_query: "how to keep character consistent in ai video"
@@ -84,7 +84,7 @@ If you want the tooling view of the same problem, see our companion guide to [AI
 
 Identity reads are contextual. Hold these steady inside a scene:
 
-* **One engine per sequence.** Do not mix models mid-scene unless you have a reason. ACT 3 AI routes across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, but the sequence should be deliberate about it.
+* **One engine per sequence.** Do not mix models mid-scene unless you have a reason. ACT 3 AI routes across Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1, but the sequence should be deliberate about it.
 * **One style preset.** Cinematic Realism, 3D Animated, Cartoon 2D, and Anime read very differently; switching mid-scene destroys continuity.
 * **Consistent lighting.** Lighting that matches the background plate keeps faces reading the same.
 * **Consistent lens language.** Focal length changes apparent facial geometry.

@@ -5,7 +5,7 @@ keywords: ["ai animated series generator full episodes", "AI filmmaking", "AI vi
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_animated_episodes"
 article_target_query: "ai animated series generator full episodes"
@@ -78,7 +78,7 @@ Sets live in a unified directory with hierarchical organization (Country > City 
 
 ### Generation and assembly
 
-Shots route across multiple engines — Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan and Wan 2.1 — with background job queueing so high-volume renders run on GPU nodes while you keep working. Approved shots are automatically assembled into scenes and episodes with transitions and audio, then output as 4K ProRes masters per shot, scene, episode or season, with ABR encoding and immediate playback.
+Shots route across multiple engines — Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1 — with background job queueing so high-volume renders run on GPU nodes while you keep working. Approved shots are automatically assembled into scenes and episodes with transitions and audio, then output as 4K ProRes masters per shot, scene, episode or season, with ABR encoding and immediate playback.
 
 ## Running a series, not just an episode
 

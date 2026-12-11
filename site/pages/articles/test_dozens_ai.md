@@ -5,7 +5,7 @@ keywords: ["ab test video ad variants with ai", "AI filmmaking", "AI video gener
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "test_dozens_ai"
 article_target_query: "ab test video ad variants with ai"
@@ -74,7 +74,7 @@ Here is the workflow that makes high-variant video testing practical.
 
 **Day 0 — Build the master production.** Import the script or expand a concept into structure. Define characters with wardrobe, sets linked to scenes, cinematography per shot, one style preset. This is the asset everything else inherits from.
 
-**Day 1 — Generate the variant set.** Change one dimension — the hook line, say — and rebuild. Automatic first frames, automatically composed video prompts and first-frame prompts, TTS voiceover driving lipsync timing, multi-model rendering across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan and Wan 2.1, and automatic scene assembly with transitions and audio into a finished cut per variant. Export each variant in 16:9, 9:16, and 1:1.
+**Day 1 — Generate the variant set.** Change one dimension — the hook line, say — and rebuild. Automatic first frames, automatically composed video prompts and first-frame prompts, TTS voiceover driving lipsync timing, multi-model rendering across Veo 3, Runway, Flux, SDXL, Hunyuan and Wan 2.1, and automatic scene assembly with transitions and audio into a finished cut per variant. Export each variant in 16:9, 9:16, and 1:1.
 
 **Day 2 — Launch and collect.**
 

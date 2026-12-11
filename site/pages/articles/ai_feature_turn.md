@@ -5,7 +5,7 @@ keywords: ["ai feature film generator from script", "AI filmmaking", "AI video g
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_feature_turn"
 article_target_query: "ai feature film generator from script"
@@ -64,7 +64,7 @@ This is the automation that makes feature length viable. ACT 3 automatically pro
 
 ### 5. Mass-automate the whole film
 
-Generation runs in bulk across the entire movie, routed to the engine that best fits each shot. ACT 3 integrates Google Veo 3, Runway, FLUX, Stable Diffusion SDXL, ComfyUI, Hunyuan, and Wan 2.1. Dialogue is spoken by built-in text-to-speech and driven into lipsync, with facial performance via audio-to-face and marker-less full-body motion capture from ordinary video — no MoCap suit.
+Generation runs in bulk across the entire movie, routed to the engine that best fits each shot. ACT 3 integrates Google Veo 3, Runway, FLUX, Stable Diffusion SDXL, Hunyuan, and Wan 2.1. Dialogue is spoken by built-in text-to-speech and driven into lipsync, with facial performance via audio-to-face and marker-less full-body motion capture from ordinary video — no MoCap suit.
 
 ### 6. Screen the entire movie
 
@@ -102,7 +102,7 @@ If you want a single 30-second spot, a prompt-to-video tool is a better fit and 
 - Auto-generated character sheets with correct outfits, plus LoRA-based character consistency
 - Sets from 2D images, Blender 3D, or procedural generation, with Blender round-trip sync
 - TTS dialogue, lipsync, and hardware-free motion capture
-- Multi-model generation across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, Wan 2.1
+- Multi-model generation across Veo 3, Runway, FLUX, SDXL, Hunyuan, Wan 2.1
 - Automated scene and episode assembly with a unified full-length timeline
 - Export to FDX, PDF, EDL, MP4/MOV and post workflows in Premiere Pro or DaVinci Resolve
 - Organization-owned IP, granular roles, and team collaboration on one production

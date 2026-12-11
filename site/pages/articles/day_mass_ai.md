@@ -5,7 +5,7 @@ keywords: ["ai movie made in one day", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "day_mass_ai"
 article_target_query: "ai movie made in one day"
@@ -29,7 +29,7 @@ This page covers what a one-day build actually involves, what to expect from it,
 
 ## Why "one day" is a pipeline problem, not a model problem
 
-Every current generative video model produces short clips. That part is largely solved and commoditized — Veo 3, Runway, FLUX, ComfyUI, Hunyuan and Wan 2.1 all render competent footage. What no clip generator does is carry a three-hour narrative across hundreds of shots without a human babysitting each one.
+Every current generative video model produces short clips. That part is largely solved and commoditized — Veo 3, Runway, FLUX, Hunyuan and Wan 2.1 all render competent footage. What no clip generator does is carry a three-hour narrative across hundreds of shots without a human babysitting each one.
 
 The Wall Street Journal has described the manual version of this work as "tedious" and the process as "madness," with scene consistency the major hurdle. That matches what production teams report: directorial control collapses under deadline pressure because the per-shot overhead never stops scaling.
 
@@ -98,7 +98,7 @@ Automation gets you the movie. Craft gets you the *good* movie. After the first 
 
 **How long does an AI movie actually take to generate?**
 
-The generation itself runs as queued background jobs on GPU nodes, with concurrency depending on your plan — higher tiers run more simultaneous jobs. ACT 3 AI's target is a full three-hour movie built inside a three-hour window via mass automation, and the platform is designed around 2–3 hour work sprints.
+The generation itself runs as queued background jobs, in parallel on GPU nodes. ACT 3 AI's target is a full three-hour movie built inside a three-hour window via mass automation, and the platform is designed around 2–3 hour work sprints.
 
 **Do I need a finished script?**
 

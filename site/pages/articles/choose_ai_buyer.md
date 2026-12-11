@@ -5,7 +5,7 @@ keywords: ["how to choose an ai video platform", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "choose_ai_buyer"
 article_target_query: "how to choose an ai video platform"
@@ -86,7 +86,7 @@ Your video doesn't live in the platform. It lives in Premiere, in an ad account,
 ### 8. Model flexibility
 Single-model platforms inherit that model's outages, price changes, and shutdowns.
 
-*Ask:* which engines can you route to, and who chooses? ACT 3 AI integrates Flux, Stable Diffusion SDXL, Runway, Google Veo 3, ComfyUI, Hunyuan, and Wan 2.1, routes per shot based on style and complexity, and its architecture is deliberately engine-agnostic with swappable back-ends and open-standard asset formats.
+*Ask:* which engines can you route to, and who chooses? ACT 3 AI integrates Flux, Stable Diffusion SDXL, Runway, Google Veo 3, Hunyuan, and Wan 2.1, routes per shot based on style and complexity, and its architecture is deliberately engine-agnostic with swappable back-ends and open-standard asset formats.
 
 ## Step 3 — Run a real pilot, not a demo
 

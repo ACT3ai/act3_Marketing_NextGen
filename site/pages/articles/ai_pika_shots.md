@@ -5,7 +5,7 @@ keywords: ["act3 ai vs pika", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_pika_shots"
 article_target_query: "act3 ai vs pika"
@@ -45,7 +45,7 @@ End-to-end platforms optimize the **whole chain**. The generation step is one li
 | Assembly | In your editor | Automatic scene/episode assembly with transitions and audio |
 | Review | Clip by clip | Whole 1–2 hour cut on a unified Adobe Premiere timeline |
 | Teams | Individual-first | Organization workspaces, roles, version control |
-| Underlying models | Its own | Routes per shot across Flux, SDXL, Runway, Veo 3, ComfyUI, Hunyuan, Wan 2.1 |
+| Underlying models | Its own | Routes per shot across Flux, SDXL, Runway, Veo 3, Hunyuan, Wan 2.1 |
 
 Note the last row. ACT 3 AI isn't trying to out-generate the clip tools — it orchestrates several generative engines and picks the right one per shot based on style and complexity.
 
@@ -89,7 +89,7 @@ The generation quality in both paths comes from broadly the same class of models
 
 ## Cost framing
 
-Don't compare monthly prices — compare cost per finished deliverable, including your hours. ACT 3 AI's published plans are Free ($0, 800 credits), Creator ($49, 19,600 credits, 3 concurrent jobs), Pro ($175, 70,000 credits, 6 concurrent jobs), and Enterprise on request with 10 jobs; every plan allows commercial use. Credits meter the resource-intensive actions, exact cost shows on the button before you commit, quality tiers give you cheaper and more expensive options per generation, unused credits roll over up to a per-plan cap, and canceling a running job reclaims credits instantly.
+Don't compare monthly prices — compare cost per finished deliverable, including your hours. ACT 3 AI's published plans are Free ($0, 800 credits), Creator ($49, 19,600 credits), Pro ($175, 70,000 credits), the Editions ($395 to $49,000 a month), and Enterprise on request; every plan allows commercial use. Credits meter the resource-intensive actions, exact cost shows on the button before you commit, quality tiers give you cheaper and more expensive options per generation, unused credits roll over up to a per-plan cap, and canceling a running job reclaims credits instantly.
 
 For a single clip, a clip tool is cheaper. For a 90-shot short, the manual coordination is where the money goes.
 
@@ -101,7 +101,7 @@ Not exactly — they're different categories. Many creators keep a prompt-to-vid
 
 **Does ACT 3 AI generate its own video, or use other models?**
 
-It orchestrates. The platform integrates Flux, Stable Diffusion SDXL, Runway, Google Veo 3, ComfyUI, Hunyuan, and Wan 2.1, and routes each shot to the engine best suited to its style and complexity — with auto-selection favoring the cheapest engine that meets your quality constraint.
+It orchestrates. The platform integrates Flux, Stable Diffusion SDXL, Runway, Google Veo 3, Hunyuan, and Wan 2.1, and routes each shot to the engine best suited to its style and complexity — with auto-selection favoring the cheapest engine that meets your quality constraint.
 
 **How long can a project be in ACT 3 AI?**
 

@@ -5,7 +5,7 @@ keywords: ["act3 ai vs runway", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_clip_pipeline"
 article_target_query: "act3 ai vs runway"
@@ -38,7 +38,7 @@ ACT 3 AI's own competitive framing is explicit about this: it does not position 
 | **Cinematography** | Described in the prompt | Camera settings, lens, movement, framing as structured fields; 22-type canonical shot grammar |
 | **Character consistency** | Reference-image discipline | Per-character LoRA training, wardrobe variants per scene |
 | **Sets** | Prompted per shot | Set library with 2D, 3D Blender, and procedural "City on Rails" / "Building on Rails" types, linked to scenes |
-| **Models** | Runway's own engines | Multi-model routing across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, Wan 2.1 |
+| **Models** | Runway's own engines | Multi-model routing across Veo 3, Runway, Flux, SDXL, Hunyuan, Wan 2.1 |
 | **Assembly** | Export and edit externally | Automated scene and episode assembly with transitions and audio |
 | **Full-runtime review** | Not applicable | Zoomable timeline from full-feature overview to single frame |
 | **Voice** | External | Built-in TTS driving lipsync duration |
@@ -97,7 +97,7 @@ Runway and its peers price by generation. ACT 3 AI is a SaaS subscription with m
 | Free | $0 | 800 |
 | Creator | $49 | 19,600 |
 | Pro | $175 | 70,000 |
-| Enterprise | Contact | High volume, 10 concurrent jobs |
+| Enterprise | Contact | High volume |
 
 Exact credit cost is displayed before every generation, with quality tiers priced separately, a render queue that shows predicted spend before jobs run, and a cancel that reclaims credits.
 
@@ -105,7 +105,7 @@ Exact credit cost is displayed before every generation, with quality tiers price
 
 **Is ACT 3 AI a Runway competitor?**
 
-Not directly. Runway is a generation model; ACT 3 AI is a production pipeline that uses generation models — Runway among them, alongside Veo 3, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1. The real comparison is pipeline versus point tool.
+Not directly. Runway is a generation model; ACT 3 AI is a production pipeline that uses generation models — Runway among them, alongside Veo 3, Flux, SDXL, Hunyuan, and Wan 2.1. The real comparison is pipeline versus point tool.
 
 **Can I use Runway inside ACT 3 AI?**
 
@@ -125,7 +125,7 @@ ACT 3 AI structures content up to two-hour movies and TV shows with per-shot, pe
 
 **What about ownership and rights?**
 
-In ACT 3 AI, the Organization legally owns the projects and generated assets, stated in the Terms of Service, with ownership transfer requiring confirmation from both parties. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+In ACT 3 AI, the Organization legally owns the projects and generated assets, stated in the Terms of Service, with ownership transfer requiring confirmation from both parties. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 ---
 

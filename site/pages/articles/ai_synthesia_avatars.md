@@ -5,7 +5,7 @@ keywords: ["act3 ai vs synthesia", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-07
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_synthesia_avatars"
 article_target_query: "act3 ai vs synthesia"
@@ -71,7 +71,7 @@ This is ACT 3 AI's central strength, so it's worth being concrete about what's u
 - **Render mode per shot.** Choose 3D characters on a 2D background, a full 3D environment, generative AI only, or a hybrid — per shot.
 - **Style presets.** Cinematic realism, 3D animated, cartoon 2D, or anime, with every parameter overridable and style-reference images for brand alignment.
 
-Underneath, shots route across Google Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1 — the platform picks a suitable engine per shot rather than locking you to one model.
+Underneath, shots route across Google Veo 3, Runway, FLUX, SDXL, Hunyuan, and Wan 2.1 — the platform picks a suitable engine per shot rather than locking you to one model.
 
 ## Marketing-team practicalities
 
