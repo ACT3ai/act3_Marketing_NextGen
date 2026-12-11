@@ -5,7 +5,7 @@ keywords: ["ai brand story video maker", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_brand_emotional"
 article_target_query: "ai brand story video maker"
@@ -98,7 +98,7 @@ Yes. Collaboration is role-based and version-controlled with full change history
 
 **Who owns the video we make?**
 
-The Organization legally owns all projects, created content, and generated assets, as stated in the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+The Organization legally owns all projects, created content, and generated assets, as stated in the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **Is there a way to control cost before we commit?**
 

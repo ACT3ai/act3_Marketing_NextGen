@@ -5,7 +5,7 @@ keywords: ["ai video production cost vs agency", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_10k_agency"
 article_target_query: "ai video production cost vs agency"
@@ -71,7 +71,7 @@ ACT 3 AI is designed against exactly that failure. Its stated aim is to collapse
 - **First frames and prompts generated.** The platform auto-generates first frames, the prompts for those first frames, and the prompts for the videos — plus character sheets with the correct outfits per scene.
 - **Voice and lipsync built in.** Text-to-speech generates spoken lines from the script directly into the rendered timeline and drives lipsync duration.
 - **Assembly automated.** Approved shots stitch with transitions and audio into a production-ready cut, with exports at 16:9, 9:16, and 1:1 plus EDL and MP4/MOV for finishing in Premiere or Resolve.
-- **Model choice handled for you.** Multi-model routing selects among Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1 per shot, with the adapter layer choosing the cheapest engine that meets the quality constraint.
+- **Model choice handled for you.** Multi-model routing selects among Seedance, Veo 3.1, Grok Imagine and Gemini Omni per shot, with the adapter layer choosing the cheapest engine that meets the quality constraint.
 
 That automation is what makes the in-house column of the table realistic rather than theoretical.
 
@@ -82,9 +82,9 @@ ACT 3 AI is a SaaS subscription with metered usage. Credits are the internal cur
 | Plan | Price | Monthly credits | Rollover cap | Notable |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 19,600 | 49,000 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 175,000 | 6 concurrent jobs |
-| Enterprise | Contact | High volume | High | 10 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000 | 50 GB storage |
+| Pro | $175 | 70,000 | 175,000 | 740 GB storage |
+| Enterprise | Contact | High volume | High | Unlimited storage |
 
 Larger Editions start at $395/month (Advanced, 158,000 credits) and run to $49,000/month (Iconic, 19,600,000 credits).
 
@@ -134,7 +134,7 @@ Costs are shown before the spend: exact credit cost on the generate button, pred
 
 **Who owns the videos we make?**
 
-The Organization — your workspace — legally owns the projects, content, and generated assets, per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+The Organization — your workspace — legally owns the projects, content, and generated assets, per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **How fast is a video, realistically?**
 

@@ -5,7 +5,7 @@ keywords: ["ai video generator for startups", "AI filmmaking", "AI video generat
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_startups_shipping"
 article_target_query: "ai video generator for startups"
@@ -81,14 +81,14 @@ Two batch days a month produces a weekly cadence with room for one reactive vide
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 19,600 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000-credit rollover bank, 50 GB storage |
+| Pro | $175 | 70,000 | 175,000-credit rollover bank, 740 GB storage |
 | Editions | from $395 | 158,000+ | Higher-volume teams |
 
 Startup-specific budgeting notes:
 
 - **Every plan allows commercial use.** Size your plan by how many videos you ship, not by rights.
-- **Planning is nearly free; rendering is not.** Script expansion, structuring, and storyboarding consume negligible credits. Iterate the story as much as you want.
+- **Planning is cheap; rendering is not.** Script expansion, structuring, and storyboarding cost credits too (Generate Scenes & Shots is 1,000 credits per beat), but far fewer than video. Iterate the story before you render.
 - **Quality tiers are priced openly** — `Generate: [Q=1 C=80]`, `[Q=2 C=200]`, `[Q=3 C=400]`. Draft everything, finish selectively. This single habit is worth more than any plan upgrade.
 - **Unused credits roll over** up to a per-plan cap, which suits lumpy startup content calendars.
 - **Cancel reclaims credits** instantly from the progress panel.

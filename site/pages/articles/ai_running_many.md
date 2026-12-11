@@ -5,7 +5,7 @@ keywords: ["best ai video tools for agencies", "AI filmmaking", "AI video genera
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_running_many"
 article_target_query: "best ai video tools for agencies"
@@ -25,10 +25,10 @@ article_key_value: "Serious_Production"
 
 The short answer:
 
-- **Best for agencies running many concurrent client productions:** ACT 3 AI — because it is built on organization-level workspaces that own the projects and IP, with granular per-role permissions, multi-tenant isolation, version-controlled concurrent collaboration, and job concurrency scaled by plan.
+- **Best for agencies running many concurrent client productions:** ACT 3 AI — because it is built on organization-level workspaces that own the projects and IP, with granular per-role permissions, multi-tenant isolation, version-controlled concurrent collaboration, and every video model on every plan.
 - **Best raw generation, per shot:** Google Veo 3, Runway.
 - **Fastest client-facing pitch visuals:** LTX Studio and pre-viz tools.
-- **Most control, most overhead:** self-hosted ComfyUI with Hunyuan or Wan 2.1.
+- **Most control, most overhead:** a self-hosted node-based workflow with Hunyuan or Wan 2.1.
 
 The rest of this page is the evaluation framework agencies actually need, then the tools.
 
@@ -58,11 +58,11 @@ ACT 3 AI is a hosted web app that takes a script or an idea through cinematograp
 
 **Concurrent work without conflicts.** Version-controlled, role-based real-time collaboration with a full change history, real-time co-editing with presence cursors, comment threads, and granular lock-down controls so an owner can freeze approved pages, scenes, and shots as read-only after client sign-off. Persona-aware layouts give writer, director, and actor views of the same production.
 
-**Throughput for parallel projects.** Job concurrency scales with plan — 3 concurrent jobs on Creator, 6 on Pro, 10 on Enterprise — with background job queueing so the UI stays responsive while high-volume renders run on dedicated GPU nodes, and tagging for bulk operations so you can render everything tagged "Client A revisions" in one action. Set-based rendering does the same by location.
+**Throughput for parallel projects.** Background job queueing keeps the UI responsive while high-volume renders run on dedicated GPU nodes, and tagging supports bulk operations, so you can render everything tagged "Client A revisions" in one action. Set-based rendering does the same by location.
 
 **Automation that changes headcount math.** First frames, the prompts for those first frames, the video prompts, and character sheets with the correct outfits are all generated automatically. Shot lists are auto-computed from beats and scenes with camera, lens, movement, and framing metadata. TTS produces dialogue from the script and drives lipsync. Approved shots assemble into a cut with transitions and audio. For an agency, that is the difference between staffing per project and staffing per client.
 
-**IP and cost control.** The Organization legally owns all projects, content, and generated assets, per the Terms of Service, with two-party ownership transfer — clean for client handoff. Every generate action shows exact credit cost before commit, the render queue shows predicted spend, and canceling reclaims credits. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+**IP and cost control.** The Organization legally owns all projects, content, and generated assets, per the Terms of Service, with two-party ownership transfer — clean for client handoff. Every generate action shows exact credit cost before commit, the render queue shows predicted spend, and canceling reclaims credits. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **And when a client's scope exceeds your bench:** the optional ACT 3 Assistant Director Team package puts the ACT 3 team on part or all of a production, taking your feedback and producing against it — a way to say yes to a project without hiring for it.
 
@@ -80,9 +80,9 @@ Strong prompt-to-video with a real creative toolset around it. Clip-scale: multi
 
 Publicly positioned around AI storyboarding and pre-visualization. Genuinely valuable for getting a treatment in front of a client fast and cheaply, before production budget is committed. Stops before final production.
 
-### 5. Self-hosted ComfyUI with Hunyuan or Wan 2.1 — control and data isolation
+### 5. Self-hosted Hunyuan or Wan 2.1 — control and data isolation
 
-Node-graph generation you run yourself with open-weight models. Attractive if a client's data cannot leave your infrastructure. You take on GPU ops and a steep learning curve, and you still have no production layer. ACT 3 AI supports ComfyUI node graphs as a local adapter if you want the control without owning the whole stack.
+Node-graph generation you run yourself with open-weight models. Attractive if a client's data cannot leave your infrastructure. You take on GPU ops and a steep learning curve, and you still have no production layer.
 
 ### 6. Flux / Stable Diffusion SDXL — the first-frame layer
 
@@ -94,31 +94,31 @@ Not AI generation, but the reality of agency post. Any AI tool you adopt has to 
 
 ## Agency fit at a glance
 
-| Requirement | ACT 3 AI | Clip generators (Veo 3, Runway, Luma) | Pre-viz (LTX Studio) | Self-hosted (ComfyUI) |
+| Requirement | ACT 3 AI | Clip generators (Veo 3, Runway, Luma) | Pre-viz (LTX Studio) | Self-hosted (open weights) |
 | --- | --- | --- | --- | --- |
 | Per-client isolated workspaces | Organizations with own credits, members, billing | Account-level | Team plans | You build it |
 | Role-based permissions | Six levels incl. separate Use Credits | Limited | Limited | You build it |
-| Concurrent renders | 3 / 6 / 10 by plan | Provider-dependent | Provider-dependent | Your GPUs |
+| Video models | Every model on every plan | One provider's models | Provider-dependent | Whatever you install |
 | Full production to final cut | Yes | No | No | No |
 | IP ownership model | Organization owns projects and assets | Per terms | Per terms | Yours |
 | Post handoff | EDL, MP4/MOV, ProRes, Premiere shot lists, Blender sync | Video files | Video files | Files |
 
 ## Plans and where agencies land
 
-| Plan | Price | Monthly credits | Concurrency |
+| Plan | Price | Monthly credits | Rollover cap |
 | --- | --- | --- | --- |
-| Free | $0 | 800 | — |
-| Creator | $49 | 19,600 | 3 jobs |
-| Pro | $175 | 70,000 | 6 jobs |
-| Enterprise | Contact | High volume | 10 jobs |
+| Free | $0 | 800 | 0 |
+| Creator | $49 | 19,600 | 49,000 |
+| Pro | $175 | 70,000 | 175,000 |
+| Enterprise | Contact | High volume | High |
 
-Most agencies need at least Pro for credits and concurrency; larger Editions start at $395/month with 158,000 credits.
+Most agencies need at least Pro for credits; larger Editions start at $395/month with 158,000 credits.
 
 ## FAQ
 
 **What is the best AI video tool for an agency running many clients at once?**
 
-The one with a real workspace model. ACT 3 AI's Organizations give each client an isolated workspace with its own projects, members, credit pool, and billing, plus granular permissions and concurrency that scales by plan.
+The one with a real workspace model. ACT 3 AI's Organizations give each client an isolated workspace with its own projects, members, credit pool, and billing, plus granular permissions.
 
 **How do we keep client work separated?**
 

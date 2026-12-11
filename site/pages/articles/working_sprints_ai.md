@@ -5,7 +5,7 @@ keywords: ["work in long sprints on ai film", "AI filmmaking", "AI video generat
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "working_sprints_ai"
 article_target_query: "work in long sprints on ai film"
@@ -65,7 +65,6 @@ This is the phase people under-invest in, and it determines the value of everyth
 - Let per-shot prompts and first frames generate automatically instead of writing them one by one.
 - Use **tagging for bulk operations** — tag a set of shots ("beach scenes", "shots for review") and render everything tagged in one action.
 - Choose the quality tier deliberately: Draft for exploration, High or 4K for approved material. The credit estimator shows the exact cost before you commit.
-- Set concurrency to what your plan allows — plans scale from a single concurrent job up to six or more on higher tiers.
 
 ### Phase 3 — Direct while it renders
 

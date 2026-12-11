@@ -18,6 +18,7 @@ import React, { useEffect } from "react";
 import Head from "@docusaurus/Head";
 import SiteNavbar from "../../components/SiteNavbar";
 import SiteFooter from "../../components/SiteFooter";
+import { plan, planPrice, planFeats, SAME_ON_EVERY_PLAN, PLAN_RANGE } from "../../data/planFacts";
 
 // ── Extracted CSS from the standalone marketing page ──────────────────────────
 const PAGE_CSS = `
@@ -1010,10 +1011,12 @@ export default function HomeBackup(): React.JSX.Element {
     // Carry the chosen plan so the selection survives the login redirect and the
     // user lands straight on checkout instead of the plan list.
     const planHref = (name: string) => `https://app.act3ai.com/settings/plans/?plan=${encodeURIComponent(name)}`;
+    // Prices, credits and storage come from site/data/plans.json (never typed here).
+    // Plans differ only in credits, rollover bank and storage: no model, 4K or speed feature per plan.
     const TIERS = [
-      { name: "Creator", price: "$49",  per: "per month", desc: "For creators producing content regularly.",       cta: "Choose Creator", href: planHref("Creator"), featured: true,  feats: ["19,600 credits / month", "49,000 credit rollover bank", "Cloud Storage 50 GB"] },
-      { name: "Pro",     price: "$175", per: "per month", desc: "For serious filmmakers producing at scale.",      cta: "Choose Pro",     href: planHref("Pro"), featured: false, feats: ["70,000 credits / month", "175,000 credit rollover bank", "Cloud Storage 740 GB", "All AI Video Models", "Priority Rendering"] },
-      { name: "Enterprise", price: "Custom", per: "", desc: "For agencies, studios, and teams producing professional content.", cta: "Contact Us", href: "mailto:ContactUs@ACT3ai.com", featured: false, feats: ["High Credits / month", "High rollover bank", "High Cloud Storage"] },
+      { name: "Creator", price: planPrice(plan("Creator")), per: "per month", desc: "For creators producing content regularly.",       cta: "Choose Creator", href: planHref("Creator"), featured: true,  feats: planFeats(plan("Creator")) },
+      { name: "Pro",     price: planPrice(plan("Pro")),     per: "per month", desc: "For serious filmmakers producing at scale.",      cta: "Choose Pro",     href: planHref("Pro"),     featured: false, feats: planFeats(plan("Pro")) },
+      { name: "Enterprise", price: planPrice(plan("Enterprise")), per: "", desc: "For agencies, studios, and teams producing professional content.", cta: "Contact Us", href: "mailto:ContactUs@ACT3ai.com", featured: false, feats: planFeats(plan("Enterprise")) },
     ];
     const checkSVG = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" style="color:var(--accent);flex-shrink:0"><path d="M4.5 12.5l4.5 4.5L19.5 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
     const pricingGrid = document.getElementById("pricing-grid");
@@ -1029,6 +1032,12 @@ export default function HomeBackup(): React.JSX.Element {
     <ul class="tier__feats">${t.feats.map((f) => `<li>${checkSVG}<span>${f}</span></li>`).join("")}</ul>
   </div>`;
       });
+      if (!document.getElementById("pricing-same")) {
+        pricingGrid.insertAdjacentHTML(
+          "afterend",
+          `<p id="pricing-same" class="tier__desc" style="text-align:center;max-width:760px;margin:28px auto 0">${SAME_ON_EVERY_PLAN} All ${PLAN_RANGE}: <a href="/pricing">pricing</a>.</p>`,
+        );
+      }
     }
 
     // ── FlipCube word rotation ─────────────────────────────────────────────

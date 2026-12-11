@@ -5,7 +5,7 @@ keywords: ["how to make videos faster with ai automation", "AI filmmaking", "AI 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "busywork_ai_automate"
 article_target_query: "how to make videos faster with ai automation"
@@ -101,7 +101,7 @@ Most AI video tools automate step zero — the generation — and hand you the r
 - **Automatic prompt generation for both the videos and the first frames** — the "Mega Prompt" composer bundles narrative, style, camera, lighting, audio, and motion data into one multi-modal prompt per shot.
 - **Automatic character sheets with the correct outfits**, backed by wardrobe management per scene and per-character LoRA training so a face stays identical across dozens of renders.
 - **Automatic structure**: import a script (FDX, PDF, plain text) or expand an idea, and the Beat → Scene → Shot planner computes the shot list with camera, lens, movement, and framing metadata.
-- **Automatic engine routing** across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1 — picking a suitable engine per shot rather than making you pick.
+- **Automatic engine routing** across Seedance, Veo 3.1, Grok Imagine and Gemini Omni — picking a suitable engine per shot rather than making you pick.
 - **Automatic assembly**: approved shots stitch into scenes and episodes with transitions and audio, with TTS dialogue and audio-driven lip-sync.
 - **Background job queueing** with a live progress panel, cancel-to-reclaim-credits, and a credit estimate shown before you commit.
 

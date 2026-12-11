@@ -9,28 +9,9 @@ import Layout from "@theme/Layout";
 import Head from "@docusaurus/Head";
 import { V4Hero, V4Section, V4CardGrid, V4Card, V4Prose, V4CtaBand } from "../components/v4/V4Blocks";
 import { LINKS } from "../data/siteNav";
-import catalog from "../data/plans.json";
+import { PLANS, AS_OF, CREDIT_RATE, SAME_ON_EVERY_PLAN, usd, count, type Plan } from "../data/planFacts";
 
-type Plan = {
-  name: string;
-  order: number;
-  priceUsd: number | null;
-  period: string | null;
-  creditsPerMonth: number | null;
-  rolloverBankCredits: number | null;
-  storage: string | null;
-  firstMonthsOnly: number | null;
-  contactUs: boolean;
-  description: string;
-};
-
-const PLANS = catalog.plans as Plan[];
-const AS_OF = catalog.asOf;
 const URL = "https://act3ai.com/pricing";
-
-const usd = (n: number): string =>
-  n.toLocaleString("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 0, maximumFractionDigits: 0 });
-const count = (n: number): string => n.toLocaleString("en-US");
 
 /** "As of October 26, 2026" from the snapshot's YYYY-MM-DD. */
 const asOfLong = new Date(`${AS_OF}T00:00:00Z`).toLocaleDateString("en-US", {
@@ -44,13 +25,6 @@ const priced = PLANS.filter((p) => p.priceUsd !== null);
 const paid = priced.filter((p) => (p.priceUsd ?? 0) > 0);
 const lowestPaid = paid.reduce<Plan | null>((lo, p) => (!lo || (p.priceUsd ?? 0) < (lo.priceUsd ?? 0) ? p : lo), null);
 const free = priced.find((p) => p.priceUsd === 0);
-
-/** The feature lines of a plan's description beyond credits, bank and storage (e.g. Pro's). */
-const extras = (p: Plan): string[] =>
-  p.description
-    .split("***")
-    .map((s) => s.trim())
-    .filter((s) => s && !/credits \/ month|rollover bank|cloud storage/i.test(s));
 
 /** Product + one Offer per priced plan, from the same snapshot (Enterprise has no list price). */
 const productLd = {
@@ -74,7 +48,10 @@ const productLd = {
       unitCode: "MON",
       referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" },
     },
-    description: `${count(p.creditsPerMonth ?? 0)} credits a month${p.storage ? `, ${p.storage} cloud storage` : ""}.`,
+    description:
+      `${count(p.creditsPerMonth ?? 0)} credits a month, ${count(p.rolloverBankCredits ?? 0)} credit rollover bank` +
+      `${p.storage ? `, ${p.storage} cloud storage` : ""}` +
+      `${p.firstMonthsOnly ? `, for the first ${p.firstMonthsOnly} months after sign-up` : ""}. ${SAME_ON_EVERY_PLAN}`,
   })),
 };
 
@@ -86,7 +63,6 @@ const PAGE_CSS = `
 .pr-table th { font-family: var(--v4t-display); letter-spacing: 0.04em; text-transform: uppercase; font-size: 14px; color: var(--v4t-muted); }
 .pr-table td.num, .pr-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .pr-note { margin-top: 16px; font-size: 15px; color: var(--v4t-muted); }
-.pr-feat { margin: 12px 0 0; padding-left: 18px; font-size: 15px; }
 `;
 
 export default function Pricing(): React.ReactNode {
@@ -128,9 +104,11 @@ export default function Pricing(): React.ReactNode {
             </p>
             <p>
               Credits pay for the AI work: script generation, storyboards and first frames, video shots, 3D set
-              rendering and voices. The cost of an action is shown before you run it. Credits you do not use in a month move to your rollover
-              bank, up to your plan&apos;s limit, and are spent after the month&apos;s own credits.
+              rendering and voices. {CREDIT_RATE}, and the cost of an action is shown before you run it. Credits you do not
+              use in a month move to your rollover bank, up to your plan&apos;s limit, and are spent after the month&apos;s own
+              credits.
             </p>
+            <p>{SAME_ON_EVERY_PLAN}</p>
           </V4Prose>
         </V4Section>
 
@@ -147,15 +125,7 @@ export default function Pricing(): React.ReactNode {
                     : `${count(p.creditsPerMonth ?? 0)} credits a month · ${count(p.rolloverBankCredits ?? 0)} credit rollover bank${p.storage ? ` · ${p.storage} cloud storage` : ""}${p.firstMonthsOnly ? ` · choose it in your first ${p.firstMonthsOnly} months after sign-up` : ""}`
                 }
                 href={p.contactUs ? "/contact" : LINKS.plans}
-              >
-                {extras(p).length > 0 && !p.contactUs ? (
-                  <ul className="pr-feat">
-                    {extras(p).map((x) => (
-                      <li key={x}>{x}</li>
-                    ))}
-                  </ul>
-                ) : null}
-              </V4Card>
+              />
             ))}
           </V4CardGrid>
         </V4Section>

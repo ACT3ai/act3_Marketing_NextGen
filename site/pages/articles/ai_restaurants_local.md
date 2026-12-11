@@ -5,7 +5,7 @@ keywords: ["ai video generator for restaurants", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_restaurants_local"
 article_target_query: "ai video generator for restaurants"
@@ -87,10 +87,10 @@ That is a month of content in two sittings, which is the only cadence a restaura
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 19,600 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000-credit rollover bank, 50 GB storage |
+| Pro | $175 | 70,000 | 175,000-credit rollover bank, 740 GB storage |
 
-Two things to know before you budget. First, **every plan, including Free, allows commercial use** of what you make — plans differ in credits, storage and concurrent jobs, so budget by how much you produce. Second, credits are consumed by generation, not by planning: writing, structuring, and storyboarding are negligible, and every generate button shows its exact credit cost before you commit, with quality tiers priced separately. Draft your whole piece cheaply, spend on the finish.
+Two things to know before you budget. First, **every plan, including Free, allows commercial use** of what you make — plans differ in monthly credits, roll-over bank and storage, so budget by how much you produce. Second, most credits go to generation, not planning: writing, structuring, and storyboarding cost far fewer credits than video, and every generate button shows its exact credit cost before you commit, with quality tiers priced separately. Draft your whole piece cheaply, spend on the finish.
 
 ## Getting good results instead of generic ones
 
@@ -120,7 +120,7 @@ Yes — one-click export to 16:9, 9:16, and 1:1 from the same piece.
 
 **Is this legal to use in paid ads?**
 
-Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs. A three-stage content scanner also checks prompts, scripts, and finished output before download.
+Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage. A three-stage content scanner also checks prompts, scripts, and finished output before download.
 
 **What if I only have a rough idea, not a script?**
 
@@ -132,5 +132,5 @@ It is a full filmmaking platform, so it is more capable than a template app. The
 
 ---
 
-**Get started:** open a free account, paste this week's special into the idea box, and see the script, shot list, and first frames build themselves before you spend a credit.
+**Get started:** open a free account, paste this week's special into the idea box, and see the script, shot list, and first frames build themselves before you spend on video.
 

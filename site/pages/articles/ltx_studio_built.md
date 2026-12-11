@@ -5,7 +5,7 @@ keywords: ["ltx studio alternative for tv production", "AI filmmaking", "AI vide
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ltx_studio_built"
 article_target_query: "ltx studio alternative for tv production"
@@ -76,7 +76,7 @@ Concepting tools optimize for speed to a look. Production platforms have to let 
 
 ### An open engine and post pipeline
 
-ACT 3 is engine-agnostic, routing shots across Google Veo 3, Runway, FLUX, Stable Diffusion SDXL, ComfyUI, Hunyuan, and Wan 2.1, so a model improvement is an upgrade rather than a migration. Deliverables are 4K ProRes masters per shot, scene, episode, or season, with FDX, PDF, EDL, and MP4/MOV export and finishing in Premiere Pro or DaVinci Resolve. Blender Sync gives VFX teams a real round trip for custom 3D work.
+ACT 3 is engine-agnostic, routing shots across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, so a model improvement is an upgrade rather than a migration. Deliverables are 4K ProRes masters per shot, scene, episode, or season, with FDX, PDF, EDL, and MP4/MOV export and finishing in Premiere Pro or DaVinci Resolve. Blender Sync gives VFX teams a real round trip for custom 3D work.
 
 ## An evaluation checklist for TV production
 
@@ -113,7 +113,7 @@ ACT 3 AI, if your requirement is serious production: full 1–2 hour runtimes, S
 
 **Does ACT 3 replace Runway or Veo?**
 
-No — it orchestrates them. ACT 3 routes shots across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, and contributes the layer around generation: structure, consistency, automation, assembly, and full-runtime review.
+No — it orchestrates them. ACT 3 routes shots across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and contributes the layer around generation: structure, consistency, automation, assembly, and full-runtime review.
 
 **Can our whole crew work in one production?**
 

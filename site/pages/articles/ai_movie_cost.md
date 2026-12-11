@@ -5,7 +5,7 @@ keywords: ["how much does an ai movie cost 2026", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_movie_cost"
 article_target_query: "how much does an ai movie cost 2026"

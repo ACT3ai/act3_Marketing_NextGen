@@ -5,7 +5,7 @@ keywords: ["ai production software for film studios", "AI filmmaking", "AI video
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_studios_series"
 article_target_query: "ai production software for film studios"
@@ -110,7 +110,7 @@ Assembled episodes render as ProRes masters with server-side concatenation, and 
 
 **What does it cost at studio scale?**
 
-Pro is $175/month with six concurrent jobs; larger Editions start at $395/month, and Enterprise is quoted for ten concurrent jobs. Every plan allows commercial use. Metered usage is estimated before each job runs.
+Pro is $175/month with 70,000 credits; larger Editions start at $395/month, and Enterprise is quoted individually with unlimited storage. Every plan allows commercial use. Metered usage is estimated before each job runs.
 
 **Can we get help staffing a production?**
 

@@ -681,7 +681,7 @@ const config: Config = {
       {
         name: "keywords",
         content:
-          "AI filmmaking, AI video generation, script to video, cinematography AI, Veo 3, Runway, FLUX, ComfyUI, video production, AI showrunner",
+          "AI filmmaking, AI video generation, script to video, cinematography AI, Veo 3, Runway, FLUX, video production, AI showrunner",
       },
       { name: "twitter:card", content: "summary_large_image" },
       // Declared here rather than in headTags so a page can override it --

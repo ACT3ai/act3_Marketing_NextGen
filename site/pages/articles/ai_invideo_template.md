@@ -5,7 +5,7 @@ keywords: ["act3 ai vs invideo", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_invideo_template"
 article_target_query: "act3 ai vs invideo"
@@ -63,7 +63,7 @@ The usual objection to generative filmmaking is labor: original shots mean autho
 - **Automatic prompts for both the videos and the first frames.** The "Mega Prompt" composer bundles narrative, style, camera, lighting, audio, and motion into one prompt per shot — and you can open, edit, or copy any of them.
 - **Automatic character sheets with the correct outfits**, with wardrobe variants per scene and per-character LoRA training so a face stays identical across dozens of renders.
 - **Automatic structure.** Import a script (FDX, PDF, plain text) or expand a rough idea into a full screenplay; the Beat → Scene → Shot planner computes the shot list with camera, lens, movement, and framing attached, paced to a target duration you set.
-- **Automatic engine routing** across Google Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, chosen per shot by style and complexity.
+- **Automatic engine routing** across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, chosen per shot by style and complexity.
 - **Automatic assembly.** Approved shots stitch into scenes with transitions and audio; built-in TTS generates dialogue and drives lip-sync.
 - **Background job queueing** so renders run while you keep working, with live progress, a credit estimate before you commit, and cancel-to-reclaim.
 
@@ -73,7 +73,7 @@ For a deeper walkthrough of that automation layer, see our guide on cutting vide
 
 ## Small-business practicalities
 
-- **Pricing model.** ACT 3 AI is a metered SaaS subscription with credits: a free plan, then paid plans starting at $49/month (Creator, 19,600 credits, 3 concurrent jobs) and $175/month (Pro, 70,000 credits, 6 jobs), with Enterprise on request; every plan allows commercial use. Unused credits roll over up to a per-plan cap.
+- **Pricing model.** ACT 3 AI is a metered SaaS subscription with credits: a free plan, then paid plans starting at $49/month (Creator, 19,600 credits) and $175/month (Pro, 70,000 credits), larger Editions from $395/month, and Enterprise on request; every plan allows commercial use. Unused credits roll over up to a per-plan cap.
 - **Cost transparency.** Every generate button shows the exact credit cost, with multiple quality options priced side by side, plus quality tiers (Draft, Medium, High, 4K) so you can rough things in cheaply.
 - **Ownership.** Your Organization owns all projects, content, and generated assets.
 - **Delivery.** One-click export at 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagram, plus MP4/MOV and EDL handoff if you finish in Premiere Pro or DaVinci Resolve.

@@ -5,7 +5,7 @@ keywords: ["ai video generator for saas companies", "AI filmmaking", "AI video g
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_saas_demos"
 article_target_query: "ai video generator for saas companies"
@@ -79,12 +79,12 @@ The single value here: **the script is the source of truth, and everything downs
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 19,600 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000-credit rollover bank, 50 GB storage |
+| Pro | $175 | 70,000 | 175,000-credit rollover bank, 740 GB storage |
 | Editions | from $395 | 158,000+ | Higher-volume teams |
-| Enterprise | Custom | High volume | 10 concurrent jobs |
+| Enterprise | Custom | High volume | Unlimited storage |
 
-Every plan allows commercial use. Planning, structuring, and script work consume negligible credits — generation is the cost — so the efficient pattern is to iterate the narrative freely, render the whole piece at draft quality, watch it, then finish only the surviving shots.
+Every plan allows commercial use. Planning, structuring, and script work cost far fewer credits than generation — video is the cost — so the efficient pattern is to iterate the narrative freely, render the whole piece at draft quality, watch it, then finish only the surviving shots.
 
 ## A launch-week workflow
 
@@ -105,7 +105,7 @@ No, and you should not want it to. Record your real interface and use the platfo
 
 **How fast can we turn a script into a finished video?**
 
-The pipeline steps — script structure, shot list, prompts, first frames, narration, assembly — are automated, so the human time is review time. Total wall-clock depends on how many render passes you want and your plan's job concurrency.
+The pipeline steps — script structure, shot list, prompts, first frames, narration, assembly — are automated, so the human time is review time. Total wall-clock depends mainly on how many render passes you want.
 
 **Does it write the voiceover?**
 
@@ -129,5 +129,5 @@ Yes — MP4/MOV, EDL, and 4K ProRes masters, with compatibility for Premiere Pro
 
 ---
 
-**Get started:** open an account, paste your next launch narrative, and see the shot list, prompts, and narration build from it before you spend a credit — or talk to the team about an annual plan sized to your release calendar.
+**Get started:** open an account, paste your next launch narrative, and see the shot list, prompts, and narration build from it before you spend on video — or talk to the team about an annual plan sized to your release calendar.
 

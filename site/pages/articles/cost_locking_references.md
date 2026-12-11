@@ -5,7 +5,7 @@ keywords: ["cost of locking references vs regenerating video", "AI filmmaking", 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "cost_locking_references"
 article_target_query: "cost of locking references vs regenerating video"
@@ -27,7 +27,7 @@ Locking a reference means settling a decision once, on something cheap, and reus
 
 ## What does one rejection cost at each stage?
 
-All rates are ACT 3 AI credits at $1 = 500 credits. A still costs 22 credits ($0.044) on Nano Banana 2 or 98 ($0.196) on Nano Banana Pro, per 1K image. Video rates are per 8-second shot (Seedance at 16:9), and cost scales with duration.
+All rates are ACT 3 AI credits at $1 = 500 credits. A still costs 22 credits ($0.044) on Nano Banana 2 or 98 ($0.196) on Nano Banana Pro, per 1K or 2K image. Video rates are per 8-second shot (Seedance at 16:9), and cost scales with duration.
 
 | Rejected 8 s video | Credits | USD | × a Nano Banana 2 still | × a Nano Banana Pro still |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ All rates are ACT 3 AI credits at $1 = 500 credits. A still costs 22 credits ($0
 | Seedance 2.0 1080p | 1,946 | $3.892 | 88.5× | 19.9× |
 | Veo 3.1 1080p | 2,080 | $4.16 | 94.5× | 21.2× |
 
-The gap is not a flat hundredfold. It runs from 3.2× when a premium image model sits in front of a fast video tier, to 94.5× when a standard image model sits in front of 1080p. At 4K a Nano Banana 2 still stays 22 credits and a Nano Banana Pro still is 166 credits ($0.332); even a 4K Nano Banana Pro still is under a tenth of a 1080p video.
+The gap is not a flat hundredfold. It runs from 3.2× when a premium image model sits in front of a fast video tier, to 94.5× when a standard image model sits in front of 1080p. At 4K only Nano Banana Pro (166 credits) and GPT Image (260) cost more; Nano Banana 2 stays 22 at any size. Even a 4K GPT Image still is under a seventh of a 1080p video.
 
 <ArticleCTA />
 
@@ -93,7 +93,7 @@ Frame-first pays for itself when the motion attempts it saves per shot exceed st
 | Seedance 2.0 1080p | 0.034 | 0.15 |
 | Veo 3.1 1080p | 0.032 | 0.14 |
 
-At either 1080p model, three Nano Banana 2 stills per shot pay for themselves if they prevent one rejected video in every 29 shots. Nano Banana Pro in front of Seedance 2.0 Fast 720p must prevent almost one rejection per shot, which is why the cheaper image model suits the cheaper video tier.
+At either 1080p model, three Nano Banana 2 stills per shot pay for themselves if they prevent one rejected video in about every 29 shots (every 31 on Veo 3.1). Nano Banana Pro in front of Seedance 2.0 Fast 720p must prevent almost one rejection per shot, which is why the cheaper image model suits the cheaper video tier.
 
 ## What does an accidental regeneration cost?
 
@@ -142,7 +142,7 @@ The character sheet with the right outfit, the location, and the shot's first fr
 
 **Does a more expensive image model still save money?**
 
-Usually, but less. In the same 100-shot example at Seedance 2.0 Fast 720p, Nano Banana Pro stills saved 19% against 42% with Nano Banana 2.
+Usually, but less. In the same 100-shot example at Seedance 2.0 Fast 720p, Nano Banana Pro stills saved 19% against 43% with Nano Banana 2.
 
 **When is regenerating the video the right call?**
 
@@ -150,5 +150,5 @@ When the problem is timing, camera movement, physics, performance or audio. A st
 
 ## The test on your own shots
 
-Log every motion take you reject over your next ten shots, with the reason. Count the rejections a still could have caught: framing, wardrobe, light, location or face. Multiply that count by the credit cost on your generate button, and compare it with ten shots × three stills at your image model's rate. If six of the ten shots lost one take each at Seedance 2.0 1080p, that is 6 × 1,946 = 11,676 credits ($23.35) against 10 × 75 = 750 credits ($1.50) of Nano Banana 2 stills. That difference is what unlocked references cost you, scene after scene.
+Log every motion take you reject over your next ten shots, with the reason. Count the rejections a still could have caught: framing, wardrobe, light, location or face. Multiply that count by the credit cost on your generate button, and compare it with ten shots × three stills at your image model's rate. If six of the ten shots lost one take each at Seedance 2.0 1080p, that is 6 × 1,946 = 11,676 credits ($23.35) against 10 × 66 = 660 credits ($1.32) of Nano Banana 2 stills. That difference is what unlocked references cost you, scene after scene.
 

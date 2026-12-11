@@ -5,7 +5,7 @@ keywords: ["ai film production team collaboration", "AI filmmaking", "AI video g
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "collaborate_ai_handoffs"
 article_target_query: "ai film production team collaboration"
@@ -112,7 +112,7 @@ See our guides on keeping continuity across a full AI film and on production IP 
 
 **How many people can work on one AI production at once?**
 
-Collaboration is per-Organization with invited members and role-based permissions; concurrency of *render jobs* is what scales by plan — from a single concurrent job on Free up to 6+ on Business and 10+ on Enterprise.
+Collaboration is per-Organization with invited members and role-based permissions; plans differ in monthly credits, roll-over bank and storage; every plan can use every model and run jobs in parallel.
 
 **Can I stop a team member from burning render credits?**
 

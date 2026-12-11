@@ -5,7 +5,7 @@ keywords: ["stop paying five ai tools for one video", "AI filmmaking", "AI video
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "five_tools_cost"
 article_target_query: "stop paying five ai tools for one video"
@@ -21,7 +21,7 @@ article_key_value: "Automation"
     Regenerate with: node scripts/sync-articles.js */}
 # Stop Paying Five AI Tools for One Video: The Math
 
-**Short answer:** five separate AI tools mean five monthly minimums and five credit pools that can't pay for each other, so part of every bill never reaches the video. In one shared pool, the two-minute video worked out below costs 15,525 credits, or $31.05. Price the video, not the subscriptions.
+**Short answer:** five separate AI tools mean five monthly minimums and five credit pools that can't pay for each other, so part of every bill never reaches the video. In one shared pool, the two-minute video worked out below costs 6,900 credits, or $13.80. Price the video, not the subscriptions.
 
 A writing tool, an image model, a video model, a voice tool and an editor each look reasonable alone, but none tells you what one finished video cost. This guide gives you a worksheet for your own bills, shows where money leaks between tools, and costs a real two-minute video in ACT 3 AI credits for comparison.
 
@@ -60,7 +60,7 @@ Five pricing pages in five units add up to no total, so nobody knows what the vi
 
 ## What does a two-minute video cost in one credit pool?
 
-Here is a single video priced inside one ACT 3 AI project at the published credit rates. It is a 120-second marketing video cut from 8-second shots, so 120 ÷ 8 = 15 shots, each used at its full length. Motion runs on Seedance 2.0 Fast at 720p (314 credits per 8-second shot), first frames on Nano Banana 2 at 1K (22 credits each), and 5 of the 15 shots need one retake. The final render is priced on the 120 seconds in the finished cut, at 72 credits per generated second.
+Here is a single video priced inside one ACT 3 AI project at the published credit rates. It is a 120-second marketing video cut from 8-second shots, so 120 ÷ 8 = 15 shots, each used at its full length. Motion runs on Seedance 2.0 Fast at 720p (314 credits per 8-second shot), first frames on Nano Banana 2 (22 credits each), and 5 of the 15 shots need one retake. The final render, which merges the 15 shots into the finished cut, costs 0 credits.
 
 ```
 total credits = shots + retakes + first frames + voiceover + character + final render
@@ -71,13 +71,13 @@ dollars       = total credits ÷ 500
 | --- | --- | --- | --- |
 | Video shots, Seedance 2.0 Fast 720p | 15 × 314 | 4,710 | $9.42 |
 | Retakes | 5 × 314 | 1,570 | $3.14 |
-| First frames, Nano Banana 2 at 1K | 15 × 22 | 330 | $0.66 |
-| Voiceover, text-to-speech | 1,000 characters | 225 | $0.45 |
+| First frames, Nano Banana 2 | 15 × 22 | 330 | $0.66 |
+| Voiceover, text-to-speech | 1,000 characters | 240 | $0.48 |
 | Character profile | 1 × 50 | 50 | $0.10 |
-| Final render | 120 seconds × 72 | 8,640 | $17.28 |
-| **Total** | | **15,525** | **$31.05** |
+| Final render | Free | 0 | $0.00 |
+| **Total** | | **6,900** | **$13.80** |
 
-**The final render is the largest line.** It is quoted on seconds of generated footage, not the trimmed cut, so an 8-second shot trimmed to 5 seconds is still quoted as 8. Generate shots close to the length you will use.
+**The video shots are the largest line.** 4,710 of the 6,900 credits, about 68 percent, and 91 percent with retakes. Video is priced on generated seconds, not the trimmed cut, so an 8-second shot trimmed to 5 seconds still pays for 8. Generate shots close to the length you will use.
 
 **Retakes are the line you control.** Each costs 314 credits ($0.628). Suppose re-describing the character between separate tools had doubled the retakes from 5 to 10: that adds 5 × 314 = 1,570 credits ($3.14) to this video, and the same again to every similar video that month.
 
@@ -102,9 +102,9 @@ The entry plans:
 | Pro | $175 | 70,000 | 175,000 | All models |
 | Advanced Edition | $395 | 158,000 | 395,000 | All models |
 
-At $1 = 500 credits, each paid plan's monthly credits are worth 80% of its price: $49 × 400 = 19,600 on Creator, $175 × 400 = 70,000 on Pro. The worked example uses Seedance 2.0 Fast, which every plan can use. On Pro, 70,000 credits covers four videos like it (4 × 15,525 = 62,100), with 7,900 credits left for the rollover bank. Each video uses 15,525 credits, which is $31.05 at $1 = 500 credits.
+At $1 = 500 credits, each paid plan's monthly credits are worth 80% of its price: $49 × 400 = 19,600 on Creator, $175 × 400 = 70,000 on Pro. The worked example uses Seedance 2.0 Fast, which every plan can use. On Pro, 70,000 credits covers ten videos like it (10 × 6,900 = 69,000), with 1,000 credits left for the rollover bank. Each video uses 6,900 credits, which is $13.80 at $1 = 500 credits.
 
-Every plan, including Free, allows commercial use of what you make, so pick a plan by credits and models, not rights. Higher tiers are on the [plans page](https://app.act3ai.com/settings/plans/). If you would rather not run the pipeline yourself, the [Assistant Director Team](/level2) can produce the video for you inside ACT 3 AI from your script and notes.
+Every plan, including Free, allows commercial use of what you make, and every plan can use every model, so pick a plan by monthly credits, not rights. Higher tiers are on the [plans page](https://app.act3ai.com/settings/plans/). If you would rather not run the pipeline yourself, the [Assistant Director Team](/level2) can produce the video for you inside ACT 3 AI from your script and notes.
 
 ## FAQ
 
@@ -118,7 +118,7 @@ Each tool has its own minimum and credit pool, so unused allowance in one cannot
 
 **How many credits does a two-minute AI video cost on ACT 3 AI?**
 
-In one worked example, 15,525 credits ($31.05): 15 eight-second shots on Seedance 2.0 Fast at 720p, 5 retakes, 15 first frames, a 1,000-character voiceover, one character profile and a final render of 120 generated seconds. Your shot count and retake rate will change the total.
+In one worked example, 6,900 credits ($13.80): 15 eight-second shots on Seedance 2.0 Fast at 720p, 5 retakes, 15 first frames, a 1,000-character voiceover and one character profile. The final render that merges the shots is free. Your shot count and retake rate will change the total.
 
 **Which ACT 3 AI plan includes all AI video models?**
 

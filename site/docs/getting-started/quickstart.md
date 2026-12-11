@@ -43,7 +43,6 @@ Review and adjust any shots that don't match your vision.
 Select one or more shots and click **Generate**. Choose your AI model:
 - **Veo 3** — Best quality, most realistic
 - **Runway** — Fast, great for stylized content
-- **ComfyUI/FLUX** — Local rendering, full control
 
 ACT 3 AI sends your shot descriptions to the model and returns the generated video.
 

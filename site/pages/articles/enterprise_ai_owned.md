@@ -5,7 +5,7 @@ keywords: ["enterprise ai film production software", "AI filmmaking", "AI video 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "enterprise_ai_owned"
 article_target_query: "enterprise ai film production software"
@@ -23,7 +23,7 @@ article_key_value: "Serious_Production"
 
 Enterprise AI film production software has to clear a bar that consumer AI video tools never face: it must produce **full-length deliverables** (a 40-minute episode is roughly 650 shots; a feature is well over a thousand), support **many people working in one production** with real permissions and audit trails, and keep **all of the intellectual property** — scripts, characters, digital actors, sets, prompts, and masters — inside a workspace your company owns and controls.
 
-**ACT 3 AI is built for serious production.** Projects run at real 1-to-2-hour runtimes in 2–3 hour work sprints. All IP is stored in an Organization that legally owns every project and generated asset. Full teams collaborate in one production with six granular permission levels, multi-tenant isolation, optional SAML SSO, real-time version-controlled editing, and lock-down controls on approved material. Enterprise plans add high-volume credits, unlimited storage and ten concurrent jobs.
+**ACT 3 AI is built for serious production.** Projects run at real 1-to-2-hour runtimes in 2–3 hour work sprints. All IP is stored in an Organization that legally owns every project and generated asset. Full teams collaborate in one production with six granular permission levels, multi-tenant isolation, optional SAML SSO, real-time version-controlled editing, and lock-down controls on approved material. Enterprise plans add high-volume credits and unlimited storage.
 
 This page covers what enterprise buyers evaluate: security and tenancy, IP ownership, collaboration model, cost governance, deliverables, and integration with existing pipelines.
 
@@ -78,7 +78,7 @@ For an enterprise, this is often the deciding criterion.
 - **Ownership transfer** is possible but requires confirmation from both parties, preventing unauthorized moves.
 - **Private assets**: sets and characters can be kept private within your organization rather than exposed to any community library.
 - **Everything in one place**: scripts, story arcs, characters, digital actors, wardrobe, sets, prompts, renders, and masters live in the production, not scattered across individual users' tool accounts.
-- **Commercial-use rights** come with every plan, including Free; plans differ in credits, storage and concurrent jobs.
+- **Commercial-use rights** come with every plan, including Free; plans differ in monthly credits, roll-over bank and storage.
 - **Content safety** is enforced at three stages — prompts before generation, scripts before production, and finished outputs before download — with auto-redaction or admin review.
 
 That combination is what "we store all the intellectual property" means in practice: your company's production assets consolidate into a workspace you control, with per-member permissions and an audit trail.
@@ -95,7 +95,7 @@ Enterprise buyers need spend to be predictable and attributable:
 - **Progress panels** show live logs and percentage complete, with cancel to reclaim credits instantly.
 - Unused credits move to a **rollover bank** up to a per-plan cap.
 
-Plans run from Free through Creator ($49) and Pro ($175), with larger Editions from $395/month and Enterprise priced on request for high-volume credits and ten concurrent jobs.
+Plans run from Free through Creator ($49) and Pro ($175), with larger Editions from $395/month and Enterprise priced on request for high-volume credits and unlimited storage.
 
 ## Fitting your existing pipeline
 
@@ -107,7 +107,7 @@ ACT 3 is designed to sit inside a real post organization rather than replace it:
 - **Post**: compatibility with Adobe Premiere Pro and DaVinci Resolve, plus a unified Premiere timeline for full-runtime review.
 - **3D/VFX**: Blender Sync round trip — send a shot or set to local Blender, do custom work, sync back.
 - **Assets**: open-standard character imports (MetaHuman, Reallusion, Daz — FBX/USD) with rigs, textures, and facial blend-shapes usable immediately.
-- **Models**: engine-agnostic routing across Google Veo 3, Runway, FLUX, Stable Diffusion SDXL, ComfyUI, Hunyuan, and Wan 2.1, reducing single-vendor exposure.
+- **Models**: engine-agnostic routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, reducing single-vendor exposure.
 
 ## Optional: the ACT 3 Assistant Director Team
 
@@ -137,7 +137,7 @@ ACT 3's architecture is modular and engine-agnostic, integrating multiple provid
 
 **What does Enterprise pricing include?**
 
-Enterprise is priced on request and includes high-volume credits, unlimited storage and ten concurrent jobs.
+Enterprise is priced on request and includes high-volume credits and unlimited storage.
 
 ## Talk to us about your slate
 

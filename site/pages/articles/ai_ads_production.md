@@ -1,11 +1,11 @@
 ---
 title: "AI Ads Production Cost Per Variant in 2026"
-description: "In 2026 a 30-second AI ad variant costs roughly $12 to $83 to generate and finish on ACT 3 AI credits, averaged across a batch of ten."
+description: "In 2026 a 30-second AI ad variant costs roughly $5 to $76 to generate and finish on ACT 3 AI credits, averaged across a batch of ten."
 keywords: ["ai ads production cost per variant 2026", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_ads_production"
 article_target_query: "ai ads production cost per variant 2026"
@@ -21,7 +21,7 @@ article_key_value: "Automation"
     Regenerate with: node scripts/sync-articles.js */}
 # AI Ads Production Cost Per Variant in 2026
 
-**Short answer:** in 2026 a 30-second AI ad variant costs roughly $12 to $83 to generate and finish on ACT 3 AI credits, averaged across a batch of ten. The low end is ten variants sharing a locked product, location and presenter on Seedance 2.0 Fast 720p. The high end is every variant rebuilt from scratch on Veo 3.1 1080p.
+**Short answer:** in 2026 a 30-second AI ad variant costs roughly $5 to $76 to generate and finish on ACT 3 AI credits, averaged across a batch of ten. The low end is ten variants sharing a locked product, location and presenter on Seedance 2.0 Fast 720p. The high end is every variant rebuilt from scratch on Veo 3.1 1080p.
 
 What matters is what the tenth variant costs next to the first. Produced independently, ten variants cost ten times one. Produced from one approved base with ten scripts, every variant after the first costs a fraction, because its shared shots and approvals are already paid for. For AI against a live-action shoot, see [AI commercial cost vs a traditional shoot](/articles/ai_commercial_breakdown).
 
@@ -32,7 +32,7 @@ The general per-shot budget formula is explained in [how much an AI movie costs 
 ```
 variant credits = new shots × attempts × (credits per shot + credits per first frame)
                 + voice + lipsync
-                + generated seconds × 72        (final render)
+                (the final render that merges the shots is free)
 dollars         = credits ÷ 500
 batch average   = (hero + (N − 1) × locked variant) ÷ N
 ```
@@ -50,9 +50,9 @@ The hero is the first variant, built from scratch, where product shots, location
 | Generated length per shot | 8 s | 8 s |
 | Attempts per new shot and first frame | 3 | 1.5 |
 | First frame | Nano Banana 2, 22 credits | Same |
-| Voice | 500 characters, 113 credits a take, 2 takes | 1 take |
-| Lipsync | 2 clips at 38 credits, 2 attempts | 1 attempt |
-| Final render | 6 × 8 = 48 generated s × 72 | Same |
+| Voice | 500 characters, 120 credits a take, 2 takes | 1 take |
+| Lipsync | 2 clips at 40 credits, 2 attempts | 1 attempt |
+| Final render | Free, 0 credits | Same |
 
 Attempts are the assumption to replace with your own. Two models from the ACT 3 AI credit table bracket the range: Seedance 2.0 Fast 720p at 314 credits per 8-second shot ($0.628) and Veo 3.1 1080p at 2,080 ($4.16). Seedance figures are for 16:9.
 
@@ -62,27 +62,27 @@ Attempts are the assumption to replace with your own. Two models from the ACT 3 
 | --- | --- | --- | --- | --- |
 | Motion shots | 6 × 3 × 314 = 5,652 | 4 × 1.5 × 314 = 1,884 | 6 × 3 × 2,080 = 37,440 | 4 × 1.5 × 2,080 = 12,480 |
 | First frames | 6 × 3 × 22 = 396 | 4 × 1.5 × 22 = 132 | 396 | 132 |
-| Voice | 2 × 113 = 226 | 113 | 226 | 113 |
-| Lipsync | 2 × 2 × 38 = 152 | 76 | 152 | 76 |
-| Final render | 48 × 72 = 3,456 | 3,456 | 3,456 | 3,456 |
-| **Credits** | **9,882** | **5,661** | **41,670** | **16,257** |
-| **Dollars** | **$19.76** | **$11.32** | **$83.34** | **$32.51** |
+| Voice | 2 × 120 = 240 | 120 | 240 | 120 |
+| Lipsync | 2 × 2 × 40 = 160 | 80 | 160 | 80 |
+| Final render | 0 | 0 | 0 | 0 |
+| **Credits** | **6,448** | **2,216** | **38,236** | **12,812** |
+| **Dollars** | **$12.90** | **$4.43** | **$76.47** | **$25.62** |
 
-Locking the base cuts a Seedance variant by 43 percent and a Veo variant by 61 percent, because the saving lands on the motion line, and on Veo 3.1 that line is the expensive one.
+Locking the base cuts a variant by about two-thirds on either model (66 percent on Seedance, 66.5 percent on Veo 3.1), because the saving lands on the motion line, which is most of the bill on both.
 
-On a low-cost model the render becomes the biggest line: 3,456 of a locked Seedance variant's 5,661 credits, about 61 percent, because it is quoted at 72 credits per generated second against Seedance 2.0 Fast 720p's 39.25 (314 ÷ 8). The render is quoted on generated seconds, not the 30-second cut, so shorter generated clips trim both lines. Each job's exact credit cost is shown on its generate button before you confirm.
+Even on a low-cost model, motion is the biggest line: 1,884 of a locked Seedance variant's 2,216 credits, about 85 percent, at Seedance 2.0 Fast 720p's 39.25 credits per generated second (314 ÷ 8). The final render that merges the shots is free. Motion is priced on generated seconds, not the 30-second cut, so shorter generated clips trim it. Each job's exact credit cost is shown on its generate button before you confirm.
 
 ## How does batch size change the cost per variant?
 
 | Variants | Seedance total credits | Seedance average | Veo 3.1 total credits | Veo 3.1 average |
 | --- | --- | --- | --- | --- |
-| 1 | 9,882 | $19.76 | 41,670 | $83.34 |
-| 3 | 21,204 | $14.14 | 74,184 | $49.46 |
-| 5 | 32,526 | $13.01 | 106,698 | $42.68 |
-| 10 | 60,831 | $12.17 | 187,983 | $37.60 |
-| 25 | 145,746 | $11.66 | 431,838 | $34.55 |
+| 1 | 6,448 | $12.90 | 38,236 | $76.47 |
+| 3 | 10,880 | $7.25 | 63,860 | $42.57 |
+| 5 | 15,312 | $6.12 | 89,484 | $35.79 |
+| 10 | 26,392 | $5.28 | 153,544 | $30.71 |
+| 25 | 59,632 | $4.77 | 345,724 | $27.66 |
 
-Rebuilt from scratch, ten variants cost 98,820 credits ($197.64) on Seedance and 416,700 ($833.40) on Veo. Locked, the same ten cost $121.66 and $375.97. The average flattens fast: from 10 to 25 variants it falls only 51 cents on Seedance, and it never drops below the locked variant's $11.32.
+Rebuilt from scratch, ten variants cost 64,480 credits ($128.96) on Seedance and 382,360 ($764.72) on Veo. Locked, the same ten cost $52.78 and $307.09. The average flattens fast: from 10 to 25 variants it falls only 51 cents on Seedance, and it never drops below the locked variant's $4.43.
 
 Ten 30-second product spots with ten scripts is the common case. For structuring the test they feed, see [how to A/B test dozens of ad variants](/articles/test_dozens_ai).
 
@@ -104,13 +104,13 @@ A variant that changes a location or presenter is a hero again: fresh first fram
 
 ## What do scrapped variants cost?
 
-A variant scrapped after its final render has paid every line, render included, so the honest figure is credits for every variant rendered ÷ variants shipped. Drop a variant at the preview stage instead and you save its render line.
+A variant scrapped after it is finished has paid every line, so the honest figure is credits for every variant rendered ÷ variants shipped. The final render itself is free, so the saving from killing a variant early comes from the motion attempts you never generate: drop it at the script or first-frame stage, before motion.
 
-Render 12 variants from a locked base (the hero plus 11) and ship 10, and the Seedance batch becomes 9,882 + 11 × 5,661 = 72,153 credits ($144.31), or $14.43 per shipped variant. The Veo batch becomes 41,670 + 11 × 16,257 = 220,497 credits ($440.99), or $44.10 per shipped variant. Budget for your real kill rate, not zero.
+Render 12 variants from a locked base (the hero plus 11) and ship 10, and the Seedance batch becomes 6,448 + 11 × 2,216 = 30,824 credits ($61.65), or $6.16 per shipped variant. The Veo batch becomes 38,236 + 11 × 12,812 = 179,168 credits ($358.34), or $35.83 per shipped variant. Budget for your real kill rate, not zero.
 
 ## Which ACT 3 AI plan does an ad batch need?
 
-**Licence.** Ads are commercial use, and every plan, including Free, allows commercial use of what you make; plans differ in credits, models and concurrent jobs. Plan details are on the [plans page](https://app.act3ai.com/settings/plans/).
+**Licence.** Ads are commercial use, and every plan, including Free, allows commercial use of what you make; plans differ in credits, roll-over bank and storage. Plan details are on the [plans page](https://app.act3ai.com/settings/plans/).
 
 **Models.** Every plan, including Free, can use every video model in the model picker, including Seedance 2.0, and 4K upscale; plans differ in credits, roll-over bank and storage.
 
@@ -118,10 +118,10 @@ Render 12 variants from a locked base (the hero plus 11) and ship 10, and the Se
 
 | Batch | Credits | Pro: 70,000, $175 | Advanced Edition: 158,000, $395 | Premiere Edition: 318,000, $795 |
 | --- | --- | --- | --- | --- |
-| Seedance 2.0 Fast 720p | 72,153 | Short by 2,153 | Fits, 85,847 left | Fits |
-| Veo 3.1 1080p | 220,497 | Short by 150,497 | Short by 62,497 | Fits, 97,503 left |
+| Seedance 2.0 Fast 720p | 30,824 | Fits, 39,176 left | Fits, 127,176 left | Fits |
+| Veo 3.1 1080p | 179,168 | Short by 109,168 | Short by 21,168 | Fits, 138,832 left |
 
-One Seedance batch is 2,153 credits more than a Pro month (banked credits cover it, or Advanced Edition fits it outright); a Veo 3.1 1080p batch fits neither Pro nor Advanced Edition on one month's credits. Unused credits roll into a bank worth 2.5 months of credits (175,000 on Pro), drawn on once the month's credits run out. Rollover credits expire on cancel or downgrade.
+One Seedance batch fits a Pro month with 39,176 credits to spare, enough for a second locked batch of about 17 variants; a Veo 3.1 1080p batch fits neither Pro nor Advanced Edition on one month's credits. Unused credits roll into a bank worth 2.5 months of credits (175,000 on Pro), drawn on once the month's credits run out. Rollover credits expire on cancel or downgrade.
 
 The locked-base workflow is built in: first frames, first-frame prompts, video prompts and character sheets with the right outfits are generated shot by shot, and completed shots can be locked against accidental regeneration. To hand over scripts and notes instead, the [Assistant Director Team](/level2) can produce the spots for you inside ACT 3 AI.
 
@@ -129,27 +129,27 @@ The locked-base workflow is built in: first frames, first-frame prompts, video p
 
 **How much does an AI ad variant cost in 2026?**
 
-Roughly $12 to $83 per 30-second variant to generate and finish on ACT 3 AI credits, averaged across a batch of ten: about $12 with a locked product, location and presenter on Seedance 2.0 Fast 720p, about $83 rebuilt from scratch on Veo 3.1 1080p.
+Roughly $5 to $76 per 30-second variant to generate and finish on ACT 3 AI credits, averaged across a batch of ten: about $5 with a locked product, location and presenter on Seedance 2.0 Fast 720p, about $76 rebuilt from scratch on Veo 3.1 1080p.
 
 **Why does the tenth ad variant cost less than the first?**
 
-The first pays to approve the product shots, location, presenter and voice. Later variants reuse shared shots and approved first frames, so they need fewer new shots and attempts: 5,661 credits against 9,882 on Seedance 2.0 Fast 720p.
+The first pays to approve the product shots, location, presenter and voice. Later variants reuse shared shots and approved first frames, so they need fewer new shots and attempts: 2,216 credits against 6,448 on Seedance 2.0 Fast 720p.
 
 **How many variants before batching pays off?**
 
-Most of the fall comes early. On Seedance 2.0 Fast 720p the average drops from $19.76 for one variant to $14.14 for three and $12.17 for ten, then only to $11.66 for twenty-five.
+Most of the fall comes early. On Seedance 2.0 Fast 720p the average drops from $12.90 for one variant to $7.25 for three and $5.28 for ten, then only to $4.77 for twenty-five.
 
 **Should I switch to a cheaper model or lock the base?**
 
-Lock the base first. It cuts a Veo 3.1 1080p variant from $83.34 to $32.51 without changing how the ad looks; a model switch does change it.
+Lock the base first. It cuts a Veo 3.1 1080p variant from $76.47 to $25.62 without changing how the ad looks; a model switch does change it.
 
 **How do I budget for ad variants that never ship?**
 
-Divide the credits for every variant rendered by the number shipped. Rendering 12 Seedance 2.0 Fast 720p variants from a locked base to ship 10 raises the average from $12.17 to $14.43.
+Divide the credits for every variant rendered by the number shipped. Rendering 12 Seedance 2.0 Fast 720p variants from a locked base to ship 10 raises the average from $5.28 to $6.16.
 
 **Can I make client ads on the ACT 3 AI Creator plan?**
 
-Yes. Every plan, including Free and Creator, allows commercial use of what you make; plans differ in credits, models and concurrent jobs.
+Yes. Every plan, including Free and Creator, allows commercial use of what you make; plans differ in credits, roll-over bank and storage.
 
 ## The test to run on your next campaign
 

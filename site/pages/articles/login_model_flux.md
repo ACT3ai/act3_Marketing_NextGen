@@ -1,11 +1,11 @@
 ---
-title: "One Login, Every Model: Veo, Runway, Flux, and More"
+title: "One Login, Every Model: Seedance, Veo, Grok Imagine, and More"
 description: "Yes, you can run the major AI video and image models from one tool instead of holding a separate subscription, login, and credit balance for each."
 keywords: ["one tool for all ai video models", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "login_model_flux"
 article_target_query: "one tool for all ai video models"
@@ -19,9 +19,9 @@ article_key_value: "General"
 {/* GENERATED FILE -- do not edit here.
     Source: <seo corpus>/login_model_flux/login_model_flux.md
     Regenerate with: node scripts/sync-articles.js */}
-# One Tool for All AI Video Models: Veo, Runway, Flux, and More Under One Login
+# One Tool for All AI Video Models: Seedance, Veo, Grok Imagine, and More Under One Login
 
-**Short answer:** yes, you can run the major AI video and image models from one tool instead of holding a separate subscription, login, and credit balance for each. ACT 3 AI integrates Google Veo 3, Runway, Flux, Stable Diffusion SDXL, ComfyUI, Hunyuan, and Wan 2.1 behind a single account, a single credit pool, and a single project structure — and routes each shot to the engine that best fits its style and complexity, with auto-selection able to pick the cheapest engine that still meets your quality constraints.
+**Short answer:** yes, you can run the major AI video and image models from one tool instead of holding a separate subscription, login, and credit balance for each. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni behind a single account, a single credit pool, and a single project structure — and routes each shot to the engine that best fits its style and complexity, with auto-selection able to pick the cheapest engine that still meets your quality constraints.
 
 The reason this matters is not tidiness. It is three concrete costs of the multi-subscription approach:
 
@@ -35,15 +35,15 @@ An engine-agnostic layer turns model choice into a setting rather than a migrati
 
 | Model / engine | Typical role | Available in ACT 3 AI |
 | --- | --- | --- |
-| **Google Veo 3** | High-quality generative video | Yes |
-| **Runway** | Generative video | Yes |
-| **Flux** | Image generation, first frames | Yes |
-| **Stable Diffusion SDXL** | Image generation | Yes |
-| **ComfyUI** | Local node graphs, regional masking, ControlNets | Yes |
-| **Hunyuan** | Generative video | Yes |
-| **Wan 2.1** | Generative video | Yes |
+| **Seedance 2.0 / 2.5** | Generative video, 480p to 4K | Yes |
+| **Google Veo 3.1** | High-quality generative video with native audio | Yes |
+| **Grok Imagine** | Generative video and stills | Yes |
+| **Gemini Omni 1.2 Flash** | Fast draft-to-1080p video | Yes |
+| **Nano Banana / Nano Banana Pro** | Image generation, first frames | Yes |
+| **GPT Image** | Image generation, first frames | Yes |
+| **Seedream 5.0** | Image generation, first frames | Yes |
 
-The adapter layer spans both local support (ComfyUI node graphs) and cloud text-to-video APIs, with ComfyUI enhancements including regional masking, ControlNets, multi-model orchestration, and an in-house VRAM optimizer using tiling and FP16.
+The adapter layer spans cloud text-to-video APIs, so a new engine can be added without changing your project.
 
 <ArticleCTA />
 
@@ -61,7 +61,7 @@ That is the practical answer to "tired of many logins": the logins were never th
 
 Multi-tool stacks make cost invisible. A single platform makes it explicit:
 
-* **One subscription** with metered credits. ACT 3 AI plans run Free ($0), Creator ($49), Pro ($175, 6 concurrent jobs), larger Editions from $395, and Enterprise (custom, 10 concurrent jobs). Every plan allows commercial use.
+* **One subscription** with metered credits. ACT 3 AI plans run Free ($0), Creator ($49), Pro ($175), larger Editions from $395, and Enterprise (custom). Every plan allows commercial use and every model.
 * **Cost shown before you commit.** Generate buttons display the exact credit cost, with quality tiers priced separately so you can choose deliberately.
 * **A render queue with cost estimation** showing predicted spend, so a team can approve or postpone jobs on budget.
 * **Rollover bank.** Unused credits carry over up to a per-plan cap, absorbing uneven months.
@@ -87,14 +87,13 @@ The test to apply to any tool: *if the model you use today disappeared next quar
 
 * **This is a production platform, not a model playground.** If you want to benchmark raw model outputs side by side with no story structure, a bare API or a model aggregator is a simpler fit.
 * **Model availability evolves.** The integration list reflects the platform's supported engines; the point of the adapter layer is that it changes without changing your project.
-* **Local ComfyUI work is for advanced users.** Node graphs, ControlNets, and regional masking are powerful and are not the low-learning-curve path.
-* **Commercial rights come with every plan.** Every plan, including Free, allows commercial use of what you make; plans differ in credits and concurrency.
+* **Commercial rights come with every plan.** Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 ## FAQ
 
-**Is there one tool that includes Veo, Runway, and Flux together?**
+**Is there one tool that includes Seedance, Veo and Grok Imagine together?**
 
-Yes. ACT 3 AI integrates Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1 under a single account and credit pool, with routing that picks an engine per shot.
+Yes. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni for video, and Nano Banana, GPT Image and Seedream for stills, under a single account and credit pool, with routing that picks an engine per shot.
 
 **Can I choose which model renders a specific shot?**
 

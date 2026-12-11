@@ -5,7 +5,7 @@ keywords: ["ai video generator for realtors", "AI filmmaking", "AI video generat
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_realtors_branded"
 article_target_query: "ai video generator for realtors"
@@ -91,10 +91,10 @@ One afternoon, a week of branded listing packages, and a consistent brand across
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 19,600 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 6 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000-credit rollover bank, 50 GB storage |
+| Pro | $175 | 70,000 | 175,000-credit rollover bank, 740 GB storage |
 
-Commercial use — which is what promoting listings is — is allowed on every plan, including Free. Credits are consumed by generation, not by planning, so script and structure work is effectively free; every generate button shows its exact credit cost before you commit, and quality tiers are priced separately. Draft the whole package cheaply, finish selectively, and your per-listing cost stays predictable.
+Commercial use — which is what promoting listings is — is allowed on every plan, including Free. Most credits go to generation: script and structure work costs far fewer credits than video; every generate button shows its exact credit cost before you commit, and quality tiers are priced separately. Draft the whole package cheaply, finish selectively, and your per-listing cost stays predictable.
 
 ## Staying on the right side of accuracy
 
@@ -116,7 +116,7 @@ Yes — the script is generated from your brief, and built-in text-to-speech pro
 
 **How many listings can I do in one session?**
 
-The pipeline steps are automated, so throughput is limited mainly by review time and your plan's concurrent job count — 3 on Creator, 6 on Pro.
+The pipeline steps are automated, so throughput is limited mainly by review time and how many shots you queue at once.
 
 **Can I keep a consistent brand look across every listing?**
 
@@ -128,7 +128,7 @@ No. The system proposes structure, shots, and prompts and you approve or overrid
 
 **Can I use these in paid ads?**
 
-Yes. Every plan, including Free, allows commercial use of what you make; plans differ in credits, storage and concurrent jobs.
+Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **What if a listing changes — price drop, new photos?**
 

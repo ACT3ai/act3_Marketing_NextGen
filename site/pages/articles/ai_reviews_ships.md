@@ -5,7 +5,7 @@ keywords: ["ai filmmaking software reviews", "AI filmmaking", "AI video generati
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_reviews_ships"
 article_target_query: "ai filmmaking software reviews"
@@ -120,7 +120,7 @@ Give each the same script, generate the same scene, make the same two-line chang
 
 **Does model choice matter more than platform choice?**
 
-Increasingly, no. Models change fast, and platform-level routing across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1 with an engine-agnostic adapter layer means the platform absorbs model churn on your behalf.
+Increasingly, no. Models change fast, and platform-level routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni with an engine-agnostic adapter layer means the platform absorbs model churn on your behalf.
 
 **What should a marketing team specifically look for?**
 

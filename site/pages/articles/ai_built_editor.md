@@ -5,7 +5,7 @@ keywords: ["ai video editor built in timeline", "AI filmmaking", "AI video gener
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_built_editor"
 article_target_query: "ai video editor built in timeline"
@@ -103,7 +103,7 @@ For serious production, the supporting pieces matter too: 2–3 hour runtimes ar
 
 * **Finishing still belongs in your NLE.** Color, sound mix, and conform are not what this timeline is for.
 * **Long-form review needs rendered media.** Draft-quality renders are the practical way to review a full runtime early; upgrade quality for the shots that lock.
-* **Concurrency is plan-dependent.** How fast a full-length rebuild completes depends on how many jobs run at once — 3 on Standard, 6 on Business, 10+ on Enterprise.
+* **Long rebuilds take time.** Jobs queue on GPU nodes, so a full-length rebuild is not instant; plan the review session around the render.
 
 ## FAQ
 

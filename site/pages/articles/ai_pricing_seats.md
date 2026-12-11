@@ -5,7 +5,7 @@ keywords: ["enterprise ai video platform pricing", "AI filmmaking", "AI video ge
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_pricing_seats"
 article_target_query: "enterprise ai video platform pricing"
@@ -21,7 +21,7 @@ article_key_value: "Serious_Production"
     Regenerate with: node scripts/sync-articles.js */}
 # Enterprise AI Video Platform Pricing, Seats, and Owned IP
 
-**Short answer:** enterprise AI video platforms are priced on three axes at once — a committed subscription, a metered compute allowance, and seat/workspace structure. On ACT 3 AI, the published ladder runs Free ($0), Creator ($49/mo) and Pro ($175/mo), then five larger Editions from $395 to $49,000/month (Advanced, Premiere, Blockbuster, Visionary and Iconic). Enterprise agreements are quoted and add high-volume credits, unlimited storage and ten concurrent render jobs.
+**Short answer:** enterprise AI video platforms are priced on three axes at once — a committed subscription, a metered compute allowance, and seat/workspace structure. On ACT 3 AI, the published ladder runs Free ($0), Creator ($49/mo) and Pro ($175/mo), then five larger Editions from $395 to $49,000/month (Advanced, Premiere, Blockbuster, Visionary and Iconic). Enterprise agreements are quoted and add high-volume credits and unlimited storage.
 
 The two questions procurement always asks after price are **"how do seats work?"** and **"who owns what we make?"** Both have clean answers here: seats are members of an Organization with granular permissions, and the Organization legally owns all projects, content, and generated assets per the Terms of Service. Details below, in the order a buying committee actually works through them.
 
@@ -29,20 +29,20 @@ The two questions procurement always asks after price are **"how do seats work?"
 
 | Layer | What it is | How it scales |
 |---|---|---|
-| Subscription | Committed monthly license | Seats, concurrency, storage, output ceiling, support tier |
+| Subscription | Committed monthly license | Monthly credits, rollover bank, storage |
 | Credits | Internal currency for generation | Monthly allotment per plan; unused credits roll over up to each plan's cap |
 | Metered overage | Usage beyond the bundle | Billed on consumption |
 
 | Plan | Price | Credits | Rollover | Key entitlements |
 |---|---|---|---|---|
 | Free | $0 | 800/mo | None | Try it out |
-| Creator | $49/mo | 19,600/mo | 49,000 | 3 concurrent jobs |
-| Pro | $175/mo | 70,000/mo | 175,000 | 6 concurrent jobs, 4K upscale |
+| Creator | $49/mo | 19,600/mo | 49,000 | 50 GB storage |
+| Pro | $175/mo | 70,000/mo | 175,000 | 740 GB storage |
 | Advanced – Premiere Editions | $395–$795/mo | 158,000–318,000/mo | 2.5 months of credits | Higher-volume teams |
 | Blockbuster – Iconic Editions | $1,950–$49,000/mo | 780,000–19,600,000/mo | 2.5 months of credits | Studio and enterprise volume |
-| Enterprise | Contact | High volume, custom | High | Unlimited storage, 10 concurrent jobs |
+| Enterprise | Contact | High volume, custom | High | Unlimited storage |
 
-Credits are consumed by resource-intensive actions — AI script and story generation, video shot generation, 3D set rendering, text-to-speech, upscaling, B-roll — and cost is displayed before every action. Planning, structuring, and editing are negligible. Practically, that means an enterprise can put many reviewers and stakeholders into the workspace cheaply and gate only the generation.
+Credits are consumed by resource-intensive actions — AI script and story generation, video shot generation, 3D set rendering, text-to-speech, upscaling, B-roll — and cost is displayed before every action. Editing costs nothing, and AI planning and structure cost far fewer credits than video (Generate Scenes & Shots is 1,000 credits, $2, per beat). Practically, that means an enterprise can put many reviewers and stakeholders into the workspace cheaply and gate only the generation.
 
 <ArticleCTA />
 
@@ -91,14 +91,13 @@ The separation of **Use Credits** from **Run AI** and **Modify/Edit** is the mec
 
 ## Why enterprises buy the committed tier
 
-The honest case for a committed license is not the credit discount. It is that enterprise video work is **serious production**, and serious production has structural requirements:
+The honest case for a committed license is not the price per credit, which is the same on every plan. It is that enterprise video work is **serious production**, and serious production has structural requirements:
 
 - **Real runtimes.** The platform structures content up to 2-hour movies and full series — not clips. A 40-minute piece is roughly 650 shots, and the hierarchy, tagging, and bulk operations are built for that.
 - **2-to-3-hour production sprints.** Teams move a whole production forward in a working session rather than babysitting individual renders.
 - **All the IP stored in one place.** Scripts, characters, sets, mocap, prompts, versions, and masters live in the Organization, not scattered across individual accounts and drives.
 - **Full teams collaborating on one production.** Role-based, concurrent, versioned, with time-stamped feedback and comment threads.
-- **Concurrency as throughput.** Ten concurrent jobs on Enterprise is what turns a two-week turnaround into a two-day one.
-- **Studio-grade delivery.** 4K, ProRes masters, EDL/MP4/MOV export, and clean handoff to Premiere Pro and DaVinci Resolve.
+- **Studio-grade delivery.** 4K (on every plan), ProRes masters, EDL/MP4/MOV export, and clean handoff to Premiere Pro and DaVinci Resolve.
 
 If your requirement is a few dozen short marketing clips a year, Pro is very likely the right plan and you should not overbuy. Enterprise earns its price when you are producing at length, at volume, with a team, under governance. See also our guide to AI film production pricing for studios for the cost-per-delivered-minute view.
 
@@ -108,7 +107,7 @@ If your requirement is a few dozen short marketing clips a year, Pro is very lik
 2. **Count delivered minutes per year**, split by "hero" and "volume."
 3. **Set quality tiers per class.** Draft-quality blocking passes cost a fraction of highest-quality finals; this decision moves the budget more than the plan choice.
 4. **Size seats by role, not headcount.** Reviewers are cheap; credit-spenders are the constrained set.
-5. **Price concurrency against your calendar.** Simultaneous campaigns need simultaneous jobs.
+5. **Price monthly credits against your calendar.** Simultaneous campaigns draw on the same credit pool in the same month.
 6. **Get the quote.** Enterprise is priced per contract. If you'd rather not sign one, the self-serve Visionary and Iconic Editions cost $8,900 and $49,000/month.
 
 For organizations that would rather buy the outcome than staff the workflow, the **ACT 3 Assistant Director Team** package is available: our team takes your feedback and makes the production happen, for part or all of the work.
@@ -117,7 +116,7 @@ For organizations that would rather buy the outcome than staff the workflow, the
 
 **What does enterprise AI video pricing typically include?**
 
-A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds unlimited storage and ten concurrent jobs.
+A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds unlimited storage.
 
 **Is pricing per seat or per workspace?**
 
@@ -145,5 +144,5 @@ A user can belong to multiple Organizations, and each Organization has its own p
 
 ---
 
-**Next step:** request an enterprise quote. Bring your annual delivered-minute target, seat and reviewer counts, concurrency needs, and security requirements, and the ACT 3 AI team will size the license against them.
+**Next step:** request an enterprise quote. Bring your annual delivered-minute target, seat and reviewer counts, storage needs, and security requirements, and the ACT 3 AI team will size the license against them.
 

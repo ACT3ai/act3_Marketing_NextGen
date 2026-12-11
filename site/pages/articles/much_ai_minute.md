@@ -5,7 +5,7 @@ keywords: ["how much does ai video cost", "AI filmmaking", "AI video generation"
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "much_ai_minute"
 article_target_query: "how much does ai video cost"
@@ -79,9 +79,9 @@ Published plan tiers:
 | Plan | Price | Monthly credits | Rollover cap | Notes |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 19,600 | 49,000 | 3 concurrent jobs |
-| Pro | $175 | 70,000 | 175,000 | 6 concurrent jobs |
-| Enterprise | Contact | High volume | High | 10 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000 | Regular production |
+| Pro | $175 | 70,000 | 175,000 | Higher volume |
+| Enterprise | Contact | High volume | High | Custom quote, unlimited storage |
 
 Credits are consumed by resource-intensive actions: AI script and story generation, generative video shots, 3D set rendering, and text-to-speech. Cheaper actions — planning, editing, restructuring — do not carry the weight that rendering does.
 

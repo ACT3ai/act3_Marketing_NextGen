@@ -5,7 +5,7 @@ keywords: ["ai video generator for real estate", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-12-08
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_estate_listings"
 article_target_query: "ai video generator for real estate"
@@ -73,7 +73,7 @@ The value it brings to a small property business is **automation across the whol
 - **Multi-platform export.** One-click export for 16:9, 9:16, and 1:1, plus automated captioning and multi-lingual dubbing for multi-language markets.
 - **Repeatable structure.** Because a project is structured data rather than a flat video file, the shape you like becomes the shape you reuse for the next listing.
 
-On price, plans start at a $0 Free plan (800 credits) so you can test a single listing before committing, then Creator at $49 with three concurrent jobs, and Pro at $175 with six concurrent jobs; every plan, including Free, allows commercial use. Every generation action displays its exact credit cost before you run it, and the render queue shows predicted spend — so a brokerage can budget per listing rather than discovering the number later.
+On price, plans start at a $0 Free plan (800 credits) so you can test a single listing before committing, then Creator at $49 (19,600 credits) and Pro at $175 (70,000 credits); every plan, including Free, allows commercial use. Every generation action displays its exact credit cost before you run it, and the render queue shows predicted spend — so a brokerage can budget per listing rather than discovering the number later.
 
 **Where a simpler tool is the better answer:** if all you want is your ten listing photos in a preset motion template with music, a photo-slideshow app will do it faster and cheaper. ACT 3 AI is the right choice when you want scripted, directed, branded video — and when one platform needs to serve listings, neighbourhood films, agent brand content, and development marketing alike.
 
@@ -110,7 +110,7 @@ Yes. One-click export covers 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:
 
 **What does it cost per listing?**
 
-It depends on shot count and render quality. ACT 3 AI shows the exact credit cost on every generation button before you commit and predicted spend in the render queue, so you can price a listing video precisely after your first test. Plans run from $0 to $175/month, with Enterprise quoted for higher volume.
+It depends on shot count and render quality. ACT 3 AI shows the exact credit cost on every generation button before you commit and predicted spend in the render queue, so you can price a listing video precisely after your first test. Plans run from $0 (Free) and $49 (Creator) through Pro at $175 and Editions from $395/month, with Enterprise quoted for higher volume.
 
 **Can a brokerage put several agents on one account?**
 
