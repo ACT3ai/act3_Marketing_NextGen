@@ -1,5 +1,6 @@
 import React from "react";
 import Head from "@docusaurus/Head";
+import { plan, planPrice, planFeats, SAME_ON_EVERY_PLAN, PLAN_RANGE } from "../../../data/planFacts";
 
 /**
  * Route: /v/3
@@ -347,40 +348,37 @@ const MATRIX = [
   "Multi-user collaboration with role permissions",
 ];
 
+// Prices, credits and storage come from site/data/plans.json (never typed here).
+// Plans differ only in credits, rollover bank and storage, so no card lists a
+// model, 4K or rendering-speed feature.
 const TIERS = [
   {
     flag: "Most popular",
     name: "Creator",
-    price: "$49",
+    price: planPrice(plan("Creator")),
     per: "per month",
     blurb: "For creators producing content regularly.",
-    feats: ["19,600 credits per month", "49,000 credit rollover bank", "50 GB cloud storage"],
+    feats: planFeats(plan("Creator")),
     cta: "Choose Creator",
     href: PLANS + "?plan=Creator",
   },
   {
     flag: "",
     name: "Pro",
-    price: "$175",
+    price: planPrice(plan("Pro")),
     per: "per month",
     blurb: "For serious filmmakers producing at scale.",
-    feats: [
-      "70,000 credits per month",
-      "175,000 credit rollover bank",
-      "740 GB cloud storage",
-      "All AI video models",
-      "Priority rendering",
-    ],
+    feats: planFeats(plan("Pro")),
     cta: "Choose Pro",
     href: PLANS + "?plan=Pro",
   },
   {
     flag: "",
     name: "Enterprise",
-    price: "Custom",
+    price: planPrice(plan("Enterprise")),
     per: "on application",
     blurb: "For agencies, studios and teams producing professional content.",
-    feats: ["High credits per month", "High rollover bank", "High cloud storage"],
+    feats: planFeats(plan("Enterprise")),
     cta: "Contact Us",
     href: "mailto:ContactUs@ACT3ai.com",
   },
@@ -702,6 +700,9 @@ export default function MarqueVariation(): React.JSX.Element {
                   </div>
                 ))}
               </div>
+              <p style={{ fontSize: 14, lineHeight: 1.7, color: "#6B6B67", textAlign: "center", marginTop: 70 }}>
+                {SAME_ON_EVERY_PLAN} All {PLAN_RANGE}: <a href="/pricing">pricing</a>.
+              </p>
             </div>
           </section>
 

@@ -742,8 +742,12 @@ llms.push("");
         : "") +
       "paid plans from " + usd(paid[0].priceUsd) + " a month (" + paid[0].name + ") to " +
       usd(paid[paid.length - 1].priceUsd) + " a month (" + paid[paid.length - 1].name + "), " +
-      "billed monthly in US dollars; Enterprise by contact. Credits pay for AI work, and unused credits " +
-      "roll into a capped rollover bank. Full table: https://act3ai.com/pricing . Current prices: " +
+      "billed monthly in US dollars; Enterprise by contact. Credits pay for AI work (" +
+      catalog.creditsPerDollar.toLocaleString("en-US") + " credits = $1), and unused credits " +
+      "roll into a capped rollover bank. " +
+      // Same sentence as SAME_ON_EVERY_PLAN in site/data/planFacts.ts.
+      "Every plan, including Free, can use every AI model and 4K upscale. Plans differ only in credits a " +
+      "month, rollover bank and cloud storage. Full table: https://act3ai.com/pricing . Current prices: " +
       catalog.plansPage,
   );
   llms.push("");
