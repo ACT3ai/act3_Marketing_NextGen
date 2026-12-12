@@ -7,7 +7,9 @@
  * click id reaches its sign-up page. The marketing site is a different origin from the app, so this
  * script carries the ids across:
  *
- *   1. On load, read wtc_clid / wtc_ref from the URL and validate them (anything invalid is ignored):
+ *   1. On load, read wtc_clid / wtc_ref from the URL and validate them (anything invalid is ignored).
+ *      `cref` (the Go Ad Center's CPA click id, a 26-character ULID added by /ads/cpa/r/{key}) is read
+ *      as wtc_clid when wtc_clid is absent, and stripped the same way (act3_film paid CPA test 2026-12-11):
  *        wtc_clid  ^t2_[A-Za-z0-9_\-.~]{8,200}$   (legacy: ^[A-Za-z0-9_\-.~]{8,256}$)
  *        wtc_ref   ^[A-Za-z0-9_\-]{1,64}$
  *   2. Keep them (last click wins: a newer landing with params overwrites):
@@ -112,11 +114,12 @@
   try {
     var here = new URL(window.location.href);
     var sp = here.searchParams;
-    if (sp.has("wtc_clid") || sp.has("wtc_ref")) {
-      var landed = clean({ wtc_clid: sp.get("wtc_clid"), wtc_ref: sp.get("wtc_ref"), saved_at: Date.now() });
+    if (sp.has("wtc_clid") || sp.has("wtc_ref") || sp.has("cref")) {
+      var landed = clean({ wtc_clid: sp.get("wtc_clid") || sp.get("cref"), wtc_ref: sp.get("wtc_ref"), saved_at: Date.now() });
       if (landed) { save(landed); attrib = landed; }
       sp.delete("wtc_clid");
       sp.delete("wtc_ref");
+      sp.delete("cref");
       var q = sp.toString();
       history.replaceState(history.state, "", here.pathname + (q ? "?" + q : "") + here.hash);
     }
