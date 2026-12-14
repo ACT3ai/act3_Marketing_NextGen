@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised November 26, 2026**
+**Effective as of July 1, 2025 · Last revised December 14, 2026**
 
 ## Welcome
 
@@ -334,7 +334,7 @@ We collect this information for various purposes. This includes identifying acce
 
 To make an access, deletion, correction, or opt-out request, please send an email to contactus@act3ai.com and follow the instructions provided. We may need to verify your identity before processing your request. If you choose to use an authorized agent to submit a request on your behalf, please ensure they have your signed permission or power of attorney as required.
 
-To opt out of the sharing of your personal information, you can click on the "Do Not Share My Personal Information" link on the footer of our Websites or use the Global Privacy Control ("GPC") if available. Authorized agents can also submit opt-out requests on your behalf.
+To opt out of the sharing of your personal information, email us at contactus@act3ai.com. Authorized agents can also submit opt-out requests on your behalf.
 
 ### California
 
