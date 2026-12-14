@@ -1027,6 +1027,8 @@ You and ACT 3 AI agree to resolve any Dispute on an individual basis and waive t
 
 You may opt out of this arbitration agreement by sending written notice to us at contactus@act3ai.com within 30 days of first accepting these Terms, including by using any of the Services. The opt-out notice must include your full name, the email address associated with your Account, and a clear statement that you decline arbitration.
 
+These Terms, including this Section 18, govern disputes about the ACT 3 AI filmmaking Services. If you also use ACT 3 TV, our pay-per-view film service (act3tv.com and its co-branded sites), disputes about ACT 3 TV are governed by the ACT 3 TV Terms of Service. Opting out of arbitration under one of these agreements does not opt you out under the other.
+
 ### 18.5 Exceptions to Arbitration
 
 Notwithstanding the foregoing, each of ACT 3 AI and you retains the right to:
