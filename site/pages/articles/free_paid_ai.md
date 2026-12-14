@@ -51,7 +51,7 @@ ACT 3 AI's published subscription tiers, as an example of how the ladder is usua
 
 | Plan | Price | Monthly credits | Rollover cap | Cloud storage |
 |---|---|---|---|---|
-| Free | $0 | 800 | 0 | 50 MB (free for the first 6 months) |
+| Free | $0 | 800 | 0 | 50 MB (choose it in your first 6 months after sign-up and keep it after that) |
 | Creator | $49 | 19,600 | 49,000 | 50 GB |
 | Pro | $175 | 70,000 | 175,000 | 740 GB |
 | Enterprise | Call | High volume | High | Unlimited |
@@ -117,7 +117,7 @@ Yes — the Free plan exists for exactly that: 800 credits a month, enough to se
 
 **How long can I stay on a free plan?**
 
-Free plans are meant for trying a product. ACT 3 AI's Free plan is free for the first 6 months and gives 800 credits a month, no rollover and 50 MB of storage; for regular work, the first paid plan is Creator at $49/month.
+Free plans are meant for trying a product. ACT 3 AI's Free plan gives 800 credits a month, no rollover and 50 MB of storage; choose it in your first 6 months after sign-up and keep it after that. For regular work, the first paid plan is Creator at $49/month.
 
 **When is a free tool genuinely the right answer?**
 

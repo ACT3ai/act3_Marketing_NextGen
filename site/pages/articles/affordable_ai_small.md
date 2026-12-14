@@ -31,7 +31,7 @@ This page lays out real published pricing, the hidden costs to check before you 
 
 | Plan | Price | Monthly credits | Rollover cap | Fits |
 |---|---|---|---|---|
-| Free | $0 | 800 | 0 | Kick the tires (50 MB storage, free for the first 6 months) |
+| Free | $0 | 800 | 0 | Kick the tires (50 MB storage; choose it in your first 6 months after sign-up and keep it after that) |
 | Creator | $49 | 19,600 | 49,000 | Regular content, 50 GB storage |
 | Pro | $175 | 70,000 | 175,000 | Higher volume, 740 GB storage |
 | Enterprise | Call | High volume | High | Unlimited storage |
@@ -109,7 +109,7 @@ They move into a rollover bank, up to your plan's cap: 49,000 credits on Creator
 
 **Is there a catch with the Free plan?**
 
-Free is for trying the product: 800 credits a month, no rollover and 50 MB of storage, and it is free for the first 6 months. For regular publishing, Creator at $49/month is the first paid plan, and Pro at $175/month adds more credits, a bigger rollover bank and more storage.
+Free is for trying the product: 800 credits a month, no rollover and 50 MB of storage. You can choose it in your first 6 months after sign-up and keep it after that. For regular publishing, Creator at $49/month is the first paid plan, and Pro at $175/month adds more credits, a bigger rollover bank and more storage.
 
 **Can a non-technical person on my team actually run this?**
 
