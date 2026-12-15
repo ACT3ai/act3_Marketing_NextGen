@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised December 14, 2026**
+**Effective as of July 1, 2025 · Last revised December 15, 2026**
 
 ## Welcome
 
@@ -98,7 +98,12 @@ Below we detail the information we collect through each of these channels:
 
 **Who may receive it**: The AI Providers that generate Outputs from it (listed at https://act3ai.com/docs/ownership_of_output), which handle it under their own terms; our hosting and storage providers; our staff when they help you with support; people you share it with or who can access your Organization's Projects; and others where the law requires.
 
-**How long we keep it**: We keep Biometric Data while it is needed to provide the Services to you, and we retain and destroy it as required by applicable law, including the Illinois Biometric Information Privacy Act (BIPA) where it applies.
+**How long we keep it**: We keep Biometric Data only while it is needed to provide the Services to you. We delete it:
+
+- **when you delete it:** when you delete the digital actor, character, Project or Organization that holds it, about 30 days later, once it leaves the Trash. Its files leave our storage within about 30 more days. A digital actor that a character in one of your Projects still uses stays until that character is deleted;
+- **when your Organization is no longer used:** in any case, if no one has used your Organization for 3 years, we email its members, and 30 days later we delete its face photos and voice recordings.
+
+Copies in our backups are removed as those backups expire. AI Providers handle the copies they received under their own terms (listed at https://act3ai.com/docs/ownership_of_output). We keep Biometric Data longer only where the law requires it, and we retain and destroy it as required by applicable law, including the Illinois Biometric Information Privacy Act (BIPA) where it applies.
 
 **Consent of the people shown**: You must have the written consent of each real person whose face, body or voice you upload or use, as required by Section 5.2 (item 1) and Section 13.3 of our Terms of Service.
 
