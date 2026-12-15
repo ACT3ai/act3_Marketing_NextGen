@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised December 14, 2026**
+**Effective as of July 1, 2025 · Last revised December 15, 2026**
 
 ## Welcome
 
@@ -98,7 +98,12 @@ Below we detail the information we collect through each of these channels:
 
 **Who may receive it**: The AI Providers that generate Outputs from it (listed at https://act3ai.com/docs/ownership_of_output), which handle it under their own terms; our hosting and storage providers; our staff when they help you with support; people you share it with or who can access your Organization's Projects; and others where the law requires.
 
-**How long we keep it**: We keep Biometric Data while it is needed to provide the Services to you, and we retain and destroy it as required by applicable law, including the Illinois Biometric Information Privacy Act (BIPA) where it applies.
+**How long we keep it**: We keep Biometric Data only while it is needed to provide the Services to you. We delete it:
+
+- **when you delete it:** when you delete the digital actor, character, Project or Organization that holds it, about 30 days later, once it leaves the Trash. Its files leave our storage within about 30 more days. A digital actor that a character in one of your Projects still uses stays until that character is deleted;
+- **when your Organization is no longer used:** in any case, if no one has used your Organization for 3 years, we email its members, and 30 days later we delete its face photos and voice recordings.
+
+Copies in our backups are removed as those backups expire. AI Providers handle the copies they received under their own terms (listed at https://act3ai.com/docs/ownership_of_output). We keep Biometric Data longer only where the law requires it, and we retain and destroy it as required by applicable law, including the Illinois Biometric Information Privacy Act (BIPA) where it applies.
 
 **Consent of the people shown**: You must have the written consent of each real person whose face, body or voice you upload or use, as required by Section 5.2 (item 1) and Section 13.3 of our Terms of Service.
 
@@ -210,22 +215,6 @@ ACT 3 stores and processes Personal Data in a variety of locations, including yo
 We transfer Personal Data from the European Union, the United Kingdom, and Switzerland to countries that the European Commission has not recognized as having an adequate level of data protection. When we engage in such transfers, we generally rely on the Standard Contractual Clauses published by the European Commission under Commission Implementing Decision 2021/914. These clauses help protect your rights and ensure these protections travel with your data.
 
 To learn more about the European Commission's decisions on the adequacy of the protection of personal data in countries where ACT 3 processes personal data, see the relevant article on the European Commission website. 
-
-## Data Privacy Framework (DPF)
-
-ACT 3 also complies with the EU-U.S. Data Privacy Framework (EU-U.S. DPF), the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. Data Privacy Framework (Swiss-U.S. DPF) as set forth by the U.S. Department of Commerce. ACT 3 has certified to the U.S. Department of Commerce that it adheres to the EU-U.S. Data Privacy Framework Principles (EU-U.S. DPF Principles) with regard to the processing of personal data received from the European Union in reliance on the EU-U.S. DPF and from the United Kingdom (and Gibraltar) in reliance on the UK Extension to the EU-U.S. DPF. ACT 3 has certified to the U.S. Department of Commerce that it adheres to the Swiss-U.S. Data Privacy Framework Principles (Swiss-U.S. DPF Principles) with regard to the processing of personal data received from Switzerland in reliance on the Swiss-U.S. DPF. If there is any conflict between the terms in this privacy statement and the EU-U.S. DPF Principles and/or the Swiss-U.S. DPF Principles, the Principles shall govern. To learn more about the Data Privacy Framework (DPF) program, and to view our certification, please visit https://www.dataprivacyframework.gov/.
-
-ACT 3 has the responsibility for the processing of Personal Data it receives under the Data Privacy Framework (DPF) Principles and subsequently transfers to a third party acting as an agent on ACT 3's behalf. ACT 3 shall remain liable under the DPF Principles if its agent processes such Personal Data in a manner inconsistent with the DPF Principles, unless the organization proves that it is not responsible for the event giving rise to the damage.
-
-### Dispute Resolution Process
-
-In compliance with the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF, ACT 3 commits to resolve DPF Principles-related complaints about our collection and use of our handling of personal data received in reliance on the EU-U.S. DPF, the UK Extension, and the Swiss-U.S. DPF should first contact ACT 3 at: contactus@act3ai.com.
-
-If you do not receive timely acknowledgment of your DPF Principles-related complaint from us, or if we have not addressed your DPF Principles-related complaint to your satisfaction, please visit https://go.adr.org/dpf_irm.html for more information or to file a complaint. The services of the International Centre for Dispute Resolution are provided at no cost to you. An individual has the possibility, under certain conditions, to invoke binding arbitration for complaints regarding DPF compliance not resolved by any of the other DPF mechanisms. For additional information visit https://www.dataprivacyframework.gov.
-
-### Government Enforcement
-
-ACT 3 is subject to the investigatory and enforcement powers of the Federal Trade Commission (FTC). Under Section 5 of the Federal Trade Commission Act (15 U.S.C. § 45), an organization's failure to abide by commitments to implement the DPF Principles may be challenged as deceptive by the FTC. The FTC has the power to prohibit such misrepresentations through administrative orders or by seeking court orders. 
 
 ## Security and Retention
 
