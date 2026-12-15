@@ -1013,7 +1013,7 @@ ACT 3 AI does not indemnify, defend or hold harmless you, your Organization, or 
 
 ### 18.1 Binding Arbitration
 
-By creating an Account and using the Services, you agree that any Dispute shall be determined by binding arbitration. Arbitration shall be administered by the American Arbitration Association ("AAA") under its Consumer Arbitration Rules and, where applicable, the AAA Supplementary Procedures for the Resolution of Disputes Involving Small Claims. The arbitration shall be conducted by a single, neutral arbitrator, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction. As used in this Section 18, a "Dispute" is any dispute, action, controversy or claim arising out of or relating to the Agreement, including these Terms, the Platform, the Services, or the breach, termination, enforcement, interpretation, or validity thereof, including the determination of the scope and applicability of this agreement to arbitrate, whether based in contract, tort, statute, fraud, misrepresentation, or any other legal basis. This includes Disputes arising before or after the effective date of these Terms.
+By creating an Account and using the Services, you agree that any Dispute shall be determined by binding arbitration. Arbitration shall be administered by the American Arbitration Association ("AAA") under its Consumer Arbitration Rules and, where applicable, the AAA Supplementary Procedures for the Resolution of Disputes Involving Small Claims. The arbitration shall be conducted by a single, neutral arbitrator, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction. As used in this Section 18, a "Dispute" is any dispute, action, controversy or claim arising out of or relating to the Agreement, including these Terms, the Platform, the Services, or the breach, termination, enforcement, interpretation, or validity thereof, including the determination of the scope and applicability of this agreement to arbitrate, whether based in contract, tort, statute, fraud, misrepresentation, or any other legal basis.
 
 ### 18.2 Governing Law and Location
 
@@ -1059,6 +1059,10 @@ c. **actions seeking only injunctive relief** and no award of attorneys' fees or
 
 d. **actions seeking remedies** under the GDPR.
 
+### 18.10 Changes to this Section 18
+
+A change to this Section 18 does not apply to a dispute that arose, or that either party knew about, before the change takes effect; the version of this Section 18 that applied before the change continues to govern that dispute. You may reject a change to this Section 18 by emailing contactus@act3ai.com within 30 days after the change takes effect, with your full name, the email address associated with your Account, and a clear statement that you reject the change. If you reject it, the version of this Section 18 that applied to you before the change continues to apply to you, even if you keep using the Services.
+
 ## 19. Miscellaneous
 
 **Summary:** This "Miscellaneous" section covers additional legal terms that govern your use of the ACT 3 AI Platform, including the governing law, how disputes are handled if not subject to arbitration, and other important provisions. Please read this Section 19 carefully to understand your rights and obligations.
@@ -1093,7 +1097,7 @@ Any failure by ACT 3 AI to enforce any provision of this Agreement will not cons
 
 ### 19.8 Complete Agreement and Changes to These Terms
 
-These Terms of Service, together with our Privacy Policy (https://act3ai.com/docs/legal/privacy-policy) and other terms and policies comprising the Agreement, represent the complete and exclusive agreement between you and ACT 3 AI, Inc. regarding the Platform and Service. The Agreement supersedes any prior or contemporaneous agreements, proposals, or communications, whether oral or written, relating to the subject matter of the Agreement, including these Terms, and any confidentiality or nondisclosure agreements. We may make changes to the Agreement from time to time, including to address changes in the use and administration of the Services or the Platform or to comply with the law, by our posting of a revised version to our Website.
+These Terms of Service, together with our Privacy Policy (https://act3ai.com/docs/legal/privacy-policy) and other terms and policies comprising the Agreement, represent the complete and exclusive agreement between you and ACT 3 AI, Inc. regarding the Platform and Service. The Agreement supersedes any prior or contemporaneous agreements, proposals, or communications, whether oral or written, relating to the subject matter of the Agreement, including these Terms, and any confidentiality or nondisclosure agreements. We may make changes to the Agreement from time to time, including to address changes in the use and administration of the Services or the Platform or to comply with the law, by our posting of a revised version to our Website. Changes to Section 18 also follow [Section 18.10](#1810-changes-to-this-section-18), which controls if the two differ.
 
 ### 19.9 Prevailing Language
 
