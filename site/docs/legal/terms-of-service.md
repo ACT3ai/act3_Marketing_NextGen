@@ -12,9 +12,9 @@ description: Official Terms of Service for ACT 3 AI, Inc.
 
 **Effective Date:** July 1, 2025
 
-**Last Updated:** December 15, 2026
+**Last Updated:** December 16, 2026
 
-**What changed:** In this December 15, 2026 update we made clear that a change to the arbitration terms never applies to a dispute that arose, or that either of us knew about, before the change, and that you can reject a change to the arbitration terms by email within 30 days (Sections 18.1, 18.10 and 19.8); and we made clear that disputes about ACT 3 TV, our pay-per-view film service, that arise on or after December 22, 2026 are governed by the separate ACT 3 TV Terms of Service, and that opting out of arbitration under one agreement does not opt you out under the other (Section 18.4); and we extended the Download Window after a paid plan ends from 30 days to 90 days (Sections 2.3(b), 2.3(e), 4.13 and 10.2). In the December 14, 2026 update we made clear that cancelling your subscription keeps access at your Plan level until the end of the current Billing Cycle, while termination by ACT 3 AI ends access at once (Section 3.8); we made the outage credit one-thirtieth of your Monthly Allocation of Credits for each full 24-hour period of outage, for outages that begin on or after December 14, 2026 (Section 6.6); we pointed the "no refunds" statements to the refunds in Section 4.8 (Sections 7.2 and 7.9); we removed a leftover statement that support varies by subscription tier, and made the outage disclaimer subject to the Section 6.6 Credit remedy (Section 2.7); and we made clear that continued access to the end of the billing period applies to cancellation, not to termination by ACT 3 AI (Section 7.9). In the December 11, 2026 update we made clear that Section 2.3(d) applies only to an inactive Free Organization that is over its storage quota, that its members are emailed first, and that its images and videos are deleted, generally oldest first, only until it is back within the quota (Section 2.3(d)); and we removed concurrency and concurrent-job limits from the descriptions of what Plans include (Sections 4, 4.1, 7.1 and 14.2); and we removed the statements that Free accounts have reduced API rate limits and that paid tiers have enhanced rate limits, priority support and additional features (Section 11.4); and we removed the statements that Plans differ in support level or that API tiers include enhanced support (Sections 1, 4.1 and 11.8). In the December 8, 2026 update we name one page for current Plans and prices, the Pricing Page in the app (Sections 2.2, 4.1 and 14.2); we made clear that creating extra Organizations to get more free monthly Credits is abuse (Section 6.7); and that the fee refunds in Section 4.8 are the exception to "no cash refunds" (Section 6.6). In the December 4, 2026 update we added what happens to the images and videos of a Free Organization whose members have not signed in for three months (Sections 2.3(d) and 4.6). In the December 3, 2026 update we made clear that after six months on a Free Plan, ACT 3 AI may require a paid Plan to keep generating new assets (Section 4.4). In the November 26, 2026 update we reworded the security of faces, voices and files (Section 13.3(g)), made the AI Credit rules consistent (Sections 4.5, 6.3, 6.4 and 6.6), removed descriptions of features that are not available, fixed broken links and drafting errors, and added more prohibited uses from our AI Providers' policies (Section 5.2). In the November 24, 2026 update we linked our list of the other AI companies whose services make your video, images, voices and text, and say plainly that their terms apply (Section 2.5); we spelled out what you own, what ACT 3 AI keeps and does not promise, and that ACT 3 AI does not indemnify you or your buyers (Sections 9, 15, 16 and 17); we made clear the Service is for making your own films, not for reselling AI generation (Section 5.13); that money spent on a generation that has started is not refunded (Section 6.6); and what happens to your files if ACT 3 AI stops operating (Section 19.13). We also added a numbered list of prohibited content and uses that follows the rules of the AI companies we use, including that a real person's face or voice needs their written consent (Section 5.2), and raised the minimum age to 18 (Section 3.1).
+**What changed:** In this December 16, 2026 update we fixed conflicts between sections and removed text that did not match the Services: a material change to these Terms is now told to you by email or in the Platform before it takes effect, and the API and Additional Product Terms point to that rule (Sections 11.7, 14.10 and 19.8); price and Credit-rate increases follow one rule, at least 30 days' notice (Sections 2.6, 4.10, 6.5 and 7.1); suspension for non-payment follows the notice and cure in Section 4.12, and if we end a paid subscription without cause you get the pro-rata refund in Section 4.8 (Sections 3.7 and 10.3); billing questions and legal notices go to contactus@act3ai.com; arbitration applies to users in the United States, hearings take place in the county where you live, and the informal-resolution step matches the court carve-outs (Section 18); "Actor" now means a real person whose Biometric Data is used, and the deepfake and consent rules point to Section 5.2 (Sections 1 and 13.3); we added that some AI Providers offer their services only in certain countries, and that the likeness or voice of a specific real minor may not be used (Sections 5.2 and 5.11); and we removed promises of features we do not offer, such as PayPal, and fixed broken links and cross-references. In the December 15, 2026 update we made clear that a change to the arbitration terms never applies to a dispute that arose, or that either of us knew about, before the change, and that you can reject a change to the arbitration terms by email within 30 days (Sections 18.1, 18.10 and 19.8); and we made clear that disputes about ACT 3 TV, our pay-per-view film service, that arise on or after December 22, 2026 are governed by the separate ACT 3 TV Terms of Service, and that opting out of arbitration under one agreement does not opt you out under the other (Section 18.4); and we extended the Download Window after a paid plan ends from 30 days to 90 days (Sections 2.3(b), 2.3(e), 4.13 and 10.2). In the December 14, 2026 update we made clear that cancelling your subscription keeps access at your Plan level until the end of the current Billing Cycle, while termination by ACT 3 AI ends access at once (Section 3.8); we made the outage credit one-thirtieth of your Monthly Allocation of Credits for each full 24-hour period of outage, for outages that begin on or after December 14, 2026 (Section 6.6); we pointed the "no refunds" statements to the refunds in Section 4.8 (Sections 7.2 and 7.9); we removed a leftover statement that support varies by subscription tier, and made the outage disclaimer subject to the Section 6.6 Credit remedy (Section 2.7); and we made clear that continued access to the end of the billing period applies to cancellation, not to termination by ACT 3 AI (Section 7.9). In the December 11, 2026 update we made clear that Section 2.3(d) applies only to an inactive Free Organization that is over its storage quota, that its members are emailed first, and that its images and videos are deleted, generally oldest first, only until it is back within the quota (Section 2.3(d)); and we removed concurrency and concurrent-job limits from the descriptions of what Plans include (Sections 4, 4.1, 7.1 and 14.2); and we removed the statements that Free accounts have reduced API rate limits and that paid tiers have enhanced rate limits, priority support and additional features (Section 11.4); and we removed the statements that Plans differ in support level or that API tiers include enhanced support (Sections 1, 4.1 and 11.8). In the December 8, 2026 update we name one page for current Plans and prices, the Pricing Page in the app (Sections 2.2, 4.1 and 14.2); we made clear that creating extra Organizations to get more free monthly Credits is abuse (Section 6.7); and that the fee refunds in Section 4.8 are the exception to "no cash refunds" (Section 6.6). In the December 4, 2026 update we added what happens to the images and videos of a Free Organization whose members have not signed in for three months (Sections 2.3(d) and 4.6). In the December 3, 2026 update we made clear that after six months on a Free Plan, ACT 3 AI may require a paid Plan to keep generating new assets (Section 4.4). In the November 26, 2026 update we reworded the security of faces, voices and files (Section 13.3(g)), made the AI Credit rules consistent (Sections 4.5, 6.3, 6.4 and 6.6), removed descriptions of features that are not available, fixed broken links and drafting errors, and added more prohibited uses from our AI Providers' policies (Section 5.2). In the November 24, 2026 update we linked our list of the other AI companies whose services make your video, images, voices and text, and say plainly that their terms apply (Section 2.5); we spelled out what you own, what ACT 3 AI keeps and does not promise, and that ACT 3 AI does not indemnify you or your buyers (Sections 9, 15, 16 and 17); we made clear the Service is for making your own films, not for reselling AI generation (Section 5.13); that money spent on a generation that has started is not refunded (Section 6.6); and what happens to your files if ACT 3 AI stops operating (Section 19.13). We also added a numbered list of prohibited content and uses that follows the rules of the AI companies we use, including that a real person's face or voice needs their written consent (Section 5.2), and raised the minimum age to 18 (Section 3.1).
 
 Welcome! Please read these ACT 3 AI, Inc. Terms of Service carefully before accessing or using our Services or Platform.
 
@@ -29,7 +29,7 @@ The following capitalized terms have the meanings set out below. They apply thro
 | Term | Meaning |
 | --- | --- |
 | "Account" | Establishes your ongoing legal relationship with ACT 3 AI. A "Personal Account" identifies a single natural-person User, while an "Organization Account" is a shared workspace that groups multiple Users under common billing and administrative control. A Personal Account may belong to one or more Organization Accounts. |
-| "Agreement" | Collectively, these Terms, our Privacy Policy, any Additional Product Terms, Usage Policies, and all other rules or notices we post or reference on the Website. |
+| "Agreement" | Collectively, these Terms, our Privacy Policy, any Additional Product Terms (Section 14), the AI Provider usage policies that apply under Section 2.5(c), and all other rules or notices we post or reference on the Website. |
 | "AI Credits" ("Credits") | The internal, metered units linked to a Personal Account or an Organization Account for Users to spend to run resource-intensive tasks —e.g., generating video shots, rendering 3-D sets, or invoking AI Workers. Credits are allocated monthly under your subscription tier and pooled at the Organization level. |
 | "AI Workers" | Modular artificial-intelligence agents (e.g., Writer, Director, Cinematographer, Set Designer) that collaborate to expand scripts, design visuals, and orchestrate production tasks inside the Service. |
 | "Beta Features" | Any software, service, or feature we label or otherwise designate as "alpha," "beta," "preview," "early access," or similar. |
@@ -97,7 +97,7 @@ We may, from time to time, offer software, services, or features identified as "
 
 ### 2.6 Modifications to the Service
 
-We continuously improve our offerings. Accordingly, we reserve the right to add, change, suspend, or discontinue any aspect of the Service (including specific features, subscription tiers, or Credit pricing) at any time, for any or no reason, and without liability to you. Where practicable, we will endeavor to give you reasonable advance notice.
+We continuously improve our offerings. Accordingly, we reserve the right to add, change, suspend, or discontinue any aspect of the Service (including specific features or subscription tiers) at any time, for any or no reason, and without liability to you. Changes to Plan pricing or Credit pricing follow Section 4.10. Where practicable, we will endeavor to give you reasonable advance notice.
 
 ### 2.7 Availability & Support
 
@@ -155,7 +155,7 @@ b. **Export control & sanctions.** You may not access or use the Platform if suc
 
 a. **Your right to cancel.** You may close your Account at any time through the in-app settings interface. We are unable to process cancellations sent solely by email or phone.
 
-b. **Our right to act.** We may suspend or terminate your access to the Service without notice if (i) you breach these Terms, (ii) payment fails or is overdue, (iii) your usage poses a security or legal risk, or (iv) we are required to do so by law.
+b. **Our right to act.** We may suspend or terminate your access to the Service without notice if (i) you breach these Terms, (ii) payment fails or is overdue and is not cured as set out in Section 4.12, (iii) your usage poses a security or legal risk, or (iv) we are required to do so by law.
 
 c. **Notice.** Unless immediate action is necessary to prevent harm, we may attempt to give reasonable advance notice of suspension or termination and an opportunity to cure the violation.
 
@@ -165,7 +165,7 @@ If you cancel your subscription, you keep access at your Plan level until the en
 
 ### 3.9 Electronic Communications & Legal Notice
 
-By creating an Account, you consent to receive notices and disclosures electronically at the email address associated with the Account. Electronic communications satisfy any legal requirement that such communications be in writing. Formal legal notices must be delivered to: ACT 3 AI, Inc., Attn: Legal Department, 16430 NE 50th St, Redmond, WA 98052 USA, with a copy via email to contactus@act3ai.com.
+By creating an Account, you consent to receive notices and disclosures electronically at the email address associated with the Account. Electronic communications satisfy any legal requirement that such communications be in writing. Formal legal notices must be delivered to: ACT 3 AI, Inc., Attn: Legal Department, 16430 NE 50th St, Redmond, WA 98052 USA, with a copy via email to contactus@act3ai.com. Where these Terms say a notice may be sent by email (for example, an arbitration opt-out under Section 18.4, a Dispute notice under Section 18.6, a rejection under Section 18.10, or a DMCA notice under Section 12), an email to contactus@act3ai.com is enough for that notice.
 
 ## 4. Subscriptions
 
@@ -197,7 +197,7 @@ ACT 3 AI may offer Free, Trial, or promotional Plans subject to the usage limits
 | Rule | Provision |
 | --- | --- |
 | Monthly Allocation | Credits are added to your balance on the first day of each Billing Cycle. |
-| Rollover | Unused monthly Credits roll into the Rollover Bank up to the Rollover Bank Cap shown for your Plan in the Pricing Table. |
+| Rollover | Unused monthly Credits roll into the Rollover Bank up to the Rollover Bank Cap shown for your Plan on the Pricing Page. |
 | Expiry | At each renewal, any Credits above your Plan's Rollover Bank Cap are not carried over. Promotional Credits expire as stated when they are granted (Section 6.2). |
 | Downgrade | When a downgrade takes effect at the start of the next Billing Cycle, Credits above the new Plan's Rollover Bank Cap are removed at once. |
 | Cancellation | When you cancel, your Plan Credits and rolled-over Credits end when the paid Billing Cycle ends (Section 4.13). |
@@ -211,7 +211,7 @@ If no User associated with an Organization Account logs in or spends Credits for
 
 ### 4.7 Payment Credentials; Authorization
 
-You authorize ACT 3 AI and its designated payment processors (presently Stripe and PayPal) to charge all fees, usage overages, applicable Taxes (defined below), chargebacks, and collection costs to the payment method(s) provided. You represent that you are authorized to use each payment method furnished.
+You authorize ACT 3 AI and its designated payment processors (presently Stripe) to charge all fees, usage overages, applicable Taxes (defined below), chargebacks, and collection costs to the payment method(s) provided. You represent that you are authorized to use each payment method furnished.
 
 ### 4.8 Billing; Refunds
 
@@ -224,7 +224,7 @@ Fees are exclusive of all sales, value-added, goods and services, use, withholdi
 
 ### 4.10 Price and Rate Changes
 
-ACT 3 AI may modify Plan pricing or Credit consumption rates upon at least 30 days' prior written notice. A "Material Increase" means an increase of more than 5% in any twelve-month period. If you do not agree to a Material Increase, you may cancel the subscription before the effective date; continued use after that date constitutes acceptance.
+ACT 3 AI may increase Plan pricing or Credit consumption rates upon at least 30 days' prior written notice; a decrease may take effect at once. A "Material Increase" means an increase of more than 5% in any twelve-month period. If you do not agree to a Material Increase, you may cancel the subscription before the effective date; continued use after that date constitutes acceptance.
 
 ### 4.11 Seats; Overage Billing
 
@@ -269,10 +269,10 @@ Content or activity on the Platform must not:
 
 1. **Use a real person without consent.** Use any identifiable real person's face, body, likeness or voice (including a voice clone or digital actor made from them) without that person's explicit, informed, written consent, or other lawful authorization (for a person who has died, from whoever controls their rights where the law requires it). You must keep that consent and show it to us on request. See also Section 13.3.
 2. **Make non-consensual sexual or intimate content.** Depict a real person in a sexual, intimate, degrading, defamatory or fraudulent way without their consent, or make non-consensual intimate imagery of anyone, real or AI-generated.
-3. **Harm minors.** Make anything that sexualizes, exploits or endangers anyone under 18, including AI-generated child sexual abuse material, which we report to the authorities; or use the voice or likeness of a specific real minor without written consent from a parent or legal guardian.
+3. **Harm minors.** Make anything that sexualizes, exploits or endangers anyone under 18, including AI-generated child sexual abuse material, which we report to the authorities; use the likeness of a specific real minor without written consent from a parent or legal guardian; or upload a recording of a real minor's voice.
 4. **Make pornography.** Make sexually explicit material for sexual gratification, or sexual content involving incest, bestiality or sexual violence presented for gratification.
 5. **Deceive people with real people.** Make a deepfake, impersonation or fabricated recording that a reasonable viewer could take as a real event, statement, endorsement or piece of evidence, unless it is clearly presented as fiction or labelled as AI-generated; or make false endorsements.
-6. **Interfere with elections.** Make content meant to mislead voters, suppress voting or interfere with an election or civic process, or a realistic depiction or voice of a real political candidate or official used to deceive. Political campaign or electoral advertising made with the Service needs ACT 3 AI's prior written consent.
+6. **Interfere with elections.** Make content meant to mislead voters, suppress voting or interfere with an election or civic process, or a realistic depiction or voice of a real political candidate or official used to deceive. Political campaign, lobbying or electoral advertising made with the Service needs ACT 3 AI's prior written consent, and even with that consent it must not use a feature whose AI Provider forbids political campaigning or lobbying (item 20).
 7. **Hate, harass or threaten.** Make content that is hateful, harasses, threatens, stalks, bullies or defames real people or groups, incites violence, or promotes terrorism or violent extremism.
 8. **Teach real-world harm.** Give real instructions for weapons (including chemical, biological, radiological and nuclear weapons), explosives, illegal drugs, human trafficking, or self-harm, suicide or eating disorders. Depicting these things in a story is allowed; teaching how to do them is not.
 9. **Defraud or spam.** Run fraud, scams, phishing or spam, or create fake personas, accounts or engagement.
@@ -365,7 +365,7 @@ These marks do not affect your ownership of Your Content (Section 9). ACT 3 AI d
 
 ### 5.11 Export Control & Sanctions
 
-You may not use the Service if such use is prohibited under U.S. or other applicable export-control or sanctions laws, including use by or on behalf of a Specially Designated National.
+You may not use the Service if such use is prohibited under U.S. or other applicable export-control or sanctions laws, including use by or on behalf of a Specially Designated National. Some features are run by AI Providers that offer their services only in certain countries and territories. You may not use such a feature from a country or territory that its AI Provider does not support, including by using a VPN or proxy to hide your location, and ACT 3 AI may limit features by location.
 
 ### 5.12 Enforcement & Reporting
 
@@ -422,7 +422,7 @@ Where to Find Current Pricing. All tasks, their Credit costs, and plan-specific 
 
 - Advance Notice. We may change Credit pricing or consumption rates. Material increases take effect 30 days after we send notice to the billing e-mail on file or post a notice in the Dashboard.
 - Grandfathering. Adjustments do not retroactively affect Credits already deducted or Add-On Packs already purchased.
-- Emergency Updates. We may make immediate changes to correct errors in the Credit Pricing Table or address security, legal, or system-integrity issues; we will still provide prompt notice.
+- Emergency Updates. We may make immediate changes to correct errors on the Pricing Page or address security, legal, or system-integrity issues; we will still provide prompt notice.
 
 ### 6.6 Refunds & Adjustments
 
@@ -446,7 +446,7 @@ No cash refunds are provided, except the fee refunds described in Section 4.8; o
 
 ### 6.8 Disputing a Credit Charge
 
-If you believe a Credit charge is incorrect, e-mail contactus@act3ai.com within 30 calendar days of the charge. We will review logs and respond in good faith. Failure to dispute within 30 days waives the claim.
+If you believe a Credit charge is incorrect, e-mail contactus@act3ai.com within 30 calendar days of the charge. We will review logs and respond in good faith. Failure to dispute within 30 days waives the claim, except where applicable law gives you a longer period to dispute a charge.
 
 ### 6.9 Disclaimer
 
@@ -468,7 +468,7 @@ Our pricing, subscription tiers, and payment terms are available at https://app.
 
 ### 7.3 Payment Authorization
 
-By providing a credit card, PayPal account, or other approved payment method, you authorize ACT 3 AI to charge your on-file payment method for all fees incurred in connection with your use of the Service, including subscription fees, usage-based fees, and applicable taxes. You agree to maintain a valid payment method on file for the duration of your subscription and to promptly update your payment information if it changes. We are not responsible for any fees or charges imposed by your financial institution or payment provider.
+By providing a credit card or other approved payment method, you authorize ACT 3 AI to charge your on-file payment method for all fees incurred in connection with your use of the Service, including subscription fees, usage-based fees, and applicable taxes. You agree to maintain a valid payment method on file for the duration of your subscription and to promptly update your payment information if it changes. We are not responsible for any fees or charges imposed by your financial institution or payment provider.
 
 ### 7.4 Upgrades, Downgrades, and Changes
 
@@ -478,7 +478,7 @@ By providing a credit card, PayPal account, or other approved payment method, yo
 
 ### 7.5 Free Accounts
 
-Free Accounts are not required to provide payment information unless you opt to access paid features or upgrade to a paid subscription plan. Free Accounts are subject to usage limits, such as generation credit caps and storage quotas, as specified at https://app.act3ai.com/settings/plans/. ACT 3 AI reserves the right to modify or discontinue free Account offerings at any time, with notice as described in Section 19 (Changes to These Terms).
+Free Accounts are not required to provide payment information unless you opt to access paid features or upgrade to a paid subscription plan. Free Accounts are subject to usage limits, such as generation credit caps and storage quotas, as specified at https://app.act3ai.com/settings/plans/. ACT 3 AI may modify or discontinue free Account offerings on 30 days' prior written notice, as set out in Section 4.4.
 
 ### 7.6 Payment Disputes and Non-Payment
 
@@ -613,13 +613,13 @@ You may cancel your Account with ACT 3 AI at any time through the Account settin
 
 ### 10.2 Effects of Cancellation
 
-Upon cancellation of your Account, ACT 3 AI will retain and use your information only as necessary to comply with our legal obligations, resolve disputes, enforce our agreements, or maintain encrypted backups, as outlined in our Privacy Policy (https://act3ai.com/docs/legal/privacy-policy). Barring legal requirements, we may delete your full profile and Your Content after the 90-day Download Window in Section 2.3. This information cannot be recovered once your Account is cancelled. Your Content that you have contributed to Projects owned by another Organization Account will not be deleted from those Projects. Downloading Your Content before the Download Window ends is your responsibility (Section 2.3(e)).
+Upon cancellation of your Account, ACT 3 AI will retain and use your information only as necessary to comply with our legal obligations, resolve disputes, enforce our agreements, or maintain encrypted backups, as outlined in our Privacy Policy (https://act3ai.com/docs/legal/privacy-policy). Barring legal requirements, we may delete your full profile and Your Content after the 90-day Download Window in Section 2.3. This information cannot be recovered once it is deleted. Your Content that you have contributed to Projects owned by another Organization Account will not be deleted from those Projects. Downloading Your Content before the Download Window ends is your responsibility (Section 2.3(e)).
 
 ### 10.3 Suspension or Termination by ACT 3 AI
 
-ACT 3 AI reserves the right to suspend or terminate your access to all or any part of the Platform or Service at any time, with or without cause, and with or without notice, effective immediately. Reasons for suspension or termination may include, but are not limited to:
+ACT 3 AI reserves the right to suspend or terminate your access to all or any part of the Platform or Service at any time, with or without cause, and with or without notice, effective immediately, except that suspension for non-payment follows Section 4.12. If ACT 3 AI terminates a paid subscription without cause, Section 4.8 applies as if ACT 3 AI had discontinued the Services for convenience. Reasons for suspension or termination may include, but are not limited to:
 
-a. **Violation of these Terms of Service**, including our Acceptable Use Policies or Code of Conduct;
+a. **Violation of these Terms of Service**, including Section 5 (Acceptable Use);
 
 b. **Non-payment of fees**, as described in [Section 7](#7-payment) (Payment);
 
@@ -635,7 +635,7 @@ Upon suspension, your access to the Service may be restricted temporarily until 
 
 ### 10.4 Reinstatement and Appeal
 
-If your Account or any of your Content is suspended, terminated, or restricted, you may request reinstatement or appeal the decision by submitting a request through our Appeal and Reinstatement form, available at contactus@act3ai.com. Your request must include your full legal name, Account username, email address associated with the Account, a description of the issue, and the desired resolution. ACT 3 AI will review your request in good faith and provide a response within a reasonable time. Reinstatement is at ACT 3 AI's sole discretion and subject to compliance with these Terms.
+If your Account or any of your Content is suspended, terminated, or restricted, you may request reinstatement or appeal the decision by emailing contactus@act3ai.com. Your request must include your full legal name, Account username, email address associated with the Account, a description of the issue, and the desired resolution. ACT 3 AI will review your request in good faith and provide a response within a reasonable time. Reinstatement is at ACT 3 AI's sole discretion and subject to compliance with these Terms.
 
 ### 10.5 Survival of Provisions
 
@@ -704,13 +704,13 @@ API-generated Content must comply with [Section 5](#5-acceptable-use) (Acceptabl
 
 ### 11.7 Modifications to APIs
 
-ACT 3 AI may modify, update, or discontinue APIs or their functionality at any time, with or without notice, as described in [Section 14.7](#147-beta-previews-and-experimental-features) (Beta Previews) for Beta Preview APIs. For material changes to non-Beta APIs, we will provide at least 30 days' notice, as outlined in [Section 19](#19-miscellaneous) (Changes to These Terms). You are responsible for updating your applications to remain compatible with API changes. ACT 3 AI is not liable for any disruptions caused by API modifications or discontinuations.
+ACT 3 AI may modify, update, or discontinue APIs or their functionality at any time, with or without notice, as described in [Section 14.7](#147-beta-previews-and-experimental-features) (Beta Previews) for Beta Preview APIs. For material changes to non-Beta APIs, we will give notice as described in [Section 19.8](#198-complete-agreement-and-changes-to-these-terms) (Changes to These Terms). You are responsible for updating your applications to remain compatible with API changes. ACT 3 AI is not liable for any disruptions caused by API modifications or discontinuations.
 
 ### 11.8 No Warranties or Support
 
 APIs are provided "as is" and "as available," without warranties of any kind, as described in [Section 15](#15-disclaimer-of-warranties) (Disclaimers). ACT 3 AI does not guarantee uninterrupted, timely, secure, or error-free API access, and you assume all risks associated with API usage.
 
-Support for API-related issues is provided via email or in-Service communications, as described in [Section 19.11](#1911-contact-information) (Support).
+Support for API-related issues is provided via email or in-Service communications, as described in [Section 19.11](#1911-contact-information) (Contact Information).
 
 ### 11.9 Liability and Indemnification
 
@@ -766,7 +766,7 @@ ACT 3 AI is not liable for any damages or losses resulting from our actions to c
 
 ### 12.7 Contact for DMCA Notices
 
-All DMCA notices and counter-notices must be sent to our designated copyright agent at contactus@act3ai.com. For other inquiries related to copyright infringement, you may contact us at contactus@act3ai.com, as described in [Section 19.11](#1911-contact-information) (Communications with ACT 3 AI).
+All DMCA notices and counter-notices must be sent to our designated copyright agent at contactus@act3ai.com. For other inquiries related to copyright infringement, you may contact us at contactus@act3ai.com, as described in [Section 19.11](#1911-contact-information) (Contact Information).
 
 ## 13. Intellectual Property
 
@@ -788,7 +788,7 @@ b. **Definitions.** The following defined terms are used in this Section 13.3.
 
 "Biometric Data" means unique physical or behavioral traits, such as facial geometry, voice patterns, voiceprints, gait, motion capture data, or any other identifier used to create or replicate a person's likeness or performance.
 
-"Actor" means synthetic Content (e.g., video, voice, 3D avatars, motion) partially or wholly uploaded to or created on, using artificial intelligence tools based on Biometric Data, the Platform.
+"Actor" means any real person whose Biometric Data is uploaded to, processed through, or used on the Platform.
 
 "AI-Generated Content" means any media created wholly or partially using artificial intelligence tools based on Biometric Data of an actor, such as for digital avatars, to replicate performances, or to enhance video/audio outputs.
 
@@ -798,14 +798,14 @@ d. **No Ownership; Contractual Rights of Use.** Any AI-Generated Content of an a
 
 e. **Prohibited Uses.** You may not use the Platform to:
 
-- Generate or distribute deepfakes, impersonations, or misleading representations without full legal and ethical compliance;
+- Use any real person's face, body, likeness or voice, or make deepfakes or impersonations, in breach of Section 5.2 (items 1, 5 and 29);
 - Upload or use Biometric Data of individuals without proper legal authorization and consent;
 - Sell, sublicense, or transfer Biometric Data outside the Platform unless allowed by a written agreement with the specific actor; or
 - Use the Platform for defamatory, exploitative, or unlawful Content, including an Actor's Biometric Data for political endorsements, hate speech, or pornography.
 
 f. **Legal Compliance.** Users must at all times comply with all applicable local, state, federal, and international Biometric Data protection laws when collecting, storing, or using Biometric Data, including (as applicable): the Illinois Biometric Information Privacy Act (BIPA); Texas Capture or Use of Biometric Identifier Act (CUBI); California Consumer Privacy Act (CCPA), the EU General Data Protection Regulation (GDPR), and SAG-AFTRA and other union or guild agreements.
 
-g. **Biometric Data Protection and Security.** ACT 3 AI uses reasonable administrative, technical and organizational measures designed to protect Biometric Data and AI-Generated Content on the Platform. Files may be delivered through links, and anyone who has a link may be able to open the file, so share links only with people you trust. No method of storage or transmission is completely secure, and we cannot guarantee absolute security. Retention of Biometric Data will not exceed the duration necessary for authorized use unless otherwise required by law or contract. To run features such as digital actors, character reference images, lip sync, and voices, the Platform sends images, video, and voice recordings containing Biometric Data to the AI Providers listed under Section 2.5, solely for that purpose. ACT 3 AI does not use Biometric Data to train AI models (Section 8). The consent you obtain under Section 13.3(c) must cover this processing.
+g. **Biometric Data Protection and Security.** ACT 3 AI uses reasonable administrative, technical and organizational measures designed to protect Biometric Data and AI-Generated Content on the Platform. Files may be delivered through links, and anyone who has a link may be able to open the file, so share links only with people you trust. No method of storage or transmission is completely secure, and we cannot guarantee absolute security. How long ACT 3 AI keeps Biometric Data, and when we delete it, is described in the Biometric Data section of our Privacy Policy; AI Providers keep the copies they receive under their own terms (Section 2.5). To run features such as digital actors, character reference images, lip sync, and voices, the Platform sends images, video, and voice recordings containing Biometric Data to the AI Providers listed under Section 2.5, solely for that purpose. ACT 3 AI does not use Biometric Data to train AI models (Section 8). The consent you obtain under Section 13.3(c) must cover this processing.
 
 h. **Content Review and Enforcement.** We reserve the right to review Content for compliance with the terms in this Section 13 and may remove or restrict Content that violates these Terms or applicable laws. We may suspend or terminate Accounts that misuse actor Biometric Data or AI-Generated Content. Upon such termination, all copies of such AI-Generated Content using Biometric Data must be destroyed unless retention is legally required.
 
@@ -863,7 +863,7 @@ a. **Managing access and permissions** for Users within your Organization Accoun
 
 b. **Ensuring all Users comply** with these Terms, including Acceptable Use Policies; and
 
-c. **Maintaining the confidentiality** of shared Content, as outlined in [Section 9.4](#94-the-limited-license-you-give-act-3-ai) (The Limited License You Give ACT 3 AI).
+c. **Maintaining the confidentiality** of shared Content.
 
 You acknowledge that Content shared within an Organization Account may be accessible to other authorized Users, and you grant ACT 3 AI the necessary rights to facilitate such collaboration, as described in [Section 9.4](#94-the-limited-license-you-give-act-3-ai) (The Limited License You Give ACT 3 AI).
 
@@ -895,11 +895,11 @@ ACT 3 AI may use automated tools and human review to review certain inputs (e.g.
 
 ### 14.9. Export and Deliverable Formats
 
-The Platform supports export of Your Content through export features, the API, and MCP access, in the formats it supports at the time (for example, video files, Final Draft scripts, images, storyboards, first frames, character sheets, and Sets), for post-production, festival submissions, distribution, or use in other tools. You are responsible for ensuring that exported deliverables comply with third-party specifications (e.g., festival or platform requirements) and any applicable licensing terms for incorporated assets. ACT 3 AI does not guarantee compatibility with all third-party systems or platforms but will provide reasonable support to facilitate exports, as outlined in [Section 19.11](#1911-contact-information) (Communications with ACT 3 AI).
+The Platform supports export of Your Content through export features, the API, and MCP access, in the formats it supports at the time (for example, video files, Final Draft scripts, images, storyboards, first frames, character sheets, and Sets), for post-production, festival submissions, distribution, or use in other tools. You are responsible for ensuring that exported deliverables comply with third-party specifications (e.g., festival or platform requirements) and any applicable licensing terms for incorporated assets. ACT 3 AI does not guarantee compatibility with all third-party systems or platforms but will provide reasonable support to facilitate exports, as outlined in [Section 19.11](#1911-contact-information) (Contact Information).
 
 ### 14.10. Changes to Additional Product Terms
 
-ACT 3 AI reserves the right to modify these Additional Product Terms at any time to reflect changes in our features, technology, or applicable law. We will notify you of material changes via email to the primary email address associated with your Account or through a notice on the Platform, at least 30 days prior to the change taking effect, as described in [Section 19](#19-miscellaneous) (Changes to These Terms). Your continued use of the affected features after such changes constitutes your agreement to the revised terms.
+ACT 3 AI reserves the right to modify these Additional Product Terms at any time to reflect changes in our features, technology, or applicable law. We will notify you of material changes as described in [Section 19.8](#198-complete-agreement-and-changes-to-these-terms) (Changes to These Terms). Your continued use of the affected features after such changes constitutes your agreement to the revised terms.
 
 ## 15. Disclaimer of Warranties
 
@@ -985,7 +985,7 @@ You agree to indemnify, defend, and hold harmless the ACT 3 AI Parties from and 
 
 a. **Your use of the Platform or Service**, including but not limited to your Content (e.g., scripts, set designs, motion capture data) and AI-generated outputs (e.g., videos, storyboards);
 
-b. **Your violation of the Agreement**, including these Terms, our Privacy Policy, our Code of Conduct, or any other applicable policies;
+b. **Your violation of the Agreement**, including these Terms, our Privacy Policy, or any other applicable policies;
 
 c. **Your violation of any third-party rights**, including intellectual property, privacy, or publicity rights;
 
@@ -1013,11 +1013,11 @@ ACT 3 AI does not indemnify, defend or hold harmless you, your Organization, or 
 
 ### 18.1 Binding Arbitration
 
-By creating an Account and using the Services, you agree that any Dispute shall be determined by binding arbitration. Arbitration shall be administered by the American Arbitration Association ("AAA") under its Consumer Arbitration Rules and, where applicable, the AAA Supplementary Procedures for the Resolution of Disputes Involving Small Claims. The arbitration shall be conducted by a single, neutral arbitrator, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction. As used in this Section 18, a "Dispute" is any dispute, action, controversy or claim arising out of or relating to the Agreement, including these Terms, the Platform, the Services, or the breach, termination, enforcement, interpretation, or validity thereof, including the determination of the scope and applicability of this agreement to arbitrate, whether based in contract, tort, statute, fraud, misrepresentation, or any other legal basis.
+If you reside in the United States, by creating an Account and using the Services, you agree that any Dispute, other than the claims and actions listed in Sections 18.5 and 18.9, shall be determined by binding arbitration. Arbitration shall be administered by the American Arbitration Association ("AAA") under its Consumer Arbitration Rules and, where applicable, the AAA Supplementary Procedures for the Resolution of Disputes Involving Small Claims. The arbitration shall be conducted by a single, neutral arbitrator, and judgment on the award rendered by the arbitrator may be entered in any court having jurisdiction. As used in this Section 18, a "Dispute" is any dispute, action, controversy or claim arising out of or relating to the Agreement, including these Terms, the Platform, the Services, or the breach, termination, enforcement, interpretation, or validity thereof, including the determination of the scope and applicability of this agreement to arbitrate, whether based in contract, tort, statute, fraud, misrepresentation, or any other legal basis.
 
 ### 18.2 Governing Law and Location
 
-The arbitration shall take place in Seattle, Washington, unless the parties otherwise agree in writing. The proceedings shall be governed by the laws of the State of Washington, without regard to conflict of law principles. The arbitrator shall be empowered to grant whatever relief would be available in court under law or in equity.
+Any in-person hearing shall take place in the county where you live, unless you and ACT 3 AI agree otherwise in writing. Where the AAA Consumer Arbitration Rules allow, the arbitration may instead be decided on written submissions or by a hearing held by video or telephone. The proceedings shall be governed by the laws of the State of Washington, without regard to conflict of law principles. The arbitrator shall be empowered to grant whatever relief would be available in court under law or in equity.
 
 ### 18.3 No Class Actions
 
@@ -1039,7 +1039,7 @@ b. **Bring an action in small claims court** for disputes or claims within the s
 
 ### 18.6 Informal Dispute Resolution Requirements (IDRR)
 
-For a period of at least 60 days prior to starting any arbitration (or any lawsuit, if an exception to arbitration applies), the User and ACT 3 AI each agree to first engage in informal discussions to attempt to negotiate a resolution of any Dispute to start 10 days after written notice is sent from a party to the other according to the applicable communication method(s) described in this Section 18 for notices. These informal discussions must be concluded either by a resolution agreed to in writing by the parties or by written notice from one party sent 7-10 days prior to the expiration of the 60-day informal dispute resolution period specifically stating each unresolved demand and the basis therefore. ACT 3 AI will send the User notices to the email address or billing address in the User's Account. The User will email notices to: contactus@act3ai.com. The initial notice of a Dispute from a User must include: (a) the full legal name of the User making the claim, (b) the User's username for accessing the User's Account, (c) the email address associated with the User's Account, if any, (d) a description of the nature and basis of each claim, (e) the specific result that is desired, and (f) the ticket or case number if any is provided by ACT 3 AI to track previous attempts to resolve the Dispute.
+For a period of at least 60 days prior to starting any arbitration (or any small claims action under Section 18.5(b)), the User and ACT 3 AI each agree to first engage in informal discussions to attempt to negotiate a resolution of any Dispute to start 10 days after written notice is sent from a party to the other according to the applicable communication method(s) described in this Section 18 for notices. These informal discussions must be concluded either by a resolution agreed to in writing by the parties or by written notice from one party sent 7-10 days prior to the expiration of the 60-day informal dispute resolution period specifically stating each unresolved demand and the basis therefore. ACT 3 AI will send the User notices to the email address or billing address in the User's Account. The User will email notices to: contactus@act3ai.com. The initial notice of a Dispute from a User must include: (a) the full legal name of the User making the claim, (b) the User's username for accessing the User's Account, (c) the email address associated with the User's Account, if any, (d) a description of the nature and basis of each claim, (e) the specific result that is desired, and (f) the ticket or case number if any is provided by ACT 3 AI to track previous attempts to resolve the Dispute.
 
 ### 18.7 Severability of Claims or Remedies
 
@@ -1099,7 +1099,7 @@ Any failure by ACT 3 AI to enforce any provision of this Agreement will not cons
 
 ### 19.8 Complete Agreement and Changes to These Terms
 
-These Terms of Service, together with our Privacy Policy (https://act3ai.com/docs/legal/privacy-policy) and other terms and policies comprising the Agreement, represent the complete and exclusive agreement between you and ACT 3 AI, Inc. regarding the Platform and Service. The Agreement supersedes any prior or contemporaneous agreements, proposals, or communications, whether oral or written, relating to the subject matter of the Agreement, including these Terms, and any confidentiality or nondisclosure agreements. We may make changes to the Agreement from time to time, including to address changes in the use and administration of the Services or the Platform or to comply with the law, by our posting of a revised version to our Website. Changes to Section 18 also follow [Section 18.10](#1810-changes-to-this-section-18), which controls if the two differ.
+These Terms of Service, together with our Privacy Policy (https://act3ai.com/docs/legal/privacy-policy) and other terms and policies comprising the Agreement, represent the complete and exclusive agreement between you and ACT 3 AI, Inc. regarding the Platform and Service. The Agreement supersedes any prior or contemporaneous agreements, proposals, or communications, whether oral or written, relating to the subject matter of the Agreement, including these Terms, and any confidentiality or nondisclosure agreements. We may make changes to the Agreement from time to time, including to address changes in the use and administration of the Services or the Platform or to comply with the law, by our posting of a revised version to our Website. For a material change, we will also tell you by email or by a notice in the Platform before it takes effect. Changes to Section 18 also follow [Section 18.10](#1810-changes-to-this-section-18), which controls if the two differ.
 
 ### 19.9 Prevailing Language
 
