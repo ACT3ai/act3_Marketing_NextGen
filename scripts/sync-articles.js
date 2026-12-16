@@ -746,8 +746,10 @@ llms.push("");
       catalog.creditsPerDollar.toLocaleString("en-US") + " credits = $1), and unused credits " +
       "roll into a capped rollover bank. " +
       // Same sentence as SAME_ON_EVERY_PLAN in site/data/planFacts.ts.
-      "Every plan, including Free, can use every AI model and 4K upscale. Plans differ only in credits a " +
-      "month, rollover bank and cloud storage. Full table: https://act3ai.com/pricing . Current prices: " +
+      "Every plan, including Free, can use every AI model and 4K upscale on the web. The ACT 3 desktop app " +
+      "needs a paid plan. Otherwise plans differ only in credits a month, rollover bank and cloud storage. " +
+      "Full table: https://act3ai.com/pricing . Every model's price: " + catalog.plansPage + "?tab=pricing-details . " +
+      "Current prices: " +
       catalog.plansPage,
   );
   llms.push("");

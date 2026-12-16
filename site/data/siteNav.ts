@@ -23,6 +23,8 @@ export const LINKS = {
   signup: "https://app.act3ai.com/signup/",
   signin: "https://app.act3ai.com/signin/",
   plans: "https://app.act3ai.com/settings/plans/",
+  /** The app's Pricing details tab: every model's price per image and per second, from the live catalog. */
+  modelPrices: "https://app.act3ai.com/settings/plans/?tab=pricing-details",
   youtube: "https://www.youtube.com/@ACT3AI",
   docs: "https://documentation.act3ai.com/",
   x: "https://x.com/act3ai",
