@@ -68,7 +68,7 @@ Below we detail the information we collect through each of these channels:
 
 **Essential Cookies and Similar Tracking Technologies**: We use cookies and similar technologies to provide essential functionality like storing settings and recognizing you while using our Services.
 
-**Non-essential Cookies**: Depending on your jurisdiction, we may use online analytics products that use cookies to help us analyze how people use our Services and to enhance your experience. In some jurisdictions, we only use non-essential cookies after obtaining your consent.
+**Non-essential Cookies**: Depending on your jurisdiction, we may use online analytics products that use cookies to help us analyze how people use our Services and to enhance your experience.
 
 **Email Marketing Interactions**: Our emails may have web beacons that offer information on your device type, email client, email reception, opens, and link clicks.
 
@@ -77,6 +77,8 @@ Below we detail the information we collect through each of these channels:
 **Service Usage Information**: We collect data about your interactions with the Services, such as IP address, device information, session details, date and time of requests, device type and ID, operating system and application version, and performance of specific features or Services.
 
 **Error Session Replays**: To find and fix errors, our error-monitoring provider (Sentry) records a replay of a sample of web-app sessions, showing page layout, clicks and navigation. Text on the page is masked and images and videos are blocked in these replays.
+
+**Product Analytics and Session Replays**: To see how people use our Services and to find and fix problems, we run a product analytics service (PostHog) on our own servers. It records the pages you visit, your clicks (including clicks that get no response), errors you run into, steps such as creating a Project or a first video, and a replay of your sessions in our web and desktop apps. This data is linked to your user ID, not to your name or email, and is stored with your IP address and an approximate location derived from it. Replays show our interface, the names of your Projects and of what they contain (such as scenes, shots, sets and characters), and the images and videos in them. Replays are set up to mask what you type, the text you write (such as scripts, prompts, descriptions, notes and chat), the names and email addresses of people and organizations, and credentials. Our staff use this data only to fix problems and improve the Services, and we do not sell it or give it to third parties for their own use. We keep analytics events for up to 12 months and replays for up to 90 days.
 
 **Website Usage Data**: We automatically log data about your Website interactions, including the referring site, date and time of visit, pages viewed, and links clicked.
 
@@ -172,6 +174,7 @@ If your ACT 3 account has private Projects, you control the access to that infor
 - **To assist the Project owner with a support matter**
 - **To maintain the integrity of the Services**
 - **To fix and improve the Services' prompts, templates and quality checks**
+- **To fix problems and improve the Services by viewing the product analytics and session replays described under Product Analytics and Session Replays above, which may show the names of your Projects and of what they contain, and the images and videos in them**
 - **To comply with our legal obligations if we have reason to believe the contents are in violation of the law**
 
 ## Lawful Bases for Processing Personal Data (Applicable to EEA and UK End Users)
@@ -265,12 +268,12 @@ The table below provides additional information about how we use different types
 You have several options to disable non-essential cookies:
 
 **1 – On ACT 3 websites**
-- Turn on Do Not Track or Global Privacy Control in your browser, as described below.
+- Turn on Global Privacy Control in your browser, as described below.
 
 **2 – Generally for all websites**
 You can control the cookies you encounter on the web using a variety of widely-available tools. For example:
 
-- If your browser sends a Do Not Track (DNT) signal, ACT 3 will not set non-essential cookies and will not load third party resources which set non-essential cookies.
+- Do Not Track (DNT): our web and desktop apps do not change what they collect when your browser sends a DNT signal. Our marketing website does not load Google Analytics when your browser sends a DNT or Global Privacy Control signal.
 - Many browsers provide cookie controls which may limit the types of cookies you encounter online. Check out the documentation for your browser to learn more.
 - If you enable a browser extension designed to block tracking, such as Privacy Badger, non-essential cookies set by a website or third parties may be disabled.
 - If you enable a browser extension designed to block unwanted content, such as uBlock Origin, non-essential cookies will be disabled to the extent that content that sets non-essential cookies will be blocked.
