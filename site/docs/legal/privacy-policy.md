@@ -68,7 +68,7 @@ Below we detail the information we collect through each of these channels:
 
 **Essential Cookies and Similar Tracking Technologies**: We use cookies and similar technologies to provide essential functionality like storing settings and recognizing you while using our Services.
 
-**Non-essential Cookies**: Depending on your jurisdiction, we may use online analytics products that use cookies to help us analyze how people use our Services and to enhance your experience. For some signed-in users this includes Microsoft Clarity session recordings, linked to a pseudonymous user ID rather than your name or email. We never record a browser that sends a Do Not Track or Global Privacy Control signal. In some jurisdictions, we only use non-essential cookies after obtaining your consent.
+**Non-essential Cookies**: Depending on your jurisdiction, we may use online analytics products that use cookies to help us analyze how people use our Services and to enhance your experience. In some jurisdictions, we only use non-essential cookies after obtaining your consent.
 
 **Email Marketing Interactions**: Our emails may have web beacons that offer information on your device type, email client, email reception, opens, and link clicks.
 
