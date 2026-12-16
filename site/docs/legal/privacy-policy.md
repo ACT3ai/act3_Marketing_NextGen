@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised December 15, 2026**
+**Effective as of July 1, 2025 · Last revised December 16, 2026**
 
 ## Welcome
 
@@ -70,7 +70,7 @@ Below we detail the information we collect through each of these channels:
 
 **Essential Cookies and Similar Tracking Technologies**: We use cookies and similar technologies to provide essential functionality like storing settings and recognizing you while using our Services.
 
-**Non-essential Cookies**: Depending on your jurisdiction, we may use online analytics products that use cookies to help us analyze how de-identified users use our Services and to enhance your experience. We may also employ third-party cookies to gather data for interest-based advertising. In some jurisdictions, we only use non-essential cookies after obtaining your consent.
+**Non-essential Cookies**: Depending on your jurisdiction, we may use online analytics products that use cookies to help us analyze how people use our Services and to enhance your experience. For some signed-in users this includes Microsoft Clarity session recordings, linked to a pseudonymous user ID rather than your name or email. We never record a browser that sends a Do Not Track or Global Privacy Control signal. We may also employ third-party cookies to gather data for interest-based advertising. In some jurisdictions, we only use non-essential cookies after obtaining your consent.
 
 **Email Marketing Interactions**: Our emails may have web beacons that offer information on your device type, email client, email reception, opens, and link clicks.
 
@@ -315,7 +315,7 @@ These rights are common to the US State privacy laws:
 
 ### Notice of Collection of Personal Information
 
-We may collect various categories of personal information about our website visitors and users of "Services" which includes ACT 3 applications, software, products, or services. That information includes identifiers/contact information, demographic information, payment information, commercial information, internet or electronic network activity information, geolocation data, audio, electronic, visual, or similar information, and inferences drawn from such information.
+We may collect various categories of personal information about our website visitors and users of "Services" which includes ACT 3 applications, software, products, or services. That information includes identifiers/contact information, demographic information, payment information, commercial information, internet or electronic network activity information, geolocation data, audio, electronic, visual, or similar information, biometric information (faces and voices in images and voice recordings you upload or generate), and inferences drawn from such information.
 
 We collect this information for various purposes. This includes identifying accessibility gaps and offering targeted support, fostering diversity and representation, providing services, troubleshooting, conducting business operations such as billing and security, improving products and supporting research, communicating important information, ensuring personalized experiences, and promoting safety and security.
 
@@ -331,13 +331,15 @@ To opt out of the sharing of your personal information, email us at contactus@ac
 
 We also make the following disclosures for purposes of compliance with California privacy law:
 
-- We collected the following categories of personal information in the last 12 months: identifiers/contact information, demographic information (such as gender), payment card information associated with you, commercial information, Internet or other electronic network activity information, geolocation data, audio, electronic, visual or similar information, and inferences drawn from the above.
+- We collected the following categories of personal information in the last 12 months: identifiers/contact information, demographic information (such as gender), payment card information associated with you, commercial information, Internet or other electronic network activity information, geolocation data, audio, electronic, visual or similar information, biometric information (see Biometric Data above), and inferences drawn from the above.
 
 - The sources of personal information from whom we collected are: directly from you, automatically or from third parties.
 
 - The business or commercial purposes of collecting personal information are as summarized above and in our Privacy Statement under Processing Purposes.
 
-- We disclosed the following categories of personal information for a business purpose in the last 12 months: identifiers/contact information, demographic information (such as gender and rough geographic location), payment information, commercial information, Internet or other electronic network activity information, geolocation data, audio, electronic, visual or similar information, and inferences drawn from the above. We disclosed each category to third-party business partners and service providers, third-party sites or platforms such as social networking sites, and other third parties as described in the Sharing of Personal Data section of our Privacy Statement.
+- We disclosed the following categories of personal information for a business purpose in the last 12 months: identifiers/contact information, demographic information (such as gender and rough geographic location), payment information, commercial information, Internet or other electronic network activity information, geolocation data, audio, electronic, visual or similar information, biometric information (only to the AI Providers that generate Outputs from it and to our hosting and storage providers), and inferences drawn from the above. We disclosed each category to third-party business partners and service providers, third-party sites or platforms such as social networking sites, and other third parties as described in the Sharing of Personal Data section of our Privacy Statement.
+
+- **Sensitive personal information:** the biometric information above is sensitive personal information under California law. We use and disclose it only to provide and support the Services you request. We do not use it to infer characteristics about you, and we do not sell or share it.
 
 - As defined by applicable law, we "shared" the following categories of personal information in the last 12 months: identifiers/contact information, Internet or other electronic network activity information, and inferences drawn from the above. We shared each category to or with advertising networks, data analytics providers, and social networks.
 
