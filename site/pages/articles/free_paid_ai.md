@@ -88,7 +88,7 @@ Be fair about the other side: for a single clip, a free prompt-to-video tool is 
 
 1. **Start on the free tier and hit a real wall.** Do not guess which limit binds first — find out.
 2. **Prototype at Draft quality.** Quality tiers are priced separately; iterate cheap, finish expensive.
-3. **Watch the cost display.** Every credit-consuming action shows its exact price before you commit, and the render queue shows predicted spend.
+3. **Watch the cost display.** Every credit-consuming action shows its exact price before you commit, and member credit budgets cap what each person can spend.
 4. **Cancel bad jobs.** The progress panel lets you cancel a running job and reclaim credits.
 5. **Match the tier to the constraint that is actually blocking you** — watermark, rights, storage, or volume — not to the feature list.
 6. **Keep projects you care about on a paid plan**, where you get rollover and more storage.

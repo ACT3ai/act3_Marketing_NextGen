@@ -110,7 +110,7 @@ The dependency graph and calc engine exist to prevent that: a change to a story 
 
 **How do teams control the cost of daily rebuilds?**
 
-Use lower quality tiers for daily review passes, lock approved sections so they are not regenerated, and use the render queue's predicted-spend view plus the Use Credits permission to gate who can trigger a full run.
+Use lower quality tiers for daily review passes, lock approved sections so they are not regenerated, and use member credit budgets plus the Use Credits permission to gate who can trigger a full run.
 
 **Who is this workflow for?**
 

@@ -84,7 +84,7 @@ For an agency, that changes the client conversation from "we'll have revisions n
 |---|---|
 | Concept + script, 1–2 weeks | Script expansion in a session; client sees structure same day |
 | Storyboard, 1 week | Auto-computed shot list with cinematography attached |
-| Production, 2–4 weeks | Generation runs; render queue shows cost before approval |
+| Production, 2–4 weeks | Generation runs; each job shows its credit cost before it runs |
 | Revision rounds, 1–2 weeks each | Same-day rebuild from feedback |
 | Assembly + delivery, 1 week | Automatic assembly; export to Premiere, EDL, 4K ProRes |
 
@@ -144,7 +144,7 @@ The Organization legally owns all projects, content, and generated assets per th
 
 **How do we control spend across many concurrent projects?**
 
-Credits are pooled per Organization with "Use Credits" as a separate permission, every job is queued with predicted spend for approval, exact credit cost appears on the button before you commit, and canceling a running job reclaims credits instantly.
+Credits are pooled per Organization with "Use Credits" as a separate permission, member credit budgets cap each person's spend, exact credit cost appears on the button before you commit, and canceling a running job reclaims credits instantly.
 
 **Does this work with our existing post pipeline?**
 

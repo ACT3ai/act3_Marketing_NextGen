@@ -99,7 +99,7 @@ Runway and its peers price by generation. ACT 3 AI is a SaaS subscription with m
 | Pro | $175 | 70,000 |
 | Enterprise | Contact | High volume |
 
-Exact credit cost is displayed before every generation, with quality tiers priced separately, a render queue that shows predicted spend before jobs run, and a cancel that reclaims credits.
+Exact credit cost is displayed before every generation, with quality tiers priced separately, member credit budgets that cap what each person can spend, and a cancel that reclaims credits.
 
 ## FAQ
 

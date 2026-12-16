@@ -81,14 +81,14 @@ Published plan tiers:
 | Free | $0 | 800 | 0 | Try it out |
 | Creator | $49 | 19,600 | 49,000 | Regular production |
 | Pro | $175 | 70,000 | 175,000 | Higher volume |
-| Enterprise | Contact | High volume | High | Custom quote, unlimited storage |
+| Enterprise | Contact | High volume | High | Custom quote, high cloud storage |
 
 Credits are consumed by resource-intensive actions: AI script and story generation, generative video shots, 3D set rendering, and text-to-speech. Cheaper actions — planning, editing, restructuring — do not carry the weight that rendering does.
 
 Three things in the product exist specifically to keep spend predictable:
 
 - **Cost is displayed before the action.** Generate buttons carry the exact number, e.g. "Generate [40 Credits]", and where multiple quality levels are available each is priced separately so you can choose a draft pass deliberately.
-- **A render queue with cost estimation.** Every generation job is queued with its predicted spend, so a team can approve or postpone based on budget rather than discovering the bill later.
+- **Member credit budgets.** Each person's spend has a hard cap, and the exact credit cost shows before every job, so nobody discovers the bill later.
 - **Cancel and reclaim.** The progress panel shows live logs and percentage complete, with a cancel button that reclaims credits.
 
 Unused credits roll into a rollover bank up to each plan's cap, about two and a half months of that plan's credits. Anything above the cap is forfeited.

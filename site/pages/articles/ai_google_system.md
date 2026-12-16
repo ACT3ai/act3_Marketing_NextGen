@@ -104,7 +104,7 @@ Model access is typically priced per generation. ACT 3 AI is a SaaS subscription
 | Pro | $175 | 70,000 |
 | Enterprise | Contact | High volume |
 
-Every generate action shows its exact credit cost before you commit, with quality levels priced separately (draft through 4K), a render queue showing predicted spend, and a cancel that reclaims credits instantly.
+Every generate action shows its exact credit cost before you commit, with quality levels priced separately (draft through 4K), member credit budgets that cap what each person can spend, and a cancel that reclaims credits instantly.
 
 ## FAQ
 

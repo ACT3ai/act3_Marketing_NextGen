@@ -91,7 +91,7 @@ That is supported by the parts of the platform that make mass generation surviva
 - **Dialogue and performance.** Built-in text-to-speech generates spoken lines from the script and drives lipsync; markerless motion capture pulls full-body performance from ordinary video with no suit or specialist hardware.
 - **Festival-facing output.** Cloud rendering produces ProRes masters per shot, scene, or episode, with export bridges to Premiere and DaVinci Resolve.
 
-On cost, plans start at a $0 Free plan (800 credits), through Creator at $49 (19,600 credits) and Pro at $175 (70,000 credits), larger Editions from $395, and Enterprise on request. Every plan allows commercial use. Every generation action shows its exact credit cost before you commit, and the render queue shows predicted spend — which is how you keep a feature inside a fixed budget instead of discovering the number afterwards.
+On cost, plans start at a $0 Free plan (800 credits), through Creator at $49 (19,600 credits) and Pro at $175 (70,000 credits), larger Editions from $395, and Enterprise on request. Every plan allows commercial use. Every generation action shows its exact credit cost before you commit, and member credit budgets cap what each person can spend — which is how you keep a feature inside a fixed budget instead of discovering the number afterwards.
 
 **If your bottleneck is your own time rather than money**, ACT 3 offers an optional Assistant Director Team package: our team takes your feedback and makes the movie happen, for part or all of the production. That is the route for a writer who has a script and no intention of becoming a full-time operator.
 

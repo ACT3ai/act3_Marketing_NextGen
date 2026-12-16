@@ -134,7 +134,7 @@ Yes — export 16:9, 9:16, and 1:1 from the same production, plus captions and d
 
 **What does it cost?**
 
-ACT 3 AI is a subscription with metered credits. Plans start with Free ($0), then Creator ($49/month), Pro ($175/month) and Enterprise, with larger Editions from $395/month. Every generate action shows its credit cost before you click, and the render queue shows predicted spend so a team can approve or postpone jobs.
+ACT 3 AI is a subscription with metered credits. Plans start with Free ($0), then Creator ($49/month), Pro ($175/month) and Enterprise, with larger Editions from $395/month. Every generate action shows its credit cost before you click, and member credit budgets cap what each person can spend.
 
 **Can I use the output commercially?**
 

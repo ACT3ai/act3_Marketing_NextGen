@@ -58,7 +58,7 @@ ACT 3 AI's permission levels are granular enough to model a real unit. Here is a
 | Studio exec / client reviewer | Read | Watches and comments, changes nothing |
 | Production accountant | Billing | Subscription, invoices, payment method only |
 
-The important design detail: **Use Credits is a separate permission from Run AI.** Resource control is decoupled from creative access, which is how you let a director iterate freely on drafts while keeping the expensive quality tiers behind a smaller group. Every generation shows its exact credit cost before commit — "Generate [40 Credits]", or quality options priced side by side — and a render queue shows predicted spend so the team approves or postpones based on budget.
+The important design detail: **Use Credits is a separate permission from Run AI.** Resource control is decoupled from creative access, which is how you let a director iterate freely on drafts while keeping the expensive quality tiers behind a smaller group. Every generation shows its exact credit cost before commit — "Generate [40 Credits]", or quality options priced side by side — and member credit budgets cap what each person can spend.
 
 Alongside permissions: multi-tenant security with isolated per-company workspaces, optional SAML SSO, invitation-only project access, per-character permissions, and immediate access revocation when a member is removed.
 
@@ -116,7 +116,7 @@ Collaboration is per-Organization with invited members and role-based permission
 
 **Can I stop a team member from burning render credits?**
 
-Yes. "Use Credits" is its own permission, separate from "Run AI" and from editing. Combined with per-action cost display and the render queue's predicted spend, budget control is explicit rather than hopeful.
+Yes. "Use Credits" is its own permission, separate from "Run AI" and from editing. Combined with per-action cost display and member credit budgets capping what each person can spend, budget control is explicit rather than hopeful.
 
 **How do external reviewers or clients see the work without touching it?**
 

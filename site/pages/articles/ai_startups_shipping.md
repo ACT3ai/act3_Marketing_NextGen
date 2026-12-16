@@ -121,7 +121,7 @@ Yes — one-click export to 16:9, 9:16, and 1:1 from the same piece.
 
 **How do I control costs while experimenting?**
 
-Render at the lowest quality tier first, watch the whole cut, then upgrade only the shots that survive. Every action shows its credit cost before you commit, and the render queue estimates spend.
+Render at the lowest quality tier first, watch the whole cut, then upgrade only the shots that survive. Every action shows its credit cost before you commit, and member credit budgets cap what each person can spend.
 
 **Is my content private?**
 

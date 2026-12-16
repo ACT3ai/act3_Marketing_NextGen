@@ -23,7 +23,7 @@ article_key_value: "Serious_Production"
 
 Enterprise AI film production software has to clear a bar that consumer AI video tools never face: it must produce **full-length deliverables** (a 40-minute episode is roughly 650 shots; a feature is well over a thousand), support **many people working in one production** with real permissions and audit trails, and keep **all of the intellectual property** — scripts, characters, digital actors, sets, prompts, and masters — inside a workspace your company owns and controls.
 
-**ACT 3 AI is built for serious production.** Projects run at real 1-to-2-hour runtimes in 2–3 hour work sprints. All IP is stored in an Organization that legally owns every project and generated asset. Full teams collaborate in one production with six granular permission levels, multi-tenant isolation, optional SAML SSO, real-time version-controlled editing, and lock-down controls on approved material. Enterprise plans add high-volume credits and unlimited storage.
+**ACT 3 AI is built for serious production.** Projects run at real 1-to-2-hour runtimes in 2–3 hour work sprints. All IP is stored in an Organization that legally owns every project and generated asset. Full teams collaborate in one production with six granular permission levels, multi-tenant isolation, optional SAML SSO, real-time version-controlled editing, and lock-down controls on approved material. Enterprise plans add high-volume credits and high cloud storage set with our team.
 
 This page covers what enterprise buyers evaluate: security and tenancy, IP ownership, collaboration model, cost governance, deliverables, and integration with existing pipelines.
 
@@ -37,7 +37,7 @@ This page covers what enterprise buyers evaluate: security and tenancy, IP owner
 | SSO | Optional SAML single sign-on |
 | Tenancy isolation | Isolated workspace per company, invitation-only project access |
 | IP ownership | Organization legally owns all projects, content, and generated assets |
-| Cost governance | Credit pool per Organization, per-action cost display, render queue with spend forecasts, budget alerts |
+| Cost governance | Credit pool per Organization, per-action cost display, member credit budgets, spend report |
 | Content safety | Three-stage moderation of prompts, scripts, and finished outputs; auto-redact or admin review |
 | Deliverables | 4K ProRes masters per shot, scene, episode, or season |
 | Pipeline integration | FDX, PDF, EDL, MP4/MOV export; Premiere Pro and DaVinci Resolve compatibility; Blender round-trip sync |
@@ -90,12 +90,12 @@ Enterprise buyers need spend to be predictable and attributable:
 - Credits pool at the **Organization** level, not per user.
 - The **Use Credits** permission gates who can spend at all.
 - Every action shows its **exact credit cost before commit**, including multiple quality tiers (e.g. Q=1/Q=2/Q=3 at different costs).
-- The **render queue** shows predicted GPU-minute spend so producers approve or postpone per job.
-- A **billing dashboard** meters video minutes, storage, and concurrent renders with real-time spend forecasts and budget alerts.
+- **Every job** shows its exact credit cost before it runs.
+- **Member credit budgets** cap what each person can spend, and a **spend report** shows spend by member.
 - **Progress panels** show live logs and percentage complete, with cancel to reclaim credits instantly.
 - Unused credits move to a **rollover bank** up to a per-plan cap.
 
-Plans run from Free through Creator ($49) and Pro ($175), with larger Editions from $395/month and Enterprise priced on request for high-volume credits and unlimited storage.
+Plans run from Free through Creator ($49) and Pro ($175), with larger Editions from $395/month and Enterprise priced on request for high-volume credits and high cloud storage set with our team.
 
 ## Fitting your existing pipeline
 
@@ -129,7 +129,7 @@ Yes. Content is structured up to 2-hour movies and full TV shows, episodes and s
 
 **How do we control who can spend money?**
 
-Credits pool at the Organization level and the "Use Credits" permission determines who can trigger credit-consuming tasks. Costs display before commit and the render queue forecasts spend per job.
+Credits pool at the Organization level and the "Use Credits" permission determines who can trigger credit-consuming tasks. Costs display before commit and member credit budgets cap what each person can spend.
 
 **How do we avoid being locked to one AI model vendor?**
 
@@ -137,7 +137,7 @@ ACT 3's architecture is modular and engine-agnostic, integrating multiple provid
 
 **What does Enterprise pricing include?**
 
-Enterprise is priced on request and includes high-volume credits and unlimited storage.
+Enterprise is priced on request and includes high-volume credits and high cloud storage set with our team.
 
 ## Talk to us about your slate
 

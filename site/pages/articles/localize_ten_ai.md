@@ -115,7 +115,7 @@ Localized creative is where brand risk concentrates, so build the checks in:
 - **Translation quality is your input, not the platform's output.** Bring real translators or a transcreation partner. Machine translation of ad copy produces ads that are grammatically correct and commercially dead.
 - **Synthetic voice is not always the right choice.** For premium brand work in a major market, a human VO recorded against the generated picture may be worth the spend. The pipeline accommodates supplied audio clips for lipsync.
 - **Culture is more than language.** Gestures, colors, casting, and humor localize separately from words. Ten language versions of a culturally-Anglo ad are still one culturally-Anglo ad.
-- **Generation is metered.** Ten versions means more delivered minutes. Cost is displayed before every job and the render queue shows predicted spend, but plan the budget for market count.
+- **Generation is metered.** Ten versions means more delivered minutes. Cost is displayed before every job and member credit budgets cap what each person can spend, but plan the budget for market count.
 
 ---
 

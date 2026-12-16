@@ -71,7 +71,7 @@ Marketing teams don't buy single-seat tools. Check for real multi-user structure
 ### 5. Cost transparency
 Metered AI spend goes sideways fast if the meter is invisible.
 
-*Look for:* cost shown before the job runs, a render queue with estimates, live spend visibility, and cancel-to-refund. ACT 3 AI displays exact credit cost on the button (for example "Generate [40 Credits]"), offers multiple quality/price options per generation, queues every job with predicted spend for approval, and its progress panel lets you cancel and reclaim credits instantly. Published plans: Free $0, Creator $49, Pro $175, larger Editions from $395, Enterprise on request.
+*Look for:* cost shown before the job runs, spending caps per person, a spend report, and cancel-to-refund. ACT 3 AI displays exact credit cost on the button (for example "Generate [40 Credits]"), offers multiple quality/price options per generation, caps each member's spend with a credit budget, and its progress panel lets you cancel and reclaim credits instantly. Published plans: Free $0, Creator $49, Pro $175, larger Editions from $395, Enterprise on request.
 
 ### 6. Rights and ownership
 Get this in writing before the pilot, not after the campaign.

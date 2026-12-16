@@ -105,9 +105,9 @@ Training content touches legal, HR, and compliance, so the platform controls mat
 - **Three-stage content moderation.** Prompts scanned before generation, scripts before production, outputs before download, with auto-redaction or admin review.
 - **Lock-down controls.** Project owners freeze approved pages, scenes, and shots as read-only, so a signed-off compliance module cannot be silently altered.
 - **Version control.** Full change history with accepted-versus-proposed versions and rollback — which is exactly what an auditor asks for when they want to know what the module said in Q2.
-- **Cost governance.** Exact credit cost displayed before every action, render queue with predicted spend, real-time forecasts, and budget alerts.
+- **Cost governance.** Exact credit cost displayed before every action, member credit budgets, a spend report, and credits back on a failed job.
 
-Enterprise plans add high-volume credits and unlimited storage, with pricing quoted individually; the published plans run Free, Creator at $49/month and Pro at $175/month, and every plan allows commercial use.
+Enterprise plans add high-volume credits and high cloud storage set with our team, with pricing quoted individually; the published plans run Free, Creator at $49/month and Pro at $175/month, and every plan allows commercial use.
 
 ---
 

@@ -74,7 +74,7 @@ Use this as your evaluation checklist for any automated video production softwar
 - **Does it produce a structure you can edit?** A beat/scene/shot tree you can reorder and revise is worth far more than a flat list of generated clips you have to re-prompt one by one.
 - **Does it hold a character's look and wardrobe steady?** ACT 3 AI trains a per-character LoRA behind the scenes so a character looks identical across dozens of renders, and wardrobe items are described per scene ("Evening Party", "Working in Office").
 - **Can non-engineers drive it?** The platform is built for storytellers rather than node graphs, with persona-aware layouts for writer, director, and actor views.
-- **Is cost visible before you commit?** ACT 3 AI shows an exact credit cost on the generate button and in a render queue before a job runs, with a progress panel and a cancel that reclaims credits.
+- **Is cost visible before you commit?** ACT 3 AI shows an exact credit cost on the generate button before a job runs, with a progress panel and a cancel that reclaims credits.
 - **Does it export where your team already works?** FDX, PDF, EDL, MP4/MOV, plus shot-list export to Adobe Premiere and round-trip Blender sync for anyone doing custom 3D.
 - **Does it fit team governance?** Organization-level workspaces own the projects and the IP, with granular permissions — Read, Modify, Run AI, Use Credits, Billing, Owner — so you can let a junior edit scripts without letting them burn the credit pool.
 
@@ -87,7 +87,7 @@ ACT 3 AI is a SaaS subscription with metered usage. Credits are consumed by reso
 | Free | $0 | 800 | Try it out (50 MB storage) |
 | Creator | $49 | 19,600 | 50 GB storage |
 | Pro | $175 | 70,000 | 740 GB storage |
-| Enterprise | Contact | High volume | Unlimited storage |
+| Enterprise | Contact | High volume | High cloud storage |
 
 For a marketing team, the practical variable is monthly credits, not the sticker price — every plan can use every video model, so the credit allotment is what makes a weekly cadence work.
 

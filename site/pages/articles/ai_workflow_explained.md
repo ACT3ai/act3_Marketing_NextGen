@@ -95,7 +95,7 @@ All of the above collapses into a **"Mega Prompt"** — narrative, style, camera
 
 Operationally this stage is a queue, and a studio should treat it like one:
 
-- Every job queues with **predicted spend** shown before approval.
+- Every job shows its **exact credit cost** before you commit, and member credit budgets cap what each person can spend.
 - Jobs run **asynchronously** on dedicated GPU nodes so the UI stays responsive.
 - A **progress and cancelation panel** shows live logs, percentage complete, and credits consumed; canceling reclaims credits instantly.
 - Render profiles link shots to visual modes and technical parameters — resolution, frame rate, quality tier (Draft, Medium, High, 4K).
@@ -143,7 +143,7 @@ Per-character LoRA models trained behind the scenes, digital actor casting locke
 
 **What are the biggest cost drivers?**
 
-Quality level, resolution, and video length for generation; script complexity and length for AI story work; plus 3D set and prop generation and ancillary services like TTS and upscaling. Costs display before each action, and jobs queue with predicted spend for approval.
+Quality level, resolution, and video length for generation; script complexity and length for AI story work; plus 3D set and prop generation and ancillary services like TTS and upscaling. Costs display before each action, and member credit budgets cap what each person can spend.
 
 **Can a studio run this with existing crew roles?**
 
