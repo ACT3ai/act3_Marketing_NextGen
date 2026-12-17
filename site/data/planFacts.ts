@@ -27,10 +27,12 @@ export const count = (n: number): string => n.toLocaleString("en-US");
 /** "500 credits = $1". */
 export const CREDIT_RATE = `${count(CREDITS_PER_DOLLAR)} credits = $1`;
 
-/** What is the same on every plan. Plans differ only in credits, roll-over bank and storage.
- *  scripts/sync-articles.js writes the same sentence into llms.txt; keep the two in step. */
+/** What is the same on every plan, and the one other difference: the desktop app needs a paid plan (Bryan
+ *  2026-11-14, login_desktop.mdx §15; Rafin 2026-12-16, contract public_pricing_pages plans_differ_only_claim).
+ *  scripts/sync-articles.js writes the same sentence into llms.txt, and the app's Pricing details says it too
+ *  (planLadder.ts SAME_ON_EVERY_PLAN); keep the three in step. */
 export const SAME_ON_EVERY_PLAN =
-  "Every plan, including Free, can use every AI model and 4K upscale. Plans differ only in credits a month, rollover bank and cloud storage.";
+  "Every plan, including Free, can use every AI model and 4K upscale on the web. The ACT 3 desktop app needs a paid plan. Otherwise plans differ only in credits a month, rollover bank and cloud storage.";
 
 export function plan(name: string): Plan {
   const p = PLANS.find((x) => x.name === name);
