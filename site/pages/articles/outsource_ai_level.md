@@ -77,7 +77,7 @@ You can take all of that or any slice of it. Many teams keep creative direction 
 
 **Nothing is stranded.** Version-controlled collaboration with full change history, lock-down controls for approved material, and standard exports (EDL, MP4/MOV, ProRes) with handoff to Premiere Pro and DaVinci Resolve mean the work is portable from day one.
 
-**Cost is visible.** ACT 3 is a metered SaaS product: every credit-consuming action shows its cost before it runs, the render queue displays predicted spend for approval, and the Billing permission keeps financial control where it belongs.
+**Cost is visible.** ACT 3 is a metered SaaS product: every credit-consuming action shows its cost before it runs, member credit budgets cap what each person can spend, and the Billing permission keeps financial control where it belongs.
 
 ## How to decide what to hand off
 

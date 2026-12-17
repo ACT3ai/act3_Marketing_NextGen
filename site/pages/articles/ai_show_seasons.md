@@ -101,7 +101,7 @@ Approved shots stitch into scenes and episodes automatically with transitions an
 
 ## Commercial model
 
-ACT 3 is a SaaS subscription with credit-metered generation. Plans scale by monthly credits, rollover bank and storage (every plan gets every model), from a free plan through Creator ($49) and Pro ($175), larger Editions starting at $395/month, and Enterprise pricing on request with high-volume credits and unlimited storage. Every generation shows its credit cost before you commit, and the render queue shows predicted spend so producers can approve or postpone.
+ACT 3 is a SaaS subscription with credit-metered generation. Plans scale by monthly credits, rollover bank and storage (every plan gets every model), from a free plan through Creator ($49) and Pro ($175), larger Editions starting at $395/month, and Enterprise pricing on request with high-volume credits and high cloud storage set with our team. Every generation shows its credit cost before you commit, and member credit budgets cap what each person can spend.
 
 **Want production help, not just software?** The optional ACT 3 Assistant Director Team package puts our team on your show — you provide the script and the feedback, and we make the episodes happen, for part or all of the production.
 
@@ -129,7 +129,7 @@ Your Organization owns all projects, content, and generated assets per the Terms
 
 **How do we control spend across a season?**
 
-Credits are pooled at the Organization level, the "Use Credits" permission gates who can spend, every action displays its cost before commit, and the render queue forecasts spend per job.
+Credits are pooled at the Organization level, the "Use Credits" permission gates who can spend, every action displays its cost before commit, and member credit budgets cap what each person can spend.
 
 ## Start your season
 

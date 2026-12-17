@@ -72,7 +72,7 @@ The single value here: **the script is the source of truth, and everything downs
 
 **Security.** Multi-tenant isolation with walled-off datasets, optional SAML SSO, and invitation-only project access. The Organization legally owns all projects and generated assets under the Terms of Service.
 
-**Cost predictability.** Every generate action displays its exact credit cost before commit, quality tiers are priced separately (`Q=1 C=80`, `Q=2 C=200`, `Q=3 C=400`), and the render queue estimates spend so a manager approves or postpones.
+**Cost predictability.** Every generate action displays its exact credit cost before commit, quality tiers are priced separately (`Q=1 C=80`, `Q=2 C=200`, `Q=3 C=400`), and member credit budgets cap what each person can spend.
 
 ## Pricing
 
@@ -82,7 +82,7 @@ The single value here: **the script is the source of truth, and everything downs
 | Creator | $49 | 19,600 | 49,000-credit rollover bank, 50 GB storage |
 | Pro | $175 | 70,000 | 175,000-credit rollover bank, 740 GB storage |
 | Editions | from $395 | 158,000+ | Higher-volume teams |
-| Enterprise | Custom | High volume | Unlimited storage |
+| Enterprise | Custom | High volume | High cloud storage |
 
 Every plan allows commercial use. Planning, structuring, and script work cost far fewer credits than generation — video is the cost — so the efficient pattern is to iterate the narrative freely, render the whole piece at draft quality, watch it, then finish only the surviving shots.
 

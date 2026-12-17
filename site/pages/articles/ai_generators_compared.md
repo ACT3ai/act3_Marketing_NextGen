@@ -68,7 +68,7 @@ ACT 3 AI is a hosted web app for script-to-screen video production. Its mission 
 
 **What it automates after the shot:** built-in text-to-speech generates spoken lines from the script and embeds them into the rendered timeline, driving lipsync duration. Approved shots are stitched with automatic transitions and audio into a production-ready cut. Exports cover 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagram, plus EDL and MP4/MOV for handoff.
 
-**Governance a marketing team actually needs:** brand consistency through per-character LoRA training and uploaded style images as a visual reference for sets; three-stage content moderation scanning prompts, scripts, and finished outputs; granular permissions (Read, Modify/Edit, Run AI, Use Credits, Billing, Owner) so juniors can edit without burning the credit pool; lock-down controls to freeze approved scenes and shots read-only; comment threads and real-time co-editing; and organization-level ownership of all projects and generated assets. Every generate button shows its exact credit cost before you commit, with a render queue showing predicted spend.
+**Governance a marketing team actually needs:** brand consistency through per-character LoRA training and uploaded style images as a visual reference for sets; three-stage content moderation scanning prompts, scripts, and finished outputs; granular permissions (Read, Modify/Edit, Run AI, Use Credits, Billing, Owner) so juniors can edit without burning the credit pool; lock-down controls to freeze approved scenes and shots read-only; comment threads and real-time co-editing; and organization-level ownership of all projects and generated assets. Every generate button shows its exact credit cost before you commit, with member credit budgets that cap what each person can spend.
 
 **Boundary:** it is human-in-the-loop by design — the machine proposes, you approve or override. It removes production time, not review time. And for a single 10-second social clip it is more machinery than the job needs.
 
@@ -119,7 +119,7 @@ ACT 3 AI is a SaaS subscription with metered credits — consumed by script gene
 | Free | $0 | 800 | Try it out |
 | Creator | $49 | 19,600 | 50 GB storage |
 | Pro | $175 | 70,000 | 740 GB storage |
-| Enterprise | Contact | High volume | Unlimited storage |
+| Enterprise | Contact | High volume | High cloud storage |
 
 For a marketing team the practical gate is monthly credits — every plan allows commercial use and every video model, so size the plan to how many shots a weekly cadence needs.
 
@@ -139,7 +139,7 @@ Yes. In ACT 3 AI, every plan, including Free, allows commercial use, and the Org
 
 **How do we control spend?**
 
-Credits are shown before every generation, a render queue displays predicted spend before jobs run, the Use Credits permission is separable from editing rights, and canceling a job reclaims credits.
+Credits are shown before every generation, member credit budgets cap what each person can spend, the Use Credits permission is separable from editing rights, and canceling a job reclaims credits.
 
 **Will one tool cover both social clips and long-form?**
 

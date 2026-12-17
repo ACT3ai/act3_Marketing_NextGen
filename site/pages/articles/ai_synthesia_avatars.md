@@ -81,7 +81,7 @@ Both categories are SaaS, but check these before you commit:
 - **Brand and legal safety.** A three-stage content moderation scanner checks prompts before generation, scripts before production, and finished outputs before download.
 - **Ownership.** Your Organization owns all projects, content, and generated assets.
 - **Delivery.** One-click export at 16:9, 9:16, and 1:1, plus FDX/PDF/EDL/MP4/MOV and project archives into Premiere Pro or DaVinci Resolve.
-- **Cost visibility.** Credits with the exact cost shown before each job, a render queue with predicted spend, and cancel-to-reclaim on running jobs.
+- **Cost visibility.** Credits with the exact cost shown before each job, member credit budgets that cap what each person can spend, and cancel-to-reclaim on running jobs.
 
 ## Which do you need?
 

@@ -69,7 +69,7 @@ Import/export across FDX, PDF, EDL, MP4/MOV and project archives; ProRes masters
 
 ### 7. Is cost predictable before you spend?
 
-Credit cost shown on every action, a render queue with predicted spend, budget alerts, and cancel-to-reclaim on running jobs.
+Credit cost shown on every action, member credit budgets, a spend report, and cancel-to-reclaim on running jobs.
 
 ## A comparison framework for the categories
 

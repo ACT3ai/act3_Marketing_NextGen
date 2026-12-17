@@ -94,7 +94,7 @@ Plan your aspect ratios before you compose shots: 16:9 for YouTube, 9:16 for Tik
 | Free | $0 | 800 | Try it out |
 | Creator | $49 | 19,600 | 49,000-credit rollover bank, 50 GB storage |
 | Pro | $175 | 70,000 | 175,000-credit rollover bank, 740 GB storage |
-| Enterprise | Contact | High volume | Unlimited storage |
+| Enterprise | Contact | High volume | High cloud storage |
 
 Every generation displays its exact credit cost before you commit. Your Organization owns all projects, content, and generated assets; every plan, including Free, allows commercial use.
 

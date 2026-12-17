@@ -78,7 +78,7 @@ Underneath all of it, shots route across Seedance, Veo 3.1, Grok Imagine and Gem
 - **Safety:** three-stage content moderation scanning prompts before generation, scripts before production, and outputs before download.
 - **Approval hygiene:** granular lock-down freezes approved pages, scenes, and shots as read-only.
 - **Ownership:** your Organization owns all projects, content, and generated assets, with formal ownership transfer.
-- **Budget control:** credits with exact cost shown before each job, a render queue with predicted spend, and cancel-to-reclaim on running jobs.
+- **Budget control:** credits with exact cost shown before each job, member credit budgets that cap what each person can spend, and cancel-to-reclaim on running jobs.
 - **Delivery:** 16:9, 9:16, and 1:1 exports plus FDX/PDF/EDL/MP4/MOV and project archives into Premiere Pro or DaVinci Resolve.
 
 ## Can you run both?
@@ -122,7 +122,7 @@ Fidelity depends on which engine a shot routes to and which style preset you pic
 
 **How do we control spend across a campaign?**
 
-Credit costs are displayed before each generation, the render queue shows predicted spend for approval, quality tiers (Draft, Medium, High, 4K) let you rough things in cheaply, and canceling a job reclaims credits.
+Credit costs are displayed before each generation, member credit budgets cap what each person can spend, quality tiers (Draft, Medium, High, 4K) let you rough things in cheaply, and canceling a job reclaims credits.
 
 ---
 

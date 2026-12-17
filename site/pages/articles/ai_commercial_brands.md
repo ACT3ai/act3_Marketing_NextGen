@@ -79,7 +79,7 @@ Automation without control is a slot machine. ACT 3 keeps a Figma-style top-down
 
 ### 4. Delivery and cost control
 
-Automated assembly stitches approved shots with transitions and audio. Built-in TTS generates VO and dialogue from the script and drives lipsync. Export covers the formats agencies actually hand off — EDL, MP4/MOV, and clean handoff to Premiere Pro and DaVinci Resolve — plus the aspect ratios each platform needs. Every generate action shows its exact credit cost *before* you run it, and the render queue shows predicted spend so a producer can approve or postpone.
+Automated assembly stitches approved shots with transitions and audio. Built-in TTS generates VO and dialogue from the script and drives lipsync. Export covers the formats agencies actually hand off — EDL, MP4/MOV, and clean handoff to Premiere Pro and DaVinci Resolve — plus the aspect ratios each platform needs. Every generate action shows its exact credit cost *before* you run it, and member credit budgets cap what each person can spend.
 
 ### 5. Team and client workflow
 
@@ -117,7 +117,7 @@ No. Prompts for both the videos and the first frames are auto-written. You can o
 
 **Can I control cost before committing?**
 
-Yes. Every generate button displays its exact credit cost up front, quality tiers are priced separately, and the render queue shows predicted spend so it can be approved or deferred. Plans run from a free plan through Creator ($49) and Pro ($175) to Enterprise.
+Yes. Every generate button displays its exact credit cost up front, quality tiers are priced separately, and member credit budgets cap what each person can spend. Plans run from a free plan through Creator ($49) and Pro ($175) to Enterprise.
 
 **Who owns the finished commercial?**
 

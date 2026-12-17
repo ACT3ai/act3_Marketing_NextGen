@@ -99,7 +99,7 @@ Full-length review is only useful if the underlying film is coherent. In ACT 3 t
 
 - **No true long takes.** If your creative depends on an unbroken four-minute oner, generative video is not there. Design coverage that cuts.
 - **Sustained dialogue is the hardest case.** Lipsync and facial performance are supported (audio-to-face, 52-blend-shape rigs, TTS-driven timing) but talk-heavy drama needs the most iteration.
-- **Cost scales with runtime.** Generation is credit-metered; a feature is a real budget line, with cost shown before each job and a render queue that lets teams approve or postpone.
+- **Cost scales with runtime.** Generation is credit-metered; a feature is a real budget line, with cost shown before each job and member credit budgets that cap what each person can spend.
 - **Storage matters.** Full-runtime projects generate large mezzanine files; plan for the storage tier your runtime requires.
 
 ## FAQ

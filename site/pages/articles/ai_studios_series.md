@@ -76,7 +76,7 @@ ACT 3 AI is a hosted web app built for **serious production — TV and movies** 
 
 **Interop.** Blender sync gives a full round trip — send a shot or set to local Blender, do custom 3D work, sync back to the cloud — which is why VFX specialists are a named user group. Import/export covers FDX, PDF, EDL, MP4/MOV, and proprietary project archives, with ProRes and DCP output for festival and delivery needs.
 
-**Cost governance.** Every generation job is queued with predicted spend so a team can approve or postpone against budget, every action displays its exact credit cost before commit, and a metered billing dashboard tracks video minutes, storage, and concurrent renders with real-time forecasts and budget alerts. Enterprise plans are quoted for committed volume.
+**Cost governance.** Every action displays its exact credit cost before commit, member credit budgets cap what each person can spend, and a spend report shows who spent what. Enterprise plans are quoted for committed volume.
 
 **If capacity, not software, is the constraint**, ACT 3 offers an optional Assistant Director Team package — our team takes your feedback and makes the movie happen, for part or all of the production. Studios use it to absorb a peak without hiring.
 
@@ -110,7 +110,7 @@ Assembled episodes render as ProRes masters with server-side concatenation, and 
 
 **What does it cost at studio scale?**
 
-Pro is $175/month with 70,000 credits; larger Editions start at $395/month, and Enterprise is quoted individually with unlimited storage. Every plan allows commercial use. Metered usage is estimated before each job runs.
+Pro is $175/month with 70,000 credits; larger Editions start at $395/month, and Enterprise is quoted individually with high cloud storage set with our team. Every plan allows commercial use. Metered usage is estimated before each job runs.
 
 **Can we get help staffing a production?**
 

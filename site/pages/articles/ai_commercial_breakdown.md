@@ -84,7 +84,7 @@ For agency work specifically, four capabilities carry the cost argument:
 - **Virtual sets instead of locations.** Sets can be 2D images, 3D Blender models, or procedurally generated — including "City on Rails" for whole city blocks and "Building on Rails" for interiors. Location fees, permits, and travel leave the budget entirely.
 - **Directorial control that reduces retries.** A shot carries camera settings, lens, movement, framing, and lighting as structured metadata, assembled into a single composed prompt for the generative engine. Control is what keeps your retry multiplier low, and the retry multiplier is what decides your real cost per finished second.
 - **Character consistency across shots.** Per-character LoRA training keeps a face identical across dozens of renders, and wardrobe variants are managed per scene. Inconsistency is the classic reason AI ad footage gets thrown away.
-- **Cost transparency before you spend.** Every generation action displays its exact credit cost before you commit, and a render queue shows predicted spend so a producer can approve or postpone. Multiple quality levels — draft through 4K — let you iterate cheap and finish expensive.
+- **Cost transparency before you spend.** Every generation action displays its exact credit cost before you commit, and member credit budgets cap what each person can spend. Multiple quality levels — draft through 4K — let you iterate cheap and finish expensive.
 
 Plans run from a $0 Free plan through Creator at $49 and Pro at $175, with larger Editions from $395 and Enterprise on request. Every plan allows commercial use and every model, so for an agency running several client projects at once, the plan-deciding feature is the monthly credit count, with the rollover bank smoothing the busy months.
 
@@ -116,7 +116,7 @@ Retries. If you cannot control camera, framing, lighting, and character appearan
 
 **How do I budget compute for a client project?**
 
-Count shots rather than minutes, apply a realistic retry multiplier, and use a platform that shows the cost of each action before you run it. ACT 3 AI displays exact credit costs on generation buttons and predicted spend in the render queue, which makes a producer's estimate defensible.
+Count shots rather than minutes, apply a realistic retry multiplier, and use a platform that shows the cost of each action before you run it. ACT 3 AI displays exact credit costs on generation buttons and caps each member's spend with a credit budget, which makes a producer's estimate defensible.
 
 **Can we hold commercial rights to AI-generated work?**
 
@@ -130,5 +130,5 @@ Typically one to three: someone driving the script and direction, and someone on
 
 ## Build the comparison on a real brief
 
-The most persuasive number is your own. Take a live brief, build it in ACT 3 AI, and read the credit spend directly off the render queue — then set it beside the shoot estimate you would otherwise have sent. Start on the Free plan to calibrate, or book a walkthrough with our team to see how an agency runs several client productions in parallel.
+The most persuasive number is your own. Take a live brief, build it in ACT 3 AI, and read the credit spend directly off the spend report — then set it beside the shoot estimate you would otherwise have sent. Start on the Free plan to calibrate, or book a walkthrough with our team to see how an agency runs several client productions in parallel.
 

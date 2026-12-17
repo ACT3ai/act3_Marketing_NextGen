@@ -47,7 +47,7 @@ Any platform that cannot answer all four is a personal tool, regardless of what 
 | Freeze approved content | Protect finished work | Lock pages, scenes, and shots read-only |
 | Version history | Accountability and rollback | Full change history, revision rollback, accepted vs. proposed versions |
 | Multi-tenancy and SSO | Enterprise IT requirements | Isolated workspace per company, optional SAML SSO |
-| Cost visibility before spend | No surprise invoices | Cost shown on every action; render queue with predicted spend |
+| Cost visibility before spend | No surprise invoices | Cost shown on every action; member credit budgets that cap what each person can spend |
 | Content safety | Compliance | Scanning of prompts, scripts, and finished outputs |
 
 ## How ACT 3 AI's model works
@@ -71,7 +71,7 @@ The separation worth noting is **Run AI** versus **Use Credits**. Being allowed 
 
 **Protecting approved work.** Project owners can freeze approved pages, scenes, and shots as read-only. Version-controlled collaboration provides a real-time role-based environment with full change history and concurrent work without conflicts, plus revision history and rollback, human-approved "Accepted Version" alongside AI-recommended drafts, and a draft version navigator for comparing, restoring, or branching.
 
-**Cost governance in the UI, not in a report.** Every credit-consuming action displays its exact cost before you commit — "Generate [40 Credits]" — with multiple quality tiers priced separately. The render queue shows predicted GPU-minute spend so teams can approve or postpone. A GPU-minute billing dashboard gives real-time spend forecasts and budget alerts, and a progress panel lets you cancel a running job to reclaim credits.
+**Cost governance in the UI, not in a report.** Every credit-consuming action displays its exact cost before you commit — "Generate [40 Credits]" — with multiple quality tiers priced separately. Member credit budgets cap what each person can spend, and a progress panel lets you cancel a running job to reclaim credits.
 
 **Enterprise plumbing.** Multi-tenant security gives each company an isolated workspace with optional SAML single sign-on, granular roles, and invitation-only project access. Three-stage content moderation scans prompts before generation, scripts before production, and finished outputs before download, with auto-redaction or admin review. Per-character permissions and content-safety scanning extend down to the character level.
 

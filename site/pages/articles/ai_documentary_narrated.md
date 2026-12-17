@@ -103,9 +103,9 @@ Teams work in one shared Organization workspace with role-based permissions — 
 | Free | $0 | 800 | Try it out |
 | Creator | $49 | 19,600 | 49,000-credit rollover bank, 50 GB storage |
 | Pro | $175 | 70,000 | 175,000-credit rollover bank, 740 GB storage |
-| Enterprise | Contact | High volume | Unlimited storage |
+| Enterprise | Contact | High volume | High cloud storage |
 
-Every generation shows its exact credit cost before you commit, and a render queue displays predicted spend so a long film's budget stays visible.
+Every generation shows its exact credit cost before you commit, and member credit budgets cap what each person can spend.
 
 ---
 

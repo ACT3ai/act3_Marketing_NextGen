@@ -107,7 +107,7 @@ Apply custom tags to scenes and shots — for example "shots for review" or a pe
 
 **Does exporting more formats cost more?**
 
-The platform bills on metered credits tied to generation, resolution, quality level, and video length, so additional rendering consumes credits. Costs are shown up front: buttons display the exact credit cost before you commit, and the render queue shows predicted spend so a team can approve or postpone.
+The platform bills on metered credits tied to generation, resolution, quality level, and video length, so additional rendering consumes credits. Costs are shown up front: buttons display the exact credit cost before you commit, and member credit budgets cap what each person can spend.
 
 ## Ship every format from one project
 

@@ -74,7 +74,7 @@ Runway-class tools are excellent at the thing they do. The argument for moving i
 
 **Collaboration and permissions.** ACT 3 AI is organized around Organizations — an isolated workspace, GitHub/Figma-style, that owns the projects, members, subscription, and credit pool. Permissions are granular: Read, Modify/Edit, Run AI, Use Credits, Billing, Owner. "Use Credits" matters for agencies because it is how you stop a junior from burning a client budget on 4K test renders.
 
-**Cost visibility.** Every generate action shows its exact credit cost before you commit ("Generate [40 Credits]"), with quality tiers priced separately. The render queue shows predicted spend so a producer can approve or postpone. Cancel reclaims credits.
+**Cost visibility.** Every generate action shows its exact credit cost before you commit ("Generate [40 Credits]"), with quality tiers priced separately. Member credit budgets cap what each person can spend. Cancel reclaims credits.
 
 **IP and client trust.** The Organization legally owns the projects and generated assets, stated in the Terms of Service, and ownership can be transferred to another member — useful when a client wants the workspace handed over at the end of an engagement.
 

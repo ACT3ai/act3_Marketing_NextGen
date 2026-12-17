@@ -108,7 +108,7 @@
       },
       {
         "q": "What does it cost?",
-        "a": "ACT 3 AI is a subscription with metered credits. Plans start with Free ($0), then Creator ($49/month), Pro ($175/month) and Enterprise, with larger Editions from $395/month. Every generate action shows its credit cost before you click, and the render queue shows predicted spend so a team can approve or postpone jobs."
+        "a": "ACT 3 AI is a subscription with metered credits. Plans start with Free ($0), then Creator ($49/month), Pro ($175/month) and Enterprise, with larger Editions from $395/month. Every generate action shows its credit cost before you click, and member credit budgets cap what each person can spend."
       },
       {
         "q": "Can I use the output commercially?",
@@ -186,7 +186,7 @@
       },
       {
         "q": "How do we avoid surprise costs?",
-        "a": "Costs are shown before the spend: exact credit cost on the generate button, predicted spend in the render queue, real-time forecasts and budget alerts, credit reclaim on cancel, and a separate Use Credits permission limiting who can spend."
+        "a": "Costs are shown before the spend: exact credit cost on the generate button, member credit budgets, a spend report, credit reclaim on cancel, and a separate Use Credits permission limiting who can spend."
       },
       {
         "q": "Who owns the videos we make?",
@@ -346,7 +346,7 @@
       },
       {
         "q": "Is there a way to control cost before we commit?",
-        "a": "Every credit-consuming action displays its exact cost up front, the render queue shows predicted spend for approval, and quality levels (Draft, Medium, High, 4K) let you iterate cheaply and finish expensively."
+        "a": "Every credit-consuming action displays its exact cost up front, member credit budgets cap what each person can spend, and quality levels (Draft, Medium, High, 4K) let you iterate cheaply and finish expensively."
       },
       {
         "q": "What if we want the film made for us?",
@@ -627,7 +627,7 @@
       },
       {
         "q": "How do we stop creatives from burning the budget?",
-        "a": "\"Use Credits\" is a distinct permission from editing and from running AI, so spending authority sits with whoever should hold it. Every action displays its exact cost before it runs, and the render queue shows predicted spend for approval."
+        "a": "\"Use Credits\" is a distinct permission from editing and from running AI, so spending authority sits with whoever should hold it. Every action displays its exact cost before it runs, and member credit budgets cap what each person can spend."
       },
       {
         "q": "Does it fit our existing post workflow?",
@@ -709,7 +709,7 @@
       },
       {
         "q": "Can I control cost before committing?",
-        "a": "Yes. Every generate button displays its exact credit cost up front, quality tiers are priced separately, and the render queue shows predicted spend so it can be approved or deferred. Plans run from a free plan through Creator ($49) and Pro ($175) to Enterprise."
+        "a": "Yes. Every generate button displays its exact credit cost up front, quality tiers are priced separately, and member credit budgets cap what each person can spend. Plans run from a free plan through Creator ($49) and Pro ($175) to Enterprise."
       },
       {
         "q": "Who owns the finished commercial?",
@@ -744,7 +744,7 @@
       },
       {
         "q": "How do I budget compute for a client project?",
-        "a": "Count shots rather than minutes, apply a realistic retry multiplier, and use a platform that shows the cost of each action before you run it. ACT 3 AI displays exact credit costs on generation buttons and predicted spend in the render queue, which makes a producer's estimate defensible."
+        "a": "Count shots rather than minutes, apply a realistic retry multiplier, and use a platform that shows the cost of each action before you run it. ACT 3 AI displays exact credit costs on generation buttons and caps each member's spend with a credit budget, which makes a producer's estimate defensible."
       },
       {
         "q": "Can we hold commercial rights to AI-generated work?",
@@ -830,7 +830,7 @@
       },
       {
         "q": "How much does script-to-video AI cost?",
-        "a": "ACT 3 AI runs on a metered credit model: a free plan, paid plans from $49/month, and larger Editions and Enterprise for studio and enterprise use, with the exact credit cost shown before each generation and a render queue that shows predicted spend."
+        "a": "ACT 3 AI runs on a metered credit model: a free plan, paid plans from $49/month, and larger Editions and Enterprise for studio and enterprise use, with the exact credit cost shown before each generation and member credit budgets that cap what each person can spend."
       },
       {
         "q": "Can I use the output commercially?",
@@ -916,7 +916,7 @@
       },
       {
         "q": "How do I control costs across a catalogue?",
-        "a": "Generate at draft quality while iterating and finish at high quality only on approved cuts. Every generation button shows its exact credit cost before it runs, the render queue shows predicted spend, and a separate \"Use Credits\" permission lets a manager control who can spend."
+        "a": "Generate at draft quality while iterating and finish at high quality only on approved cuts. Every generation button shows its exact credit cost before it runs, member credit budgets cap what each person can spend, and a separate \"Use Credits\" permission lets a manager control who can spend."
       }
     ]
   },
@@ -947,7 +947,7 @@
       },
       {
         "q": "How do enterprises control AI video costs?",
-        "a": "Through metered credit pools scoped to the organization, a separate permission for who may spend them, cost displayed before every job, a render queue with predicted spend for approve-or-postpone decisions, and real-time forecasts with budget alerts. Governance is a feature set, not a policy document."
+        "a": "Through metered credit pools scoped to the organization, a separate permission for who may spend them, cost displayed before every job, member credit budgets that cap what each person can spend, and a spend report. Governance is a feature set, not a policy document."
       },
       {
         "q": "What about brand safety and inappropriate content?",
@@ -990,7 +990,7 @@
       },
       {
         "q": "What does it cost per listing?",
-        "a": "It depends on shot count and render quality. ACT 3 AI shows the exact credit cost on every generation button before you commit and predicted spend in the render queue, so you can price a listing video precisely after your first test. Plans run from $0 (Free) and $49 (Creator) through Pro at $175 and Editions from $395/month, with Enterprise quoted for higher volume."
+        "a": "It depends on shot count and render quality. ACT 3 AI shows the exact credit cost on every generation button before you commit and caps each member's spend with a credit budget, so you can price a listing video precisely after your first test. Plans run from $0 (Free) and $49 (Creator) through Pro at $175 and Editions from $395/month, with Enterprise quoted for higher volume."
       },
       {
         "q": "Can a brokerage put several agents on one account?",
@@ -1142,7 +1142,7 @@
       },
       {
         "q": "How do we control spend?",
-        "a": "Credits are shown before every generation, a render queue displays predicted spend before jobs run, the Use Credits permission is separable from editing rights, and canceling a job reclaims credits."
+        "a": "Credits are shown before every generation, member credit budgets cap what each person can spend, the Use Credits permission is separable from editing rights, and canceling a job reclaims credits."
       },
       {
         "q": "Will one tool cover both social clips and long-form?",
@@ -1267,7 +1267,7 @@
       },
       {
         "q": "How do we control spend across a campaign?",
-        "a": "Credit costs are displayed before each generation, the render queue shows predicted spend for approval, quality tiers (Draft, Medium, High, 4K) let you rough things in cheaply, and canceling a job reclaims credits."
+        "a": "Credit costs are displayed before each generation, member credit budgets cap what each person can spend, quality tiers (Draft, Medium, High, 4K) let you rough things in cheaply, and canceling a job reclaims credits."
       }
     ]
   },
@@ -1384,7 +1384,7 @@
       },
       {
         "q": "What does it cost?",
-        "a": "ACT 3 AI is a metered subscription: a free plan to start, paid plans from $49/month, and credits consumed per generation with the exact credit cost shown before you commit. A render queue shows predicted spend so you can approve or postpone a job."
+        "a": "ACT 3 AI is a metered subscription: a free plan to start, paid plans from $49/month, and credits consumed per generation with the exact credit cost shown before you commit. Member credit budgets cap what each person can spend."
       },
       {
         "q": "Can I get help actually finishing it?",
@@ -1485,7 +1485,7 @@
     "faq": [
       {
         "q": "How do we stop uncontrolled spending across a big team?",
-        "a": "\"Use Credits\" is a separate permission from editing and from running AI, and it is described as the primary resource control. Combine it with per-action cost display, the render queue's predicted spend, budget alerts, and cancel-to-reclaim on running jobs."
+        "a": "\"Use Credits\" is a separate permission from editing and from running AI, and it is described as the primary resource control. Combine it with per-action cost display, member credit budgets, a spend report, and cancel-to-reclaim on running jobs."
       },
       {
         "q": "Who owns the content our team creates?",
@@ -1501,7 +1501,7 @@
       },
       {
         "q": "What are the enterprise-tier capabilities?",
-        "a": "Enterprise is priced on request and covers high-volume credits and unlimited storage."
+        "a": "Enterprise is priced on request and covers high-volume credits and high cloud storage set with our team."
       },
       {
         "q": "Can we separate brands, divisions, or clients?",
@@ -1727,7 +1727,7 @@
     "faq": [
       {
         "q": "What does enterprise AI video pricing typically include?",
-        "a": "A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds unlimited storage."
+        "a": "A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds high cloud storage, set with our team."
       },
       {
         "q": "Is pricing per seat or per workspace?",
@@ -1743,7 +1743,7 @@
       },
       {
         "q": "How do we prevent unapproved spend?",
-        "a": "Withhold the Use Credits permission, use the render queue's cost estimates to approve or postpone jobs, and set budget alerts on the billing dashboard."
+        "a": "Withhold the Use Credits permission, give each member a credit budget, and check the spend report."
       },
       {
         "q": "Do credits expire at the end of the month?",
@@ -1770,7 +1770,7 @@
     "faq": [
       {
         "q": "Is there a per-minute or per-movie price?",
-        "a": "No. You buy a plan and consume credits. Effective cost per finished minute depends on your quality tier, resolution, and how much you iterate, which is why the render queue shows estimates before you commit."
+        "a": "No. You buy a plan and consume credits. Effective cost per finished minute depends on your quality tier, resolution, and how much you iterate, which is why every job shows its exact credit cost before you commit."
       },
       {
         "q": "Do unused credits expire?",
@@ -1782,7 +1782,7 @@
       },
       {
         "q": "What does Enterprise add?",
-        "a": "Custom high-volume credits and unlimited storage."
+        "a": "Custom high-volume credits and high cloud storage set with our team."
       },
       {
         "q": "Who owns the footage and the project?",
@@ -1829,7 +1829,7 @@
       },
       {
         "q": "How do studios control spend?",
-        "a": "Credit costs are shown before every action, a render queue displays predicted spend for approval or postponement, and the Use Credits permission separates people who can edit from people who can spend."
+        "a": "Credit costs are shown before every action, member credit budgets cap what each person can spend, and the Use Credits permission separates people who can edit from people who can spend."
       },
       {
         "q": "Does it fit into an existing post workflow?",
@@ -2200,7 +2200,7 @@
       },
       {
         "q": "How do we control spend across a season?",
-        "a": "Credits are pooled at the Organization level, the \"Use Credits\" permission gates who can spend, every action displays its cost before commit, and the render queue forecasts spend per job."
+        "a": "Credits are pooled at the Organization level, the \"Use Credits\" permission gates who can spend, every action displays its cost before commit, and member credit budgets cap what each person can spend."
       }
     ]
   },
@@ -2321,7 +2321,7 @@
       },
       {
         "q": "What if IT wants us off the free tier for compliance reasons?",
-        "a": "That is the normal outcome. Paid plans start at Creator ($49/month), and Enterprise adds unlimited storage and custom terms. Enterprise pricing is quoted rather than listed."
+        "a": "That is the normal outcome. Paid plans start at Creator ($49/month), and Enterprise adds high cloud storage set with our team and custom terms. Enterprise pricing is quoted rather than listed."
       }
     ]
   },
@@ -2356,7 +2356,7 @@
       },
       {
         "q": "How do I control costs while experimenting?",
-        "a": "Render at the lowest quality tier first, watch the whole cut, then upgrade only the shots that survive. Every action shows its credit cost before you commit, and the render queue estimates spend."
+        "a": "Render at the lowest quality tier first, watch the whole cut, then upgrade only the shots that survive. Every action shows its credit cost before you commit, and member credit budgets cap what each person can spend."
       },
       {
         "q": "Is my content private?",
@@ -2442,7 +2442,7 @@
       },
       {
         "q": "What does it cost at studio scale?",
-        "a": "Pro is $175/month with 70,000 credits; larger Editions start at $395/month, and Enterprise is quoted individually with unlimited storage. Every plan allows commercial use. Metered usage is estimated before each job runs."
+        "a": "Pro is $175/month with 70,000 credits; larger Editions start at $395/month, and Enterprise is quoted individually with high cloud storage set with our team. Every plan allows commercial use. Metered usage is estimated before each job runs."
       },
       {
         "q": "Can we get help staffing a production?",
@@ -2594,7 +2594,7 @@
       },
       {
         "q": "How do we stop departments from overspending on credits?",
-        "a": "\"Use Credits\" is a separate permission from editing and from running AI, so you can let people build without letting them spend. Every job displays exact cost before commitment and queues with predicted spend for approval, and canceling reclaims credits instantly."
+        "a": "\"Use Credits\" is a separate permission from editing and from running AI, so you can let people build without letting them spend. Every job displays exact cost before commitment and member credit budgets cap each person's spend, and canceling reclaims credits instantly."
       },
       {
         "q": "Can we produce accessible, multi-language versions?",
@@ -2676,7 +2676,7 @@
       },
       {
         "q": "What are the biggest cost drivers?",
-        "a": "Quality level, resolution, and video length for generation; script complexity and length for AI story work; plus 3D set and prop generation and ancillary services like TTS and upscaling. Costs display before each action, and jobs queue with predicted spend for approval."
+        "a": "Quality level, resolution, and video length for generation; script complexity and length for AI story work; plus 3D set and prop generation and ancillary services like TTS and upscaling. Costs display before each action, and member credit budgets cap what each person can spend."
       },
       {
         "q": "Can a studio run this with existing crew roles?",
@@ -2797,7 +2797,7 @@
       },
       {
         "q": "Does exporting more formats cost more?",
-        "a": "The platform bills on metered credits tied to generation, resolution, quality level, and video length, so additional rendering consumes credits. Costs are shown up front: buttons display the exact credit cost before you commit, and the render queue shows predicted spend so a team can approve or postpone."
+        "a": "The platform bills on metered credits tied to generation, resolution, quality level, and video length, so additional rendering consumes credits. Costs are shown up front: buttons display the exact credit cost before you commit, and member credit budgets cap what each person can spend."
       }
     ]
   },
@@ -2871,7 +2871,7 @@
       },
       {
         "q": "How do I control cost on a big batch?",
-        "a": "Every job shows its credit cost before you commit, the render queue shows predicted spend for approval, and canceling a running job reclaims credits immediately."
+        "a": "Every job shows its credit cost before you commit, member credit budgets cap what each person can spend, and canceling a running job reclaims credits immediately."
       },
       {
         "q": "Can I export cutdowns in multiple aspect ratios?",
@@ -2949,7 +2949,7 @@
       },
       {
         "q": "How is it billed, and can we attribute cost to a client?",
-        "a": "Subscription plus metered credits, with a separate Organization per client — each with its own credit pool and payment method — so spend is attributable. Every generate action displays its credit cost before you commit, and the render queue shows predicted spend."
+        "a": "Subscription plus metered credits, with a separate Organization per client — each with its own credit pool and payment method — so spend is attributable. Every generate action displays its credit cost before you commit, and member credit budgets cap what each person can spend."
       },
       {
         "q": "Who owns the work?",
@@ -3097,7 +3097,7 @@
       },
       {
         "q": "Can I stop a team member from burning render credits?",
-        "a": "Yes. \"Use Credits\" is its own permission, separate from \"Run AI\" and from editing. Combined with per-action cost display and the render queue's predicted spend, budget control is explicit rather than hopeful."
+        "a": "Yes. \"Use Credits\" is its own permission, separate from \"Run AI\" and from editing. Combined with per-action cost display and member credit budgets capping what each person can spend, budget control is explicit rather than hopeful."
       },
       {
         "q": "How do external reviewers or clients see the work without touching it?",
@@ -3308,7 +3308,7 @@
       },
       {
         "q": "How do teams control the cost of daily rebuilds?",
-        "a": "Use lower quality tiers for daily review passes, lock approved sections so they are not regenerated, and use the render queue's predicted-spend view plus the Use Credits permission to gate who can trigger a full run."
+        "a": "Use lower quality tiers for daily review passes, lock approved sections so they are not regenerated, and use member credit budgets plus the Use Credits permission to gate who can trigger a full run."
       },
       {
         "q": "Who is this workflow for?",
@@ -3538,7 +3538,7 @@
       },
       {
         "q": "How do we control who can spend money?",
-        "a": "Credits pool at the Organization level and the \"Use Credits\" permission determines who can trigger credit-consuming tasks. Costs display before commit and the render queue forecasts spend per job."
+        "a": "Credits pool at the Organization level and the \"Use Credits\" permission determines who can trigger credit-consuming tasks. Costs display before commit and member credit budgets cap what each person can spend."
       },
       {
         "q": "How do we avoid being locked to one AI model vendor?",
@@ -3546,7 +3546,7 @@
       },
       {
         "q": "What does Enterprise pricing include?",
-        "a": "Enterprise is priced on request and includes high-volume credits and unlimited storage."
+        "a": "Enterprise is priced on request and includes high-volume credits and high cloud storage set with our team."
       }
     ]
   },
@@ -3663,7 +3663,7 @@
       },
       {
         "q": "How much does a full first-frame pass cost?",
-        "a": "Generation is metered in credits, with the exact cost displayed before you commit and a render queue showing predicted spend. Draft-quality passes cost meaningfully less than high-quality ones, so batch in draft and finish selectively."
+        "a": "Generation is metered in credits, with the exact cost displayed before you commit and member credit budgets that cap what each person can spend. Draft-quality passes cost meaningfully less than high-quality ones, so batch in draft and finish selectively."
       }
     ]
   },
@@ -4642,7 +4642,7 @@
       },
       {
         "q": "How do we forecast cost?",
-        "a": "Run a pilot batch of five videos, measure credits consumed, and multiply. Because every action shows credit cost before you commit and the queue forecasts spend, budget overrun is a choice rather than a surprise."
+        "a": "Run a pilot batch of five videos, measure credits consumed, and multiply. Because every action shows credit cost before you commit and member credit budgets cap each person's spend, budget overrun is a choice rather than a surprise."
       },
       {
         "q": "Can we produce all social aspect ratios without re-editing?",
@@ -4767,7 +4767,7 @@
       },
       {
         "q": "How do we control spend across a team?",
-        "a": "ACT 3 AI uses a credit model with granular permissions — a \"Use Credits\" permission separate from editing, plus a Billing role — and every generation action shows its exact cost before it runs. The render queue displays predicted spend so a manager approves or postpones by budget."
+        "a": "ACT 3 AI uses a credit model with granular permissions — a \"Use Credits\" permission separate from editing, plus a Billing role — and every generation action shows its exact cost before it runs. Member credit budgets cap what each person can spend."
       },
       {
         "q": "How long before the team is productive?",
@@ -5005,7 +5005,7 @@
       },
       {
         "q": "How do we control spend across many concurrent projects?",
-        "a": "Credits are pooled per Organization with \"Use Credits\" as a separate permission, every job is queued with predicted spend for approval, exact credit cost appears on the button before you commit, and canceling a running job reclaims credits instantly."
+        "a": "Credits are pooled per Organization with \"Use Credits\" as a separate permission, member credit budgets cap each person's spend, exact credit cost appears on the button before you commit, and canceling a running job reclaims credits instantly."
       },
       {
         "q": "Does this work with our existing post pipeline?",
@@ -5204,7 +5204,7 @@
       },
       {
         "q": "How much does it cost to board a whole script?",
-        "a": "ACT 3 AI runs on a metered credit model with the exact credit cost shown on the button before you commit, plus a render queue that shows predicted spend so you can approve or postpone a job. There is a free tier to try the workflow before spending."
+        "a": "ACT 3 AI runs on a metered credit model with the exact credit cost shown on the button before you commit, plus member credit budgets that cap what each person can spend. There is a free tier to try the workflow before spending."
       }
     ]
   },
@@ -5243,7 +5243,7 @@
       },
       {
         "q": "How do I control spend across dozens of variants?",
-        "a": "Run test rounds at lower render quality, with exact credit costs shown before each job, a render queue displaying predicted spend for approve-or-postpone decisions, budget alerts, and a separate permission controlling who may spend credits. Reserve high-quality renders for the winning variant."
+        "a": "Run test rounds at lower render quality, with exact credit costs shown before each job, member credit budgets, and a separate permission controlling who may spend credits. Reserve high-quality renders for the winning variant."
       }
     ]
   },
@@ -5301,7 +5301,7 @@
     "faq": [
       {
         "q": "Does ACT 3 offer a white-label AI video platform?",
-        "a": "ACT 3 offers Enterprise licensing, quoted per contract, with high-volume credits and unlimited storage. There is no self-serve white-label SDK available on a public plan."
+        "a": "ACT 3 offers Enterprise licensing, quoted per contract, with high-volume credits and high cloud storage set with our team. There is no self-serve white-label SDK available on a public plan."
       },
       {
         "q": "Is there an API?",
@@ -5356,7 +5356,7 @@
       },
       {
         "q": "How do I avoid burning credits during exploratory sprints?",
-        "a": "Render at Draft quality while exploring, use the credit estimator shown before every action, watch the render queue's predicted spend, and reserve High or 4K passes for material that is already approved."
+        "a": "Render at Draft quality while exploring, use the credit estimator shown before every action, set member credit budgets, and reserve High or 4K passes for material that is already approved."
       },
       {
         "q": "Does this work for TV episodes as well as features?",

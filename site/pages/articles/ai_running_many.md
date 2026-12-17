@@ -62,7 +62,7 @@ ACT 3 AI is a hosted web app that takes a script or an idea through cinematograp
 
 **Automation that changes headcount math.** First frames, the prompts for those first frames, the video prompts, and character sheets with the correct outfits are all generated automatically. Shot lists are auto-computed from beats and scenes with camera, lens, movement, and framing metadata. TTS produces dialogue from the script and drives lipsync. Approved shots assemble into a cut with transitions and audio. For an agency, that is the difference between staffing per project and staffing per client.
 
-**IP and cost control.** The Organization legally owns all projects, content, and generated assets, per the Terms of Service, with two-party ownership transfer — clean for client handoff. Every generate action shows exact credit cost before commit, the render queue shows predicted spend, and canceling reclaims credits. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
+**IP and cost control.** The Organization legally owns all projects, content, and generated assets, per the Terms of Service, with two-party ownership transfer — clean for client handoff. Every generate action shows exact credit cost before commit, member credit budgets cap what each person can spend, and canceling reclaims credits. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **And when a client's scope exceeds your bench:** the optional ACT 3 Assistant Director Team package puts the ACT 3 team on part or all of a production, taking your feedback and producing against it — a way to say yes to a project without hiring for it.
 

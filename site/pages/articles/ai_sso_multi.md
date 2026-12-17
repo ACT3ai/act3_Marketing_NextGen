@@ -108,9 +108,9 @@ The Organization legally owns all IP created in its projects, and that is stated
 - **Granular lock-down controls.** Project owners can freeze approved pages, scenes, and shots as read-only so signed-off work cannot drift.
 - **Per-character permissions and content-safety scanning** in the character system, for productions where likeness handling is sensitive.
 - **Version-controlled collaboration** with full change history and role-based real-time editing, so you can show who changed what.
-- **Cost transparency.** Every generation job shows its credit cost before you commit, and the render queue shows predicted spend so teams can approve or postpone.
+- **Cost transparency.** Every generation job shows its credit cost before you commit, and member credit budgets cap what each person can spend.
 
-Enterprise plans add high-volume credits and unlimited storage, and are quoted directly rather than sold self-serve.
+Enterprise plans add high-volume credits and high cloud storage set with our team, and are quoted directly rather than sold self-serve.
 
 ## Questions to put in your security questionnaire
 
@@ -149,7 +149,7 @@ The platform provides version-controlled collaboration with full change history,
 
 **What if IT wants us off the free tier for compliance reasons?**
 
-That is the normal outcome. Paid plans start at Creator ($49/month), and Enterprise adds unlimited storage and custom terms. Enterprise pricing is quoted rather than listed.
+That is the normal outcome. Paid plans start at Creator ($49/month), and Enterprise adds high cloud storage set with our team and custom terms. Enterprise pricing is quoted rather than listed.
 
 ## Next step
 

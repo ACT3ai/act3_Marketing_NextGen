@@ -95,7 +95,7 @@ You keep the decisions that matter — shot type, camera direction and height, l
 
 * Jobs queue asynchronously on dedicated GPU nodes; the interface stays responsive while high-volume renders run.
 * **Queue in bulk** — every plan can run every model and queue jobs in parallel; monthly credits are the lever that sizes your volume.
-* Every generation shows its exact credit cost before you commit, and the render queue displays predicted spend, so a team lead can approve or postpone based on budget.
+* Every generation shows its exact credit cost before you commit, and member credit budgets cap what each person can spend.
 * Unused credits roll into a rollover bank up to a per-plan cap, which absorbs uneven month-to-month volume.
 
 For a 100-video program, budget planning is straightforward: estimate credits per video from a pilot batch, multiply, and pick the tier whose monthly credits match. ACT 3 AI plans run Free ($0), Creator ($49, 19,600 credits), Pro ($175, 70,000 credits), larger Editions from $395, and Enterprise (custom). Every plan allows commercial use.
@@ -145,7 +145,7 @@ Lock cast, wardrobe, style preset, sets, and style reference images as records a
 
 **How do we forecast cost?**
 
-Run a pilot batch of five videos, measure credits consumed, and multiply. Because every action shows credit cost before you commit and the queue forecasts spend, budget overrun is a choice rather than a surprise.
+Run a pilot batch of five videos, measure credits consumed, and multiply. Because every action shows credit cost before you commit and member credit budgets cap each person's spend, budget overrun is a choice rather than a surprise.
 
 **Can we produce all social aspect ratios without re-editing?**
 

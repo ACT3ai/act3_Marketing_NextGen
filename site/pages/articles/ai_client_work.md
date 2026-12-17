@@ -91,7 +91,7 @@ A producer can hold Billing and Use Credits while creatives hold Run AI, and a c
 
 **Production capability underneath it.** The reason the collaboration matters is that the productions are real: structure runs up to two-hour movies and shows; a beat-to-scene-to-shot planner auto-computes shot lists with cinematography metadata; per-character LoRA training holds a face identical across dozens of renders; sets can be 2D images, 3D Blender models, or procedural city and building generation; and multi-model routing selects an appropriate engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni.
 
-**Cost transparency for client billing.** Every generation action shows its exact credit cost before it runs, and the render queue displays predicted spend so a job can be approved or postponed against a client budget. Invoices are viewable and downloadable from the billing section.
+**Cost transparency for client billing.** Every generation action shows its exact credit cost before it runs, and member credit budgets cap what each person can spend. Invoices are viewable and downloadable from the billing section.
 
 **Handoff to your post stack.** Import/export covers FDX, PDF, EDL, and MP4/MOV, with shot-list export to Adobe Premiere, ProRes masters from cloud rendering, and Blender round-trip sync for teams that want custom 3D. Three-stage content moderation scans prompts, scripts, and finished outputs before download — useful when brand-safety sign-off is contractual.
 
@@ -119,7 +119,7 @@ No plan caps it: jobs queue on GPU nodes and run in parallel on every plan. Plan
 
 **How do we stop creatives from burning the budget?**
 
-"Use Credits" is a distinct permission from editing and from running AI, so spending authority sits with whoever should hold it. Every action displays its exact cost before it runs, and the render queue shows predicted spend for approval.
+"Use Credits" is a distinct permission from editing and from running AI, so spending authority sits with whoever should hold it. Every action displays its exact cost before it runs, and member credit budgets cap what each person can spend.
 
 **Does it fit our existing post workflow?**
 

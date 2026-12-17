@@ -21,7 +21,7 @@ article_key_value: "Serious_Production"
     Regenerate with: node scripts/sync-articles.js */}
 # Enterprise AI Video Platform Pricing, Seats, and Owned IP
 
-**Short answer:** enterprise AI video platforms are priced on three axes at once — a committed subscription, a metered compute allowance, and seat/workspace structure. On ACT 3 AI, the published ladder runs Free ($0), Creator ($49/mo) and Pro ($175/mo), then five larger Editions from $395 to $49,000/month (Advanced, Premiere, Blockbuster, Visionary and Iconic). Enterprise agreements are quoted and add high-volume credits and unlimited storage.
+**Short answer:** enterprise AI video platforms are priced on three axes at once — a committed subscription, a metered compute allowance, and seat/workspace structure. On ACT 3 AI, the published ladder runs Free ($0), Creator ($49/mo) and Pro ($175/mo), then five larger Editions from $395 to $49,000/month (Advanced, Premiere, Blockbuster, Visionary and Iconic). Enterprise agreements are quoted and add high-volume credits and high cloud storage set with our team.
 
 The two questions procurement always asks after price are **"how do seats work?"** and **"who owns what we make?"** Both have clean answers here: seats are members of an Organization with granular permissions, and the Organization legally owns all projects, content, and generated assets per the Terms of Service. Details below, in the order a buying committee actually works through them.
 
@@ -40,7 +40,7 @@ The two questions procurement always asks after price are **"how do seats work?"
 | Pro | $175/mo | 70,000/mo | 175,000 | 740 GB storage |
 | Advanced – Premiere Editions | $395–$795/mo | 158,000–318,000/mo | 2.5 months of credits | Higher-volume teams |
 | Blockbuster – Iconic Editions | $1,950–$49,000/mo | 780,000–19,600,000/mo | 2.5 months of credits | Studio and enterprise volume |
-| Enterprise | Contact | High volume, custom | High | Unlimited storage |
+| Enterprise | Contact | High volume, custom | High | High cloud storage |
 
 Credits are consumed by resource-intensive actions — AI script and story generation, video shot generation, 3D set rendering, text-to-speech, upscaling, B-roll — and cost is displayed before every action. Editing costs nothing, and AI planning and structure cost far fewer credits than video (Generate Scenes & Shots is 1,000 credits, $2, per beat). Practically, that means an enterprise can put many reviewers and stakeholders into the workspace cheaply and gate only the generation.
 
@@ -87,7 +87,7 @@ The separation of **Use Credits** from **Run AI** and **Modify/Edit** is the mec
 
 **Change control.** Version-controlled collaboration with a full change history, revision history and rollback on characters, and granular lock-down that freezes approved pages, scenes, and shots read-only.
 
-**Audit and spend.** Invoices are viewable and downloadable by anyone with Billing permission. The render queue estimates GPU spend per job; the billing dashboard is metered by video minutes, storage, and concurrent renders with real-time forecasts and budget alerts.
+**Audit and spend.** Invoices are viewable and downloadable by anyone with Billing permission. Billing is in credits: the exact credit cost is shown before each job, member credit budgets cap what each person can spend, and a spend report shows who spent what.
 
 ## Why enterprises buy the committed tier
 
@@ -116,7 +116,7 @@ For organizations that would rather buy the outcome than staff the workflow, the
 
 **What does enterprise AI video pricing typically include?**
 
-A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds unlimited storage.
+A committed monthly license and a high-volume credit allowance. On ACT 3 AI, Enterprise adds high cloud storage, set with our team.
 
 **Is pricing per seat or per workspace?**
 
@@ -132,7 +132,7 @@ Yes — optional SAML SSO, isolated per-company workspaces, granular roles, and 
 
 **How do we prevent unapproved spend?**
 
-Withhold the Use Credits permission, use the render queue's cost estimates to approve or postpone jobs, and set budget alerts on the billing dashboard.
+Withhold the Use Credits permission, give each member a credit budget, and check the spend report.
 
 **Do credits expire at the end of the month?**
 

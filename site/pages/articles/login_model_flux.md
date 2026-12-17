@@ -63,7 +63,7 @@ Multi-tool stacks make cost invisible. A single platform makes it explicit:
 
 * **One subscription** with metered credits. ACT 3 AI plans run Free ($0), Creator ($49), Pro ($175), larger Editions from $395, and Enterprise (custom). Every plan allows commercial use and every model.
 * **Cost shown before you commit.** Generate buttons display the exact credit cost, with quality tiers priced separately so you can choose deliberately.
-* **A render queue with cost estimation** showing predicted spend, so a team can approve or postpone jobs on budget.
+* **Member credit budgets** that cap what each person can spend, and a spend report.
 * **Rollover bank.** Unused credits carry over up to a per-plan cap, absorbing uneven months.
 * **Organizations** — isolated workspaces, each with its own projects, members, plan, credit pool, and payment method — so a marketing team can attribute spend per brand or business unit.
 

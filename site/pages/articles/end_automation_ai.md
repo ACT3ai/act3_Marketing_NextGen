@@ -98,7 +98,7 @@ Pipelines are not free.
 
 - **Setup before payoff.** You define cast, sets and style before generating. That front-loading is what makes 650 shots consistent, but it is real work on day one.
 - **It is a professional tool.** More surface area than a prompt box. The Editor has persona-aware layouts precisely because a writer and a cinematographer need different views.
-- **Metered cost is visible.** Credits are consumed per generation, with cost shown before you commit and a render queue estimating spend. That transparency is good, but volume is volume.
+- **Metered cost is visible.** Credits are consumed per generation, with cost shown before you commit and member credit budgets capping each person's spend. That transparency is good, but volume is volume.
 - **One-off clips get no benefit.** If your job is a single hero shot, use a generator.
 
 And the trade-offs of staying on a stack: no shared source of truth, consistency maintained by hand, no full-length view, and every iteration repeating the entire manual chain. That last one is decisive — the value of a pipeline compounds on the *second* pass, when the whole piece can be regenerated from notes rather than rebuilt.

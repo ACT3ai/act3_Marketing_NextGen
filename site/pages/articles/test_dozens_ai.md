@@ -109,8 +109,8 @@ The editing approach is bounded by what was shot. The rebuild approach is bounde
 Thirty variants means thirty times the generation, so cost control has to be part of the process rather than a surprise at month end:
 
 - **Exact credit cost shown before every action**, per quality level, so you can choose draft quality for the test round and high quality for the winner.
-- **Render queue with predicted spend**, letting the team approve or postpone jobs against budget.
-- **Real-time spend forecasts and budget alerts.**
+- **Member credit budgets**, so each person's spend has a hard cap.
+- **Member credit budgets and a spend report.**
 - **A distinct "Use Credits" permission**, so juniors can build variants but only designated people can spend against them.
 - **Credit pooling at the organization level**, with rollover banking of unused credits.
 
@@ -155,7 +155,7 @@ Not automatically — a human decides what the data means. But the rebuild cycle
 
 **How do I control spend across dozens of variants?**
 
-Run test rounds at lower render quality, with exact credit costs shown before each job, a render queue displaying predicted spend for approve-or-postpone decisions, budget alerts, and a separate permission controlling who may spend credits. Reserve high-quality renders for the winning variant.
+Run test rounds at lower render quality, with exact credit costs shown before each job, member credit budgets, and a separate permission controlling who may spend credits. Reserve high-quality renders for the winning variant.
 
 ---
 
