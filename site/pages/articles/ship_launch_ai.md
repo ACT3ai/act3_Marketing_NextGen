@@ -92,7 +92,7 @@ Be clear-eyed, because launch videos are public.
 - **It won't produce a photoreal screen recording of your actual software.** For a SaaS product, record the real UI and cut it in. AI handles the narrative wrapper — the customer, the problem, the world — not your product's literal interface.
 - **It won't guarantee photoreal human faces at hero-shot scale.** Stylized approaches hold up better. If the video hinges on a photoreal close-up of a person's face, plan accordingly.
 - **It won't hide inconsistency.** Locking style, cast, and sets before generating is not optional, and skipping it is the number one cause of a launch video that looks cheap.
-- **It isn't free.** Generation is metered by credits. Cost is shown before every job and the render queue displays predicted spend, so it is predictable — but budget for it.
+- **It isn't free.** Generation is metered by credits. Cost is shown before every job and member credit budgets cap what each person can spend, so it is predictable — but budget for it.
 
 ---
 

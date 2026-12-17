@@ -91,7 +91,7 @@ Tagging helps here too — tag shots "for review" or "act two rework" and run ba
 
 ### 5. Kick off the rebuild
 
-Queue the run at end of day. The render queue shows predicted spend so you can approve or postpone, every job displays its exact credit cost before commit, and progress panels show live logs and percentage complete with the ability to cancel. Background job queuing means the rebuild runs while you sleep and the UI stays responsive.
+Queue the run at end of day. Member credit budgets cap what each person can spend, every job displays its exact credit cost before commit, and progress panels show live logs and percentage complete with the ability to cancel. Background job queuing means the rebuild runs while you sleep and the UI stays responsive.
 
 ### 6. Screen again tomorrow
 

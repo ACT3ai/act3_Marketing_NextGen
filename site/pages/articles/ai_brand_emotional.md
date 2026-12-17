@@ -67,7 +67,7 @@ If a tool cannot give you the right-hand column, it cannot give you the left.
 
 **Automation is what makes craft affordable.** This is the part that matters for a marketing team's economics. The platform automates the first frames, the prompts for the videos *and* the prompts for the first frames, and the character sheets with the correct outfits. That is the whole pipeline automated, not one step — which is why you can afford to be precious about the six shots that carry the emotion instead of spending all your time producing the other forty.
 
-**Iterate fast, at low risk.** One-click regeneration lets you review a shot, request a tweak to lighting, pacing, or mood, and regenerate within minutes. A dependency-graph calc engine cascades script edits through the story and renders. Credit cost is displayed before every commit, and the render queue shows predicted spend so a team can approve or postpone.
+**Iterate fast, at low risk.** One-click regeneration lets you review a shot, request a tweak to lighting, pacing, or mood, and regenerate within minutes. A dependency-graph calc engine cascades script edits through the story and renders. Credit cost is displayed before every commit, and member credit budgets cap what each person can spend.
 
 **Fits how marketing teams actually work.** The product is designed around a script-to-screen pipeline for in-house marketing, with collaboration layers for internal review, time-stamped feedback, role-based permissions, and organization-level ownership of all IP created in a project. Multi-platform export covers 16:9, 9:16, and 1:1, and the export bridge (EDL, MP4/MOV, ProRes) hands off to Premiere Pro or DaVinci Resolve.
 
@@ -102,7 +102,7 @@ The Organization legally owns all projects, created content, and generated asset
 
 **Is there a way to control cost before we commit?**
 
-Every credit-consuming action displays its exact cost up front, the render queue shows predicted spend for approval, and quality levels (Draft, Medium, High, 4K) let you iterate cheaply and finish expensively.
+Every credit-consuming action displays its exact cost up front, member credit budgets cap what each person can spend, and quality levels (Draft, Medium, High, 4K) let you iterate cheaply and finish expensively.
 
 **What if we want the film made for us?**
 

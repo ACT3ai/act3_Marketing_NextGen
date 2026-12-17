@@ -71,11 +71,11 @@ The Organization model is the unit of tenancy: an isolated workspace owning proj
 | Free | $0 | 800 | 0 | Try it out (50 MB storage) |
 | Creator | $49 | 19,600 | 49,000 | 50 GB storage |
 | Pro | $175 | 70,000 | 175,000 | 740 GB storage |
-| Enterprise | Contact | High volume | High | Unlimited storage |
+| Enterprise | Contact | High volume | High | High cloud storage |
 
 Enterprise arrangements are quoted per contract. For higher volume without a contract, the Editions start at $395/month (Advanced) and run to $49,000/month (Iconic).
 
-Billing is credit-based and metered: every credit-consuming action displays its exact cost before you commit, a render queue shows predicted spend so teams can approve or postpone jobs, and unused credits roll into a capped rollover bank. For a platform operator, that transparency is what makes reselling capacity tractable.
+Billing is credit-based and metered: every credit-consuming action displays its exact cost before you commit, member credit budgets cap what each person can spend, and unused credits roll into a capped rollover bank. For a platform operator, that transparency is what makes reselling capacity tractable.
 
 ---
 
@@ -113,7 +113,7 @@ Ask every vendor on your shortlist:
 
 **Does ACT 3 offer a white-label AI video platform?**
 
-ACT 3 offers Enterprise licensing, quoted per contract, with high-volume credits and unlimited storage. There is no self-serve white-label SDK available on a public plan.
+ACT 3 offers Enterprise licensing, quoted per contract, with high-volume credits and high cloud storage set with our team. There is no self-serve white-label SDK available on a public plan.
 
 **Is there an API?**
 

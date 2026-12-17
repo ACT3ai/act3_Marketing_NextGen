@@ -144,7 +144,7 @@ It should. Export 4K ProRes masters plus an EDL and conform in Premiere Pro or D
 
 **How is it billed, and can we attribute cost to a client?**
 
-Subscription plus metered credits, with a separate Organization per client — each with its own credit pool and payment method — so spend is attributable. Every generate action displays its credit cost before you commit, and the render queue shows predicted spend.
+Subscription plus metered credits, with a separate Organization per client — each with its own credit pool and payment method — so spend is attributable. Every generate action displays its credit cost before you commit, and member credit budgets cap what each person can spend.
 
 **Who owns the work?**
 

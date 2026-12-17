@@ -109,7 +109,7 @@ The strategic value for a studio is that adaptation risk gets retired before the
 
 **Weak fits:** novels whose power is entirely in prose voice with minimal external event. Adaptations where a specific star's performance is the point. Photoreal intimate drama that lives on micro-expression in close-up.
 
-**Honest limitations:** rights and permissions are your responsibility and are a real gate on adapting anything you do not own. Style and tone still require directorial judgment; the pipeline executes intent, it does not supply it. And generation is metered — building a full film daily consumes credits, so the daily-rebuild cadence is a budget decision as well as a creative one, which is why cost is shown before every job and the render queue displays predicted spend for approve-or-postpone control.
+**Honest limitations:** rights and permissions are your responsibility and are a real gate on adapting anything you do not own. Style and tone still require directorial judgment; the pipeline executes intent, it does not supply it. And generation is metered — building a full film daily consumes credits, so the daily-rebuild cadence is a budget decision as well as a creative one, which is why cost is shown before every job and member credit budgets cap what each person can spend.
 
 ---
 

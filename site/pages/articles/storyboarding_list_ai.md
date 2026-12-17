@@ -139,7 +139,7 @@ You direct. The automation proposes the shot list and framing; you override came
 
 **How much does it cost to board a whole script?**
 
-ACT 3 AI runs on a metered credit model with the exact credit cost shown on the button before you commit, plus a render queue that shows predicted spend so you can approve or postpone a job. There is a free tier to try the workflow before spending.
+ACT 3 AI runs on a metered credit model with the exact credit cost shown on the button before you commit, plus member credit budgets that cap what each person can spend. There is a free tier to try the workflow before spending.
 
 ---
 

@@ -119,7 +119,7 @@ Yes. The Organization workspace with role-based permissions and version-controll
 
 **How do I avoid burning credits during exploratory sprints?**
 
-Render at Draft quality while exploring, use the credit estimator shown before every action, watch the render queue's predicted spend, and reserve High or 4K passes for material that is already approved.
+Render at Draft quality while exploring, use the credit estimator shown before every action, set member credit budgets, and reserve High or 4K passes for material that is already approved.
 
 **Does this work for TV episodes as well as features?**
 

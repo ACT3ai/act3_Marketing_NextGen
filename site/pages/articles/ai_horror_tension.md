@@ -97,14 +97,14 @@ When the cut is right, one-click iterative regeneration lets you request a tweak
 
 ## What it costs and how it is licensed
 
-ACT 3 is a subscription platform with metered credits. Every generation shows its exact credit cost on the button before you commit, and a render queue shows predicted spend so you can approve or postpone.
+ACT 3 is a subscription platform with metered credits. Every generation shows its exact credit cost on the button before you commit, and member credit budgets cap what each person can spend.
 
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
 | Creator | $49 | 19,600 | 49,000-credit rollover bank, 50 GB storage |
 | Pro | $175 | 70,000 | 175,000-credit rollover bank, 740 GB storage |
-| Enterprise | Contact | High volume | Unlimited storage |
+| Enterprise | Contact | High volume | High cloud storage |
 
 Your Organization workspace owns the projects, the content, and the generated assets.
 

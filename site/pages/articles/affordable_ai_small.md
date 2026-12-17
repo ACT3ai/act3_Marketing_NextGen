@@ -34,7 +34,7 @@ This page lays out real published pricing, the hidden costs to check before you 
 | Free | $0 | 800 | 0 | Kick the tires (50 MB storage; choose it in your first 6 months after sign-up and keep it after that) |
 | Creator | $49 | 19,600 | 49,000 | Regular content, 50 GB storage |
 | Pro | $175 | 70,000 | 175,000 | Higher volume, 740 GB storage |
-| Enterprise | Call | High volume | High | Unlimited storage |
+| Enterprise | Call | High volume | High | High cloud storage |
 
 A few details that matter when you're the one signing up:
 
@@ -81,9 +81,9 @@ A quick way to choose:
 - **You want to see output before you spend anything.** Free ($0, 800 credits). Run one scene.
 - **You publish regularly — social, product explainers.** Creator ($49). 19,600 credits, 50 GB of storage, and a 49,000-credit rollover bank so a light month funds a heavy one.
 - **You publish at higher volume — ads, client deliverables, campaigns.** Pro ($175). 70,000 credits, a 175,000-credit rollover bank and 740 GB of storage.
-- **You need more volume.** The Editions, from $395/month with 158,000 credits, or Enterprise, priced on request, with unlimited storage.
+- **You need more volume.** The Editions, from $395/month with 158,000 credits, or Enterprise, priced on request, with high cloud storage set with our team.
 
-Two features that protect the budget regardless of tier: a **render queue with cost estimation** showing predicted spend before you approve a job, and a **progress and cancelation panel** with live logs where canceling reclaims credits instantly.
+Two features that protect the budget regardless of tier: **member credit budgets** that cap what each person can spend, and a **progress and cancelation panel** with live logs where canceling reclaims credits instantly.
 
 ## Keeping the team small without losing control
 

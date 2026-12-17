@@ -83,7 +83,7 @@ A beat → scene → shot planner auto-computes shot lists and embeds cinematogr
 
 ### 6. Render, assemble, export
 
-Approved shots are seamlessly stitched with automatic transitions and audio integration into a production-ready cut, and episode and season assembly handles encoding and playback. Renders run at Draft, Medium, High, or 4K, with 4K ProRes masters produced per shot, scene, episode, or season. Export covers FDX, PDF, EDL, MP4/MOV and project archives, so finishing continues in Premiere Pro or DaVinci Resolve if that is where your post lives. Every job shows its exact credit cost before you commit, and the render queue shows predicted spend.
+Approved shots are seamlessly stitched with automatic transitions and audio integration into a production-ready cut, and episode and season assembly handles encoding and playback. Renders run at Draft, Medium, High, or 4K, with 4K ProRes masters produced per shot, scene, episode, or season. Export covers FDX, PDF, EDL, MP4/MOV and project archives, so finishing continues in Premiere Pro or DaVinci Resolve if that is where your post lives. Every job shows its exact credit cost before you commit, and member credit budgets cap what each person can spend.
 
 ## Why this is built for series, not one-offs
 

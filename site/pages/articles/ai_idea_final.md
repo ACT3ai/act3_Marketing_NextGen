@@ -151,7 +151,7 @@ Yes. Export goes through standard formats — FDX, PDF, EDL, MP4/MOV — with in
 
 **What does it cost?**
 
-ACT 3 AI is a metered subscription: a free plan to start, paid plans from $49/month, and credits consumed per generation with the exact credit cost shown before you commit. A render queue shows predicted spend so you can approve or postpone a job.
+ACT 3 AI is a metered subscription: a free plan to start, paid plans from $49/month, and credits consumed per generation with the exact credit cost shown before you commit. Member credit budgets cap what each person can spend.
 
 **Can I get help actually finishing it?**
 

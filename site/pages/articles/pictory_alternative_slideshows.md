@@ -85,7 +85,7 @@ Where ACT 3 AI wins is anything with a character, a location, a story, or a runt
 
 ACT 3 AI's published plans: Free ($0, 800 monthly credits), Creator ($49, 19,600 credits), Pro ($175, 70,000 credits), larger Editions from $395, and Enterprise on request. Every plan allows commercial use and every video model.
 
-Credits meter the resource-intensive actions — AI script generation, video shot creation, 3D set rendering, text-to-speech — with cost factors being quality level, resolution, and length for video, and complexity and length for script work. Exact credit cost appears on the button before you commit (for example "Generate [40 Credits]"), multiple quality/price options are offered per generation, unused credits roll over up to a per-plan cap, jobs queue with predicted spend for approval, and canceling reclaims credits instantly.
+Credits meter the resource-intensive actions — AI script generation, video shot creation, 3D set rendering, text-to-speech — with cost factors being quality level, resolution, and length for video, and complexity and length for script work. Exact credit cost appears on the button before you commit (for example "Generate [40 Credits]"), multiple quality/price options are offered per generation, unused credits roll over up to a per-plan cap, member credit budgets cap each person's spend, and canceling reclaims credits instantly.
 
 Compare on cost per finished deliverable including your hours — that's where automation shows up and subscription price doesn't.
 

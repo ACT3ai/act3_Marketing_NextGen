@@ -78,7 +78,7 @@ That distinction is the whole argument. A tool that generates a beautiful clip s
 - **One-click regeneration.** Review a shot, request a change to lighting, pacing, or mood, and regenerate — the mechanism that makes variant production cheap.
 - **Multi-platform export.** 16:9 for YouTube, 9:16 for TikTok and Reels, 1:1 for Instagram, with automated captioning and multi-lingual dubbing for international storefronts.
 
-On spend: plans run from a $0 Free plan (800 credits) through Creator at $49 (19,600 credits) and Pro at $175 (70,000 credits), with larger Editions from $395 and Enterprise quoted individually. Every plan allows commercial use. Every generation action shows its exact credit cost before you commit, and the render queue displays predicted spend — which is how you keep a per-SKU cost target. Three-stage content moderation scans prompts, scripts, and finished outputs, which matters when a catalogue team is generating at volume.
+On spend: plans run from a $0 Free plan (800 credits) through Creator at $49 (19,600 credits) and Pro at $175 (70,000 credits), with larger Editions from $395 and Enterprise quoted individually. Every plan allows commercial use. Every generation action shows its exact credit cost before you commit, and member credit budgets cap what each person can spend — which is how you keep a per-SKU cost target. Three-stage content moderation scans prompts, scripts, and finished outputs, which matters when a catalogue team is generating at volume.
 
 **When something simpler is right:** if you want your five product photos in a preset motion template with music, a slideshow app is faster and cheaper. ACT 3 AI is the right choice when you want scripted, directed, branded video, produced at catalogue scale, from one pipeline.
 
@@ -117,7 +117,7 @@ Yes. Every ACT 3 AI plan, including Free, allows commercial use, and the Organiz
 
 **How do I control costs across a catalogue?**
 
-Generate at draft quality while iterating and finish at high quality only on approved cuts. Every generation button shows its exact credit cost before it runs, the render queue shows predicted spend, and a separate "Use Credits" permission lets a manager control who can spend.
+Generate at draft quality while iterating and finish at high quality only on approved cuts. Every generation button shows its exact credit cost before it runs, member credit budgets cap what each person can spend, and a separate "Use Credits" permission lets a manager control who can spend.
 
 ---
 

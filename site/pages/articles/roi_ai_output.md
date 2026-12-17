@@ -82,7 +82,7 @@ ACT 3 AI automates end to end. It takes rough copy or a script and carries it to
 - **Automatic model routing.** Multi-model generative routing picks the appropriate engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, selecting for quality constraints and cost rather than locking you to one vendor.
 - **One-click regeneration.** Review a shot, request a change to lighting, pacing, or mood, and regenerate — the mechanism that makes revision rounds cheap.
 
-For marketing teams specifically, the platform also carries multi-platform export (16:9 for YouTube, 9:16 for TikTok and Reels, 1:1 for Instagram), automated captioning and multi-lingual dubbing, a render queue with cost estimation so spend is approved before it is incurred, role-based collaboration so product and legal can review inside the tool, and multi-tenant security with optional SAML SSO. Three-stage content moderation scans prompts, scripts, and finished outputs before download.
+For marketing teams specifically, the platform also carries multi-platform export (16:9 for YouTube, 9:16 for TikTok and Reels, 1:1 for Instagram), automated captioning and multi-lingual dubbing, the exact credit cost shown before each job so spend is approved before it is incurred, role-based collaboration so product and legal can review inside the tool, and multi-tenant security with optional SAML SSO. Three-stage content moderation scans prompts, scripts, and finished outputs before download.
 
 On plans: Pro at $175/month includes 70,000 credits a month; Creator at $49 includes 19,600; Enterprise is quoted per contract. Every plan allows commercial use and every video model. Monthly credits are the plan variable that matters most for a team running several campaigns at once.
 
@@ -112,7 +112,7 @@ Yes. Every ACT 3 AI plan, including Free, allows commercial use, and the Organiz
 
 **How do we control spend across a team?**
 
-ACT 3 AI uses a credit model with granular permissions — a "Use Credits" permission separate from editing, plus a Billing role — and every generation action shows its exact cost before it runs. The render queue displays predicted spend so a manager approves or postpones by budget.
+ACT 3 AI uses a credit model with granular permissions — a "Use Credits" permission separate from editing, plus a Billing role — and every generation action shows its exact cost before it runs. Member credit budgets cap what each person can spend.
 
 **How long before the team is productive?**
 

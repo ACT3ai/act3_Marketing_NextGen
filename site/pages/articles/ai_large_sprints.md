@@ -74,8 +74,8 @@ This is what makes a **sprint** possible. A two-to-three-hour working session on
 Credits are the billing unit, and the platform surfaces cost at the point of decision rather than in a monthly invoice:
 
 - Every credit-consuming button displays its exact cost — "Generate [40 Credits]" — with separate pricing per quality tier.
-- The render queue shows predicted GPU-minute spend so teams can approve or postpone.
-- A GPU-minute billing dashboard gives real-time spend forecasts and budget alerts.
+- Every job shows its exact credit cost before you commit.
+- Member credit budgets cap what each person can spend, and a spend report shows who spent what.
 - The progress panel lets you cancel a running job and reclaim credits instantly.
 - Unused credits roll into a Rollover Bank up to a per-plan cap, used after the monthly allocation is exhausted.
 - Every plan can use every video model and 4K upscaling, and no plan caps how many jobs run at once.
@@ -106,7 +106,7 @@ Not every marketing organization wants to staff an AI video practice. The option
 
 **How do we stop uncontrolled spending across a big team?**
 
-"Use Credits" is a separate permission from editing and from running AI, and it is described as the primary resource control. Combine it with per-action cost display, the render queue's predicted spend, budget alerts, and cancel-to-reclaim on running jobs.
+"Use Credits" is a separate permission from editing and from running AI, and it is described as the primary resource control. Combine it with per-action cost display, member credit budgets, a spend report, and cancel-to-reclaim on running jobs.
 
 **Who owns the content our team creates?**
 
@@ -122,7 +122,7 @@ Granular lock-down controls let project owners freeze approved pages, scenes, an
 
 **What are the enterprise-tier capabilities?**
 
-Enterprise is priced on request and covers high-volume credits and unlimited storage.
+Enterprise is priced on request and covers high-volume credits and high cloud storage set with our team.
 
 **Can we separate brands, divisions, or clients?**
 

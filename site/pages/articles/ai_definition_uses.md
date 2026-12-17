@@ -125,7 +125,7 @@ In a full pipeline, yes. ACT 3 AI has built-in text-to-speech that generates spo
 
 **How much does script-to-video AI cost?**
 
-ACT 3 AI runs on a metered credit model: a free plan, paid plans from $49/month, and larger Editions and Enterprise for studio and enterprise use, with the exact credit cost shown before each generation and a render queue that shows predicted spend.
+ACT 3 AI runs on a metered credit model: a free plan, paid plans from $49/month, and larger Editions and Enterprise for studio and enterprise use, with the exact credit cost shown before each generation and member credit budgets that cap what each person can spend.
 
 **Can I use the output commercially?**
 

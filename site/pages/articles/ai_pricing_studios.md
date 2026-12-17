@@ -46,7 +46,7 @@ The consequence for budgeting: your fixed cost is predictable, and your variable
 | Pro | $175 | 70,000 | 175,000 | 740 GB storage |
 | Advanced Edition | $395 | 158,000 | 395,000 | Higher-volume teams |
 | Premiere to Iconic Editions | $795–$49,000 | 318,000–19,600,000 | 2.5 months of credits | Studios, agencies, film schools |
-| Enterprise | Custom (CALL) | High volume | High | Unlimited storage |
+| Enterprise | Custom (CALL) | High volume | High | High cloud storage |
 
 One rule worth knowing before you plan a rollout: Free is for trying the product, with 800 credits a month and no rollover, so a funded production should start on a paid plan.
 
@@ -66,10 +66,10 @@ Scene planning, script structure, and storyboarding cost far less than video: Ge
 A studio's real risk is not the price list, it is uncontrolled generation. The platform is built with the controls to prevent that:
 
 - **Cost shown before commit.** Every generate button displays its exact credit cost, and every wizard Continue button carries a credit badge.
-- **Render queue with cost estimation.** Jobs queue with predicted spend so a producer approves or postpones based on budget.
+- **Member credit budgets.** Each person's spend has a hard cap, and a spend report shows who spent what.
 - **Granular permissions.** "Use Credits" is a separate permission from "Run AI" and from "Modify/Edit," so the people who can change a script are not automatically the people who can spend the budget. Roles are Read, Modify/Edit, Run AI, Use Credits, Billing, and Owner.
 - **Cancel reclaims credits.** The progress panel shows live logs, percentage complete, and a cancel button that returns unspent credits instantly.
-- **Budget dashboard.** Metered by video minutes, storage, and concurrent renders, with real-time spend forecasts and alerts.
+- **Spend report and member budgets.** Billing is in credits; a spend report shows spend by member, and member credit budgets are hard caps.
 - **Lock-down.** Owners can freeze approved pages, scenes, and shots read-only so nobody re-renders a locked sequence.
 
 ## Why studios pay for the tier above "creator"
@@ -97,7 +97,7 @@ Work it in this order:
 3. **Assume iteration.** Budget re-renders for the sequences you know are hard — dialogue-heavy scenes and anything with complex motion.
 4. **Add ancillary.** TTS for every line, upscaling for finals, B-roll for coverage.
 5. **Pick the plan by monthly credits and storage**, then use the credit allotment and Rollover Bank to smooth month-to-month.
-6. **Talk to sales before enterprise commitments.** Enterprise pricing is quoted, and it is where unlimited storage lives.
+6. **Talk to sales before enterprise commitments.** Enterprise pricing is quoted, and it is where storage above the published plans is set with our team.
 
 For teams who would rather buy the outcome than build the workflow, ACT 3 AI also offers the **Assistant Director Team** package — our team takes your feedback and makes the movie happen, for part or all of your production. That is quoted per production, not per seat.
 
@@ -105,7 +105,7 @@ For teams who would rather buy the outcome than build the workflow, ACT 3 AI als
 
 **Is there a per-minute or per-movie price?**
 
-No. You buy a plan and consume credits. Effective cost per finished minute depends on your quality tier, resolution, and how much you iterate, which is why the render queue shows estimates before you commit.
+No. You buy a plan and consume credits. Effective cost per finished minute depends on your quality tier, resolution, and how much you iterate, which is why every job shows its exact credit cost before you commit.
 
 **Do unused credits expire?**
 
@@ -117,7 +117,7 @@ Any of them. Every plan, including Free, allows commercial use of what you make;
 
 **What does Enterprise add?**
 
-Custom high-volume credits and unlimited storage.
+Custom high-volume credits and high cloud storage set with our team.
 
 **Who owns the footage and the project?**
 

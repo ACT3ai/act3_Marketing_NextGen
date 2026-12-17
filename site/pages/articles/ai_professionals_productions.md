@@ -117,7 +117,7 @@ No. It routes across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, choosing p
 
 **How do studios control spend?**
 
-Credit costs are shown before every action, a render queue displays predicted spend for approval or postponement, and the Use Credits permission separates people who can edit from people who can spend.
+Credit costs are shown before every action, member credit budgets cap what each person can spend, and the Use Credits permission separates people who can edit from people who can spend.
 
 **Does it fit into an existing post workflow?**
 
