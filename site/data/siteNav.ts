@@ -32,6 +32,8 @@ export const LINKS = {
   github: "https://github.com/ACT3ai",
   email: "mailto:ContactUs@ACT3ai.com",
   support: "mailto:support@act3ai.com",
+  /** The customer service / help center site. */
+  supportCenter: "https://support.act3ai.com/",
 } as const;
 
 export const SIGNUP = LINKS.signup;
