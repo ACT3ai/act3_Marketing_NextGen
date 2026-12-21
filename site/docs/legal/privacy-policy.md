@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised December 18, 2026**
+**Effective as of July 1, 2025 · Last revised December 21, 2026**
 
 ## Welcome
 
@@ -34,7 +34,7 @@ For further details regarding their privacy practices, please refer to the priva
 
 When you use third-party extensions, integrations, or follow references and links within our Services, the privacy policies of these third parties apply to any Personal Data you provide or consent to share with them. Their privacy statements will govern how this data is processed.
 
-**No ads or tracking in our apps.** Our web app and our desktop apps (Mac and Windows) show no advertising, contain no advertising or tracking code, and do not track you across other companies' apps or websites. The cookie and analytics text under "Cookies" below about our marketing website applies to that website only.
+**No third-party ads or cross-app tracking in our apps.** Our web app and our desktop apps (Mac and Windows) show no third-party advertising, contain no third-party advertising code, and do not track you across other companies' apps or websites. We do measure how our own apps are used, as described under Product Analytics and Session Replays below.
 
 ## Personal Data We Collect
 
@@ -80,7 +80,7 @@ Below we detail the information we collect through each of these channels:
 
 **Website Usage Data**: We automatically log data about your Website interactions, including the referring site, date and time of visit, pages viewed, and links clicked.
 
-**Desktop Apps (Mac and Windows)**: Our desktop apps collect: your user ID and an ID for each computer you sign in on (so you can see and sign out your devices); crash reports and problem reports, which include app logs, the app version and the operating system version; audio and video you record with your microphone or camera, only when you press Record, and the files you upload; and the interactions described under Product Analytics and Session Replays for the pages of our web app that the desktop app shows. The app keeps a copy of your Projects and media on your computer so you can work with them. Signing out keeps that copy, locked, so you can pick up where you left off; you can remove it from the computer with the app's remove-copy option. The desktop apps contain no advertising or tracking code.
+**Desktop Apps (Mac and Windows)**: Our desktop apps collect: your user ID and an ID for each computer you sign in on (so you can see and sign out your devices); crash and error reports, which the app sends to us automatically and which include the error's details and the app version, and problem reports you send; audio and video you record with your microphone or camera, once you allow the app to use them, and the files you upload; and the interactions described under Product Analytics and Session Replays for the pages of our web app that the desktop app shows. The app keeps a copy of your Projects and media on your computer so you can work with them. Signing out does not delete that copy; you can delete it with "Remove this computer's copy" in the app. The copy relies on your computer's own disk encryption, so turn that on if other people can use your computer.
 
 ### From Third Parties
 
@@ -151,11 +151,11 @@ We may share Personal Data with the following recipients:
 
 **Partners and Resellers**: We cooperate with third-parties that offer sales, consulting, support, and technical services for our Services. We may share your data with these partners and resellers where allowed, and with your consent when required.
 
-**AI Providers**: To run the features you choose, we send the content those features need (which may include Personal Data, such as faces, voices, or names in scripts or images) to the third-party generative-AI providers listed at https://act3ai.com/docs/ownership_of_output. Each AI Provider handles that content under its own terms and privacy statement, linked from that list, which may allow it to retain the content or use it to improve its models. Where an AI Provider offers us a no-training or limited-retention option, we use it where available. You can choose among AI Providers for many features. Before our Mac App Store app first sends your content to AI Providers, it names them and asks your permission; if you do not give it, the app signs you out and sends nothing.
+**AI Providers**: To run the features you choose, we send the content those features need (which may include Personal Data, such as faces, voices, or names in scripts or images) to the third-party generative-AI providers listed at https://act3ai.com/docs/ownership_of_output. Each AI Provider handles that content under its own terms and privacy statement, linked from that list, which may allow it to retain the content or use it to improve its models. Where an AI Provider offers us a no-training or limited-retention option, we use it where available. You can choose among AI Providers for many features. Before our Mac App Store app first sends your content to AI Providers, it tells you what is sent, names the main providers and asks your permission; if you do not agree, the app signs you out.
 
-**Subprocessors and Service Providers**: We use vendors to provide services on our behalf, including hosting and storage, email, analytics, error monitoring, support ticketing, payment processing and security. We require these vendors, by contract, to keep your Personal Data secure and confidential, to protect it with safeguards at least as protective as those described in this Privacy Statement, and to use it only to provide their services to us. Our payment processor also handles the payment data it receives under its own terms and privacy policy.
+**Subprocessors and Service Providers**: We use vendors to provide services on our behalf, including hosting and storage, email, analytics, error monitoring, support ticketing, payment processing and security. Some of these vendors, such as our payment processor, also handle the data they receive under their own terms and privacy policies.
 
-**How third parties protect your data**: Every service provider and AI Provider that receives your Personal Data from us is bound, by contract or by its published API terms, to protect it. Service providers protect it as described under Subprocessors and Service Providers. AI Providers protect it under their own terms; where those terms allow a provider to keep content or use it to improve its models, the AI Providers list (https://act3ai.com/docs/ownership_of_output) says so, so you can see it before you choose that provider.
+**How AI Providers may use your data**: Our Training page (https://act3ai.com/docs/training) summarizes what each AI Provider's terms say about training on, keeping or reviewing the content sent to it, and links to those terms, so you can read them before you choose a provider.
 
 **Other Third-party Applications**: Upon your instruction, we may share Personal Data with third-party applications you choose to connect, where available. You are responsible for the data you instruct us to share with these applications.
 
@@ -201,7 +201,7 @@ To exercise these rights, please send an email to us at contactus@act3ai.com and
 
 ### Delete your account
 
-You can delete your account yourself, in our apps (Mac, Windows and web: Settings › Account › Cancel subscription or delete account) or on our website. The app first ends any paid plans of Organizations you own, then locks your account. You can undo the deletion for 7 days. After that we delete your account and its Personal Data, and the Organizations you own with their Projects, files, face photos and voice recordings; Organizations you only belong to keep the Projects you made there. Copies in our backups are removed as those backups expire, and we keep only what the law requires us to keep (such as payment records). Copies that AI Providers already received are handled as described under "AI Providers". You can also ask us to delete your account by emailing contactus@act3ai.com.
+You can delete your account yourself in our web and desktop apps: Settings › Account › Cancel subscription or delete account. This ends the paid plans of the Organizations you own right away, without a refund, and locks your account. Download what you want to keep first: the 90-day download period that follows the end of a paid plan does not apply when you delete your account. For 7 days you can ask us to undo the deletion by emailing contactus@act3ai.com. After that it cannot be undone, and we delete your account's Personal Data and the Organizations you own with their Projects, files, face photos and voice recordings. Files leave our storage about a month later, and copies in our backups are removed as those backups expire. Organizations you only belong to keep the Projects you made there. We keep records we need for legal, tax and security reasons, such as past invoices. Copies that AI Providers already received are handled as described under "AI Providers". You can also ask us to delete your account by emailing contactus@act3ai.com.
 
 Please contact us at contactus@act3ai.com with any feedback or concerns. Depending on your region, you have the right to complain to your local Data Protection Authority.
 
@@ -252,7 +252,7 @@ Web beacons are electronic images (also called "single-pixel" or "clear GIFs") t
 
 ### How do we and our partners use cookies and similar technologies?
 
-The Services use cookies and similar technologies for a variety of purposes, including to store your preferences and settings, enable you to sign-in, analyze how our Services perform, combat fraud, and fulfill other legitimate purposes. Some of these cookies and technologies may be provided by third parties, such as our analytics providers, which may collect usage information (such as the pages you visit and the links you click), identifiers, and device information when you use our Services. Non-essential cookies are placed only on our marketing website (act3ai.com), not in our web app or desktop apps.
+The Services use cookies and similar technologies for a variety of purposes, including to store your preferences and settings, enable you to sign-in, analyze how our Services perform, combat fraud, and fulfill other legitimate purposes. Some of these cookies and technologies may be provided by third parties, such as our analytics providers, which may collect usage information (such as the pages you visit and the links you click), identifiers, and device information when you use our Services. On our marketing website (act3ai.com) we also use non-essential analytics cookies. Our web app, including the pages of it that our desktop apps show, keeps the identifiers for our own product analytics in your browser's local storage.
 
 The table below provides additional information about how we use different types of cookies:
 
