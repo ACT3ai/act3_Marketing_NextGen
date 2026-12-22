@@ -32,7 +32,7 @@ description: Latest updates and releases for ACT 3 AI.
 - Script parser for Fountain, Final Draft, and PDF
 - Beat, scene, and shot breakdown system
 - Cinematography parameter system (camera, lens, lighting)
-- Runway Gen-3 and FLUX/ComfyUI integration
+- Runway Gen-3 and FLUX integration
 - Actor management and character consistency
 - Timeline video editor
 - Export to H.264, H.265, and ProRes

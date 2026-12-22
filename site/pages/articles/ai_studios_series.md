@@ -5,7 +5,7 @@ keywords: ["ai production software for film studios", "AI filmmaking", "AI video
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_studios_series"
 article_target_query: "ai production software for film studios"
@@ -68,15 +68,15 @@ ACT 3 AI is a hosted web app built for **serious production — TV and movies** 
 
 **Consistency at series scale.** Per-character LoRA training keeps a character visually identical across dozens of renders; wardrobe variants are managed per scene for costume continuity; digital actors are cast per character for consistency across scenes and episodes; and an AI consistency auditor and bulk re-cast tool exist for when a show changes course. Sets link explicitly to scenes for automatic continuity, and a shared set library keeps locations identical across episodes.
 
-**Team collaboration and IP custody.** Work lives in an Organization — an isolated workspace owning the projects, members, subscription, credit pool, and payment method — and the Organization legally owns all projects, content, and generated assets. Version-controlled, role-based collaboration provides full change history and concurrent work without conflicts. Permissions separate Read, Modify/Edit, Run AI, Use Credits, Billing, and Owner, so a producer holds spend authority while creatives generate. Approved pages, scenes, and shots can be locked read-only. Multi-tenant isolation, optional SAML SSO and invitation-only project access are part of the platform, and 4K upscaling starts at Pro.
+**Team collaboration and IP custody.** Work lives in an Organization — an isolated workspace owning the projects, members, subscription, credit pool, and payment method — and the Organization legally owns all projects, content, and generated assets. Version-controlled, role-based collaboration provides full change history and concurrent work without conflicts. Permissions separate Read, Modify/Edit, Run AI, Use Credits, Billing, and Owner, so a producer holds spend authority while creatives generate. Approved pages, scenes, and shots can be locked read-only. Multi-tenant isolation, optional SAML SSO and invitation-only project access are part of the platform, and 4K upscaling is on every plan.
 
 **Long-form review.** Structure and assembly run to full show length: approved shots are stitched with transitions and audio into a production-ready cut, cloud rendering produces 4K ProRes masters per shot, scene, episode, or season with server-side concatenation, and shot lists export to Adobe Premiere so a showrunner can sit with the entire runtime on a unified timeline and watch the clips flow together rather than judging them in isolation. In-app, the zoomable timeline moves from full-feature overview to single-frame detail, with selection-based playback for reviewing transitions and sequences.
 
-**Departmental depth.** The editor is a three-column layout with persona-aware presets for writer, director, and actor views, a Final Draft-grade script editor, a Figma-style top-down canvas for blocking characters, cameras, and movement splines, independent head and body orientation, keyframe management, and per-shot render mode selection across 3D characters, generative characters, and hybrid environments. Performance capture covers markerless full-body motion capture from ordinary video, facial capture, and audio-driven lipsync via NVIDIA Audio2Face, with Azure Neural TTS driving dialogue timing.
+**Departmental depth.** The editor is a three-column layout with persona-aware presets for writer, director, and actor views, a Final Draft-grade script editor, a Figma-style top-down canvas for blocking characters, cameras, and movement splines, independent head and body orientation, keyframe management, and per-shot render mode selection across 3D characters, generative characters, and hybrid environments. Performance capture covers markerless full-body motion capture from ordinary video, facial capture, and audio-driven lipsync via NVIDIA Audio2Face, with text-to-speech (our own open-source voice models or ElevenLabs) driving dialogue timing.
 
 **Interop.** Blender sync gives a full round trip — send a shot or set to local Blender, do custom 3D work, sync back to the cloud — which is why VFX specialists are a named user group. Import/export covers FDX, PDF, EDL, MP4/MOV, and proprietary project archives, with ProRes and DCP output for festival and delivery needs.
 
-**Cost governance.** Every generation job is queued with predicted spend so a team can approve or postpone against budget, every action displays its exact credit cost before commit, and a metered billing dashboard tracks video minutes, storage, and concurrent renders with real-time forecasts and budget alerts. Enterprise plans are quoted for committed volume.
+**Cost governance.** Every action displays its exact credit cost before commit, member credit budgets cap what each person can spend, and a spend report shows who spent what. Enterprise plans are quoted for committed volume.
 
 **If capacity, not software, is the constraint**, ACT 3 offers an optional Assistant Director Team package — our team takes your feedback and makes the movie happen, for part or all of the production. Studios use it to absorb a peak without hiring.
 
@@ -110,7 +110,7 @@ Assembled episodes render as ProRes masters with server-side concatenation, and 
 
 **What does it cost at studio scale?**
 
-Pro is $175/month with commercial use for audiences up to 100,000 and six concurrent jobs; larger Editions start at $395/month, and Enterprise is quoted for unlimited commercial use and ten concurrent jobs. Metered usage is estimated before each job runs.
+Pro is $175/month with 70,000 credits; larger Editions start at $395/month, and Enterprise is quoted individually with high cloud storage set with our team. Every plan allows commercial use. Metered usage is estimated before each job runs.
 
 **Can we get help staffing a production?**
 

@@ -214,7 +214,7 @@ export default function Contact(): React.ReactNode {
     // No manual site-name suffix: Docusaurus appends " | ACT 3 AI" itself.
     <Layout
       title="Contact Sales and Support"
-      description="Questions, support or enterprise plans? Email ACT 3 at contactus@act3ai.com. We reply within 24 hours on business days."
+      description="Questions, support or enterprise plans? Visit support.act3ai.com or email ACT 3 at contactus@act3ai.com. We reply within 24 hours on business days."
     >
       <Head>
         <style>{PAGE_CSS}</style>
@@ -352,6 +352,20 @@ export default function Contact(): React.ReactNode {
             </div>
 
             <aside className="ct-side" aria-label="Other ways to reach us">
+              <div className="ct-panel ct-ent">
+                <p className="v4t-eyebrow">Customer Support</p>
+                <h3>Need help with your account?</h3>
+                <p>Answers, how-tos and support tickets at our customer service center.</p>
+                <a
+                  className="v4t-cta v4t-cta-sm"
+                  href={LINKS.supportCenter}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Customer support <span aria-hidden="true">›</span>
+                </a>
+              </div>
+
               <div className="ct-panel">
                 <ul className="ct-list">
                   <li>

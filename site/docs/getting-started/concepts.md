@@ -61,7 +61,6 @@ ACT 3 AI supports multiple AI video generation models. Each has different streng
 |---|---|---|
 | Google Veo 3 | Photorealistic, cinematic | Moderate |
 | Runway Gen-3 | Stylized, fast iteration | Fast |
-| FLUX (ComfyUI) | Local rendering, custom styles | Variable |
 | Hunyuan | Asian content, specific styles | Moderate |
 | Wan 2.1 | Open-source, customizable | Variable |
 

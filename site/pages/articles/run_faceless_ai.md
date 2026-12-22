@@ -5,7 +5,7 @@ keywords: ["faceless youtube channel with ai video", "AI filmmaking", "AI video 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-11-16
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "run_faceless_ai"
 article_target_query: "faceless youtube channel with ai video"
@@ -79,7 +79,7 @@ The labor in long-form AI video is not creative; it is clerical. Writing the sam
 - **Shot timing automatically** from dialogue length, action, and emotional tone, so pacing is computed rather than eyeballed.
 - **Scene and episode assembly automatically**, stitching approved shots with transitions and audio into a production-ready cut.
 
-ACT 3 AI does all of the above as part of one pipeline: script or idea in, structured beats → scenes → shots, cinematography metadata attached, prompts and first frames auto-composed, per-character LoRA training for consistency, built-in TTS driving lipsync duration, and automated scene and episode assembly at the end. Multi-model routing across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1 picks an appropriate engine per shot rather than forcing everything through one.
+ACT 3 AI does all of the above as part of one pipeline: script or idea in, structured beats → scenes → shots, cinematography metadata attached, prompts and first frames auto-composed, per-character LoRA training for consistency, built-in TTS driving lipsync duration, and automated scene and episode assembly at the end. Multi-model routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni picks an appropriate engine per shot rather than forcing everything through one.
 
 For a faceless channel specifically, the relevant part is that this is designed for full runtimes rather than clips. Projects are structured up to 2-hour movies or TV shows, with a Show ▸ Season ▸ Episode ▸ Scene ▸ Shot hierarchy that maps cleanly onto a serialized channel.
 

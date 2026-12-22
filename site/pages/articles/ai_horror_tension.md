@@ -5,7 +5,7 @@ keywords: ["ai horror movie generator", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_horror_tension"
 article_target_query: "ai horror movie generator"
@@ -97,14 +97,14 @@ When the cut is right, one-click iterative regeneration lets you request a tweak
 
 ## What it costs and how it is licensed
 
-ACT 3 is a subscription platform with metered credits. Every generation shows its exact credit cost on the button before you commit, and a render queue shows predicted spend so you can approve or postpone.
+ACT 3 is a subscription platform with metered credits. Every generation shows its exact credit cost on the button before you commit, and member credit budgets cap what each person can spend.
 
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | Personal use, 3 concurrent jobs |
-| Pro | $175 | 87,500 | Commercial use up to 100k audience, 6 concurrent jobs |
-| Enterprise | Contact | High volume | Unlimited commercial use, 10 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000-credit rollover bank, 50 GB storage |
+| Pro | $175 | 70,000 | 175,000-credit rollover bank, 740 GB storage |
+| Enterprise | Contact | High volume | High cloud storage |
 
 Your Organization workspace owns the projects, the content, and the generated assets.
 
@@ -132,7 +132,7 @@ Timeline rows for beats, camera, motion, and audio let you line a cut up against
 
 **Can I use the output commercially?**
 
-Commercial use starts at the Pro plan ($175/month) for audiences up to 100,000. Creator is for personal use.
+Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **Will content moderation block horror?**
 

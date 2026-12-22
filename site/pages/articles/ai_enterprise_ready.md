@@ -5,7 +5,7 @@ keywords: ["is ai film production ready for enterprise", "AI filmmaking", "AI vi
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_enterprise_ready"
 article_target_query: "is ai film production ready for enterprise"
@@ -41,7 +41,7 @@ Use this as your evaluation frame. Each row is a question a security review, a l
 | **Granular permissions** | Interns should not be able to burn budget | Separate Read / Edit / Run AI / Use Credits / Billing / Owner permissions |
 | **Version control** | Legal and creative both need history | Full change history, accepted-vs-proposed versions, rollback |
 | **Content moderation** | Brand and legal exposure | Scanning at prompt, script, and output stage |
-| **Cost governance** | Metered compute is a budget risk | Cost shown before every job, render queue with estimates, budget alerts |
+| **Cost governance** | Metered compute is a budget risk | Cost shown before every job, member credit budgets, spend report |
 | **Long-form capability** | Enterprise video is not 8-second clips | Structure and review across full 1–2 hour runtimes |
 | **Team scale** | Productions are 5–50 people, not one | Concurrent collaboration on one production |
 | **Interoperability** | It must hand off to existing post | FDX, PDF, EDL, MP4/MOV, ProRes masters, Premiere and Blender round-trip |
@@ -98,7 +98,7 @@ Three separate concerns that enterprises often conflate:
 
 - **Ownership.** In ACT 3 AI, the Organization — the customer's workspace — legally owns all projects, created content, and generated assets, as stated in the Terms of Service, with owner-initiated transfer requiring confirmation from both parties.
 - **Access.** Multi-tenant security with isolated workspaces per company, optional SAML SSO, invitation-only project access, and granular roles. Removing a member revokes access immediately. Project owners can lock down approved pages, scenes, and shots as read-only.
-- **Spend.** Credits are pooled at the Organization level with a distinct "Use Credits" permission, exact cost displayed before every action, a render queue showing predicted spend so teams can approve or postpone, real-time forecasts, and budget alerts.
+- **Spend.** Credits are pooled at the Organization level with a distinct "Use Credits" permission, exact cost displayed before every action, member credit budgets that cap what each person can spend, and a spend report.
 
 ---
 
@@ -113,7 +113,7 @@ A realistic path, in order:
 5. **Decide the staffing model.** Either you build the internal capability, or you buy it. ACT 3 AI offers an optional **Assistant Director Team** package where our team takes your feedback and makes the production happen — for part or all of the production team. For enterprises with a script and a deadline but no AI production staff, that is often the difference between a pilot and a program.
 6. **Then expand to brand-facing and long-form work.**
 
-Enterprise plans on ACT 3 AI include high-volume credits, unlimited storage, unlimited commercial use, ten concurrent jobs and custom terms. Pricing across the platform runs from a free plan through Creator ($49) and Pro ($175), with larger Editions from $395/month and Enterprise quoted individually.
+Enterprise plans on ACT 3 AI include high-volume credits, high cloud storage set with our team and custom terms. Pricing across the platform runs from a free plan through Creator ($49) and Pro ($175), with larger Editions from $395/month and Enterprise quoted individually.
 
 ---
 
@@ -133,7 +133,7 @@ Both exist, and the difference is the whole evaluation. Clip generators cap out 
 
 **How do enterprises control AI video costs?**
 
-Through metered credit pools scoped to the organization, a separate permission for who may spend them, cost displayed before every job, a render queue with predicted spend for approve-or-postpone decisions, and real-time forecasts with budget alerts. Governance is a feature set, not a policy document.
+Through metered credit pools scoped to the organization, a separate permission for who may spend them, cost displayed before every job, member credit budgets that cap what each person can spend, and a spend report. Governance is a feature set, not a policy document.
 
 **What about brand safety and inappropriate content?**
 

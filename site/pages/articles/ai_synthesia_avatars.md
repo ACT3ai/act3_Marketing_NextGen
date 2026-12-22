@@ -5,7 +5,7 @@ keywords: ["act3 ai vs synthesia", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_synthesia_avatars"
 article_target_query: "act3 ai vs synthesia"
@@ -71,7 +71,7 @@ This is ACT 3 AI's central strength, so it's worth being concrete about what's u
 - **Render mode per shot.** Choose 3D characters on a 2D background, a full 3D environment, generative AI only, or a hybrid — per shot.
 - **Style presets.** Cinematic realism, 3D animated, cartoon 2D, or anime, with every parameter overridable and style-reference images for brand alignment.
 
-Underneath, shots route across Google Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1 — the platform picks a suitable engine per shot rather than locking you to one model.
+Underneath, shots route across Seedance, Veo 3.1, Grok Imagine and Gemini Omni — the platform picks a suitable engine per shot rather than locking you to one model.
 
 ## Marketing-team practicalities
 
@@ -81,7 +81,7 @@ Both categories are SaaS, but check these before you commit:
 - **Brand and legal safety.** A three-stage content moderation scanner checks prompts before generation, scripts before production, and finished outputs before download.
 - **Ownership.** Your Organization owns all projects, content, and generated assets.
 - **Delivery.** One-click export at 16:9, 9:16, and 1:1, plus FDX/PDF/EDL/MP4/MOV and project archives into Premiere Pro or DaVinci Resolve.
-- **Cost visibility.** Credits with the exact cost shown before each job, a render queue with predicted spend, and cancel-to-reclaim on running jobs.
+- **Cost visibility.** Credits with the exact cost shown before each job, member credit budgets that cap what each person can spend, and cancel-to-reclaim on running jobs.
 
 ## Which do you need?
 
@@ -105,7 +105,7 @@ Yes — it includes an "Explainer" story framework, built-in TTS with language a
 
 **Does ACT 3 AI do multi-language versions?**
 
-Dialogue is generated with built-in text-to-speech (Azure Neural TTS) with per-character voice settings including language and accent. If mass localization is your primary requirement, verify the specific language list against your needs — breadth of language coverage is the area where dedicated avatar platforms have concentrated most.
+Dialogue is generated with built-in text-to-speech (our own open-source voice models or ElevenLabs) with per-character voice settings including language and accent. If mass localization is your primary requirement, verify the specific language list against your needs — breadth of language coverage is the area where dedicated avatar platforms have concentrated most.
 
 **Do I need 3D or Blender skills to use the cinematography controls?**
 

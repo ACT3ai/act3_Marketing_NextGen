@@ -5,7 +5,7 @@ keywords: ["ab test video ad variants with ai", "AI filmmaking", "AI video gener
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "test_dozens_ai"
 article_target_query: "ab test video ad variants with ai"
@@ -74,7 +74,7 @@ Here is the workflow that makes high-variant video testing practical.
 
 **Day 0 — Build the master production.** Import the script or expand a concept into structure. Define characters with wardrobe, sets linked to scenes, cinematography per shot, one style preset. This is the asset everything else inherits from.
 
-**Day 1 — Generate the variant set.** Change one dimension — the hook line, say — and rebuild. Automatic first frames, automatically composed video prompts and first-frame prompts, TTS voiceover driving lipsync timing, multi-model rendering across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan and Wan 2.1, and automatic scene assembly with transitions and audio into a finished cut per variant. Export each variant in 16:9, 9:16, and 1:1.
+**Day 1 — Generate the variant set.** Change one dimension — the hook line, say — and rebuild. Automatic first frames, automatically composed video prompts and first-frame prompts, TTS voiceover driving lipsync timing, multi-model rendering across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and automatic scene assembly with transitions and audio into a finished cut per variant. Export each variant in 16:9, 9:16, and 1:1.
 
 **Day 2 — Launch and collect.**
 
@@ -109,8 +109,8 @@ The editing approach is bounded by what was shot. The rebuild approach is bounde
 Thirty variants means thirty times the generation, so cost control has to be part of the process rather than a surprise at month end:
 
 - **Exact credit cost shown before every action**, per quality level, so you can choose draft quality for the test round and high quality for the winner.
-- **Render queue with predicted spend**, letting the team approve or postpone jobs against budget.
-- **Real-time spend forecasts and budget alerts.**
+- **Member credit budgets**, so each person's spend has a hard cap.
+- **Member credit budgets and a spend report.**
 - **A distinct "Use Credits" permission**, so juniors can build variants but only designated people can spend against them.
 - **Credit pooling at the organization level**, with rollover banking of unused credits.
 
@@ -127,7 +127,7 @@ For agencies running this across clients, a few things matter beyond the creativ
 - **Tagging for bulk operations**, applying custom tags to scenes and shots and rendering everything tagged in one action — the natural mechanism for managing variant sets.
 - **Version history** with accepted-versus-proposed versions, so you can show a client exactly what changed between rounds.
 - **Full change history and rollback**, which matters when a client asks for round two's version back.
-- **Commercial use**, starting at the Pro plan for audiences up to 100,000.
+- **Commercial use** on every plan, including Free.
 
 ---
 
@@ -155,7 +155,7 @@ Not automatically — a human decides what the data means. But the rebuild cycle
 
 **How do I control spend across dozens of variants?**
 
-Run test rounds at lower render quality, with exact credit costs shown before each job, a render queue displaying predicted spend for approve-or-postpone decisions, budget alerts, and a separate permission controlling who may spend credits. Reserve high-quality renders for the winning variant.
+Run test rounds at lower render quality, with exact credit costs shown before each job, member credit budgets, and a separate permission controlling who may spend credits. Reserve high-quality renders for the winning variant.
 
 ---
 

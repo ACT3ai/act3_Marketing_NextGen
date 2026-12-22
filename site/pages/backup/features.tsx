@@ -47,7 +47,6 @@ export default function Features(): ReactNode {
               items: [
                 { title: "Google Veo 3", desc: "Generate high-quality cinematic video with Google's latest model. Best-in-class realism." },
                 { title: "Runway ML", desc: "Fast iteration and stylized video via Runway Gen-3. Great for stylized and artistic shots." },
-                { title: "ComfyUI / FLUX", desc: "Local rendering pipeline via ComfyUI with FLUX models for full creative control." },
                 { title: "Hunyuan & Wan 2.1", desc: "Alternative open-source models for specialized styles and local GPU rendering." },
               ],
             },

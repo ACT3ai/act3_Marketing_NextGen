@@ -15,7 +15,6 @@ ACT 3 AI integrates with the leading AI video models and creative tools.
 |---|---|---|
 | Google Veo 3 | Video generation | Available |
 | Runway Gen-3 Alpha | Video generation | Available |
-| ComfyUI + FLUX | Local rendering | Available |
 | Hunyuan Video | Video generation | Available |
 | Wan 2.1 | Video generation | Available |
 | Stable Video Diffusion | Video generation | Coming soon |

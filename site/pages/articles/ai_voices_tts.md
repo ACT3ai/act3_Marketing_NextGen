@@ -5,7 +5,7 @@ keywords: ["ai video generator with lip sync and voices", "AI filmmaking", "AI v
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-07
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_voices_tts"
 article_target_query: "ai video generator with lip sync and voices"
@@ -54,7 +54,7 @@ None of these are exotic. They are the ordinary tax of a four-tool workflow, and
 
 ACT 3 AI is a hosted web app that takes a script or a story idea all the way to production video. Audio and performance are stages inside that pipeline rather than bolt-ons:
 
-**Text-to-speech from the script itself.** Built-in TTS generates spoken lines from the script's dialogue and embeds them directly into the rendered video timeline. Because the script is the source, changing a line changes the audio — you are not re-typing dialogue into a separate tool. Azure Neural TTS handles per-shot conversion.
+**Text-to-speech from the script itself.** Built-in TTS generates spoken lines from the script's dialogue and embeds them directly into the rendered video timeline. Because the script is the source, changing a line changes the audio — you are not re-typing dialogue into a separate tool. Our own open-source voice models and ElevenLabs handle per-shot conversion.
 
 **Audio drives the shot length.** TTS output drives lipsync duration, and the visuals calculation engine determines shot timing and pacing from dialogue length, action, and emotional tone. This is the inversion that matters: the line sets the duration instead of you guessing a duration and hoping the line fits.
 

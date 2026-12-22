@@ -5,7 +5,7 @@ keywords: ["ai video tool that automates whole pipeline", "AI filmmaking", "AI v
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "end_automation_ai"
 article_target_query: "ai video tool that automates whole pipeline"
@@ -86,7 +86,7 @@ Rather than a slogan, the specific automations:
 - **Auto-written prompts** for the videos and for the first frames, composed from narrative, style, camera, lighting, audio and motion data.
 - **Auto-generated first frames** across the shot list rather than one at a time.
 - **Auto-built character sheets** with the right outfits per situation.
-- **Multi-model routing** across Google Veo 3, Runway, FLUX, Stable Diffusion SDXL, ComfyUI, Hunyuan and Wan 2.1, selecting per shot and able to pick the cheapest engine meeting the quality bar.
+- **Multi-model routing** across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, selecting per shot and able to pick the cheapest engine meeting the quality bar.
 - **Built-in TTS with lip-sync**, embedded into the rendered timeline.
 - **Automatic scene and episode assembly** with transitions and audio into a production-ready cut.
 - **A dependency graph and Calc Engine** that cascade edits through script and renders when something changes.
@@ -98,7 +98,7 @@ Pipelines are not free.
 
 - **Setup before payoff.** You define cast, sets and style before generating. That front-loading is what makes 650 shots consistent, but it is real work on day one.
 - **It is a professional tool.** More surface area than a prompt box. The Editor has persona-aware layouts precisely because a writer and a cinematographer need different views.
-- **Metered cost is visible.** Credits are consumed per generation, with cost shown before you commit and a render queue estimating spend. That transparency is good, but volume is volume.
+- **Metered cost is visible.** Credits are consumed per generation, with cost shown before you commit and member credit budgets capping each person's spend. That transparency is good, but volume is volume.
 - **One-off clips get no benefit.** If your job is a single hero shot, use a generator.
 
 And the trade-offs of staying on a stack: no shared source of truth, consistency maintained by hand, no full-length view, and every iteration repeating the entire manual chain. That last one is decisive — the value of a pipeline compounds on the *second* pass, when the whole piece can be regenerated from notes rather than rebuilt.
@@ -123,7 +123,7 @@ Yes — that is the category ACT 3 AI sits in: script import or AI story expansi
 
 **Do pipeline tools use their own video model?**
 
-Not necessarily, and that is a feature. ACT 3 AI routes across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan and Wan 2.1 with an engine-agnostic, swappable architecture — so improvements in any model reach your production without changing your workflow. Note that some prompt-to-video services come and go; Sora is winding down in 2026, which is exactly the risk a routed, multi-model approach hedges.
+Not necessarily, and that is a feature. ACT 3 AI routes across Seedance, Veo 3.1, Grok Imagine and Gemini Omni with an engine-agnostic, swappable architecture — so improvements in any model reach your production without changing your workflow. Note that some prompt-to-video services come and go; Sora is winding down in 2026, which is exactly the risk a routed, multi-model approach hedges.
 
 **Will automation take away my creative control?**
 

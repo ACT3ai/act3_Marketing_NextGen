@@ -19,10 +19,6 @@ with excellent motion consistency and cinematic lighting. Best for dramatic, nar
 Fast, reliable video generation with strong adherence to prompts. Excellent for stylized content,
 product videos, and quick iteration cycles.
 
-### ComfyUI + FLUX
-Local rendering pipeline via ComfyUI with FLUX image and video models. Ideal when you need full
-creative control, custom LoRAs, or want to keep content on-premises.
-
 ### Hunyuan Video
 Tencent's open-source video model with strong performance on diverse content types.
 

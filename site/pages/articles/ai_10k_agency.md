@@ -5,7 +5,7 @@ keywords: ["ai video production cost vs agency", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_10k_agency"
 article_target_query: "ai video production cost vs agency"
@@ -71,7 +71,7 @@ ACT 3 AI is designed against exactly that failure. Its stated aim is to collapse
 - **First frames and prompts generated.** The platform auto-generates first frames, the prompts for those first frames, and the prompts for the videos — plus character sheets with the correct outfits per scene.
 - **Voice and lipsync built in.** Text-to-speech generates spoken lines from the script directly into the rendered timeline and drives lipsync duration.
 - **Assembly automated.** Approved shots stitch with transitions and audio into a production-ready cut, with exports at 16:9, 9:16, and 1:1 plus EDL and MP4/MOV for finishing in Premiere or Resolve.
-- **Model choice handled for you.** Multi-model routing selects among Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1 per shot, with the adapter layer choosing the cheapest engine that meets the quality constraint.
+- **Model choice handled for you.** Multi-model routing selects among Seedance, Veo 3.1, Grok Imagine and Gemini Omni per shot, with the adapter layer choosing the cheapest engine that meets the quality constraint.
 
 That automation is what makes the in-house column of the table realistic rather than theoretical.
 
@@ -82,13 +82,13 @@ ACT 3 AI is a SaaS subscription with metered usage. Credits are the internal cur
 | Plan | Price | Monthly credits | Rollover cap | Notable |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 24,500 | 61,250 | Personal use, 3 concurrent jobs |
-| Pro | $175 | 87,500 | 218,750 | Commercial use up to 100k audience, 6 concurrent jobs |
-| Enterprise | Contact | High volume | High | Unlimited commercial use, 10 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000 | 50 GB storage |
+| Pro | $175 | 70,000 | 175,000 | 740 GB storage |
+| Enterprise | Contact | High volume | High | High cloud storage |
 
-Larger Editions start at $395/month (Advanced, 197,500 credits) and run to $49,000/month (Iconic, 24,500,000 credits).
+Larger Editions start at $395/month (Advanced, 158,000 credits) and run to $49,000/month (Iconic, 19,600,000 credits).
 
-Cost visibility is built into the workflow rather than arriving on an invoice: the exact credit cost is shown on the generate button before you commit (with separate pricing per quality level), the render queue shows predicted spend so a team can approve or postpone a job on budget grounds, a dashboard gives real-time spend forecasts and budget alerts, and canceling a running job reclaims credits instantly. The Use Credits permission is separate from editing rights, so only designated people can spend.
+Cost visibility is built into the workflow rather than arriving on an invoice: the exact credit cost is shown on the generate button before you commit (with separate pricing per quality level), member credit budgets cap what each person can spend, and canceling a running job reclaims credits instantly. The Use Credits permission is separate from editing rights, so only designated people can spend.
 
 ## Where the agency still wins
 
@@ -130,11 +130,11 @@ Someone who can write or approve a script and give direction. The platform is bu
 
 **How do we avoid surprise costs?**
 
-Costs are shown before the spend: exact credit cost on the generate button, predicted spend in the render queue, real-time forecasts and budget alerts, credit reclaim on cancel, and a separate Use Credits permission limiting who can spend.
+Costs are shown before the spend: exact credit cost on the generate button, member credit budgets, a spend report, credit reclaim on cancel, and a separate Use Credits permission limiting who can spend.
 
 **Who owns the videos we make?**
 
-The Organization — your workspace — legally owns the projects, content, and generated assets, per the Terms of Service. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use.
+The Organization — your workspace — legally owns the projects, content, and generated assets, per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **How fast is a video, realistically?**
 

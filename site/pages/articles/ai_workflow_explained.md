@@ -5,7 +5,7 @@ keywords: ["ai film production workflow end to end", "AI filmmaking", "AI video 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_workflow_explained"
 article_target_query: "ai film production workflow end to end"
@@ -85,17 +85,17 @@ Four traditionally siloed departments unify here, and the decisions become struc
 
 **Cinematography.** A canonical grammar of 22 standard shot types, extended with key-framed camera curves. The AI cinematography engine converts shot specs into detailed camera moves with automated pacing and no manual key-framing. "Camera Focus To" targets a specific character, a group, or the character being spoken with, with one designated primary focus guiding the AI's framing.
 
-**Characters and performance.** Digital actors are cast per character for consistency across scenes and episodes; per-character LoRA models keep appearance identical across dozens of renders; wardrobe variants are described per situation. Performance comes from marker-less full-body motion capture extracted from ordinary video — no MoCap suit — plus facial capture and dialogue-driven lip-sync via technologies like NVIDIA Audio2Face, and Azure Neural TTS driving lip-sync duration per shot.
+**Characters and performance.** Digital actors are cast per character for consistency across scenes and episodes; per-character LoRA models keep appearance identical across dozens of renders; wardrobe variants are described per situation. Performance comes from marker-less full-body motion capture extracted from ordinary video — no MoCap suit — plus facial capture and dialogue-driven lip-sync via technologies like NVIDIA Audio2Face, and text-to-speech (our own open-source voice models or ElevenLabs) driving lip-sync duration per shot.
 
 **Lighting.** Designed before rendering, with automatic matching to background plates for visual consistency.
 
 ## Stage 5 — Generation
 
-All of the above collapses into a **"Mega Prompt"** — narrative, style, camera, lighting, audio, and motion bundled into a single multi-modal prompt for the generative engine. An adapter layer routes to local ComfyUI node graphs or cloud text-to-video APIs, and multi-model routing selects the best engine per shot across Flux, Stable Diffusion SDXL, Runway, Google Veo 3, ComfyUI, Hunyuan, and Wan 2.1 based on style and complexity, with auto-selection favoring the cheapest engine that meets the quality constraint.
+All of the above collapses into a **"Mega Prompt"** — narrative, style, camera, lighting, audio, and motion bundled into a single multi-modal prompt for the generative engine. An adapter layer routes to cloud text-to-video APIs, and multi-model routing selects the best engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni based on style and complexity, with auto-selection favoring the cheapest engine that meets the quality constraint.
 
 Operationally this stage is a queue, and a studio should treat it like one:
 
-- Every job queues with **predicted spend** shown before approval.
+- Every job shows its **exact credit cost** before you commit, and member credit budgets cap what each person can spend.
 - Jobs run **asynchronously** on dedicated GPU nodes so the UI stays responsive.
 - A **progress and cancelation panel** shows live logs, percentage complete, and credits consumed; canceling reclaims credits instantly.
 - Render profiles link shots to visual modes and technical parameters — resolution, frame rate, quality tier (Draft, Medium, High, 4K).
@@ -143,7 +143,7 @@ Per-character LoRA models trained behind the scenes, digital actor casting locke
 
 **What are the biggest cost drivers?**
 
-Quality level, resolution, and video length for generation; script complexity and length for AI story work; plus 3D set and prop generation and ancillary services like TTS and upscaling. Costs display before each action, and jobs queue with predicted spend for approval.
+Quality level, resolution, and video length for generation; script complexity and length for AI story work; plus 3D set and prop generation and ancillary services like TTS and upscaling. Costs display before each action, and member credit budgets cap what each person can spend.
 
 **Can a studio run this with existing crew roles?**
 

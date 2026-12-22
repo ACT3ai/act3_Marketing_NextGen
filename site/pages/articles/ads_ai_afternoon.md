@@ -5,7 +5,7 @@ keywords: ["how to make video ads from a script with ai", "AI filmmaking", "AI v
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ads_ai_afternoon"
 article_target_query: "how to make video ads from a script with ai"
@@ -78,7 +78,7 @@ You keep control where control matters. Shot type, camera direction, lens, movem
 
 ## Step 4: Render in parallel and review as a cut
 
-Queue the shots and let them run concurrently — plan tiers differ in how many jobs run at once, and every job shows its credit cost before you commit, so there are no billing surprises mid-afternoon.
+Queue the shots and let them run in parallel on every plan; every job shows its credit cost before you commit, so there are no billing surprises mid-afternoon.
 
 Then review as a **cut**, not as clips. Play the assembled ad end to end on the timeline. Ads fail on rhythm far more often than on any individual frame: the hook lands a beat late, the product shot is a half-second short, the CTA feels rushed. You cannot see that in a thumbnail grid.
 
@@ -134,11 +134,11 @@ Yes — export 16:9, 9:16, and 1:1 from the same production, plus captions and d
 
 **What does it cost?**
 
-ACT 3 AI is a subscription with metered credits. Plans start with Free ($0), then Creator ($49/month), Pro ($175/month) and Enterprise, with larger Editions from $395/month. Every generate action shows its credit cost before you click, and the render queue shows predicted spend so a team can approve or postpone jobs.
+ACT 3 AI is a subscription with metered credits. Plans start with Free ($0), then Creator ($49/month), Pro ($175/month) and Enterprise, with larger Editions from $395/month. Every generate action shows its credit cost before you click, and member credit budgets cap what each person can spend.
 
 **Can I use the output commercially?**
 
-Commercial use depends on your plan: Pro ($175/month) includes it for audiences up to 100,000, and Enterprise covers unlimited commercial use. Check your plan before shipping paid media.
+Yes. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 ## Try it on your next script
 

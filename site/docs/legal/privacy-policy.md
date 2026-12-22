@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised December 4, 2026**
+**Effective as of July 1, 2025 · Last revised December 21, 2026**
 
 ## Welcome
 
@@ -22,27 +22,23 @@ Please read this Privacy Statement carefully to understand our policies and prac
 
 ### End User Notice: Organization-Provided Accounts
 
-When a school or employer supplies your ACT 3 account, they assume the role of Data Controller for most Personal Data used in our Services. This enables them to:
+If you use ACT 3 as a member of an Organization Account (for example, one set up by your employer, school or studio), the Organization's owners and administrators may be able to:
 - Manage and administer your ACT 3 account, including adjusting privacy settings.
 - Access and utilize your Personal Data, which includes details on how you use the Services, as well as your content and files.
 
-Should you access a Service through an account provided by an organization, such as your employer or school, the organization becomes the Data Controller, and this Privacy Statement's direct applicability to you changes. Even so, ACT 3 remains dedicated to preserving your privacy rights. In such circumstances, ACT 3 functions as a Data Processor, adhering to the Data Controller's instructions regarding your Personal Data's processing. A Data Protection Agreement governs the relationship between ACT 3 and the Data Controller.
+ACT 3 is the Data Controller for the Personal Data described in this Privacy Statement, including when you use an Organization Account. If your organization has signed a separate data protection agreement with ACT 3 that makes the organization the Data Controller for some of that data, that agreement applies to that data, and ACT 3 processes it on the organization's instructions.
 
 For further details regarding their privacy practices, please refer to the privacy statement of the organization providing your account.
-
-In cases where your organization grants access to ACT 3 products, ACT 3 acts as the Data Controller solely for specific processing activities. These activities are clearly defined in a contractual agreement with your organization, known as a Data Protection Agreement. You can review our standard Data Protection Agreement at ACT 3 Data Protection Agreement. For those limited purposes, this Statement governs the handling of your Personal Data. For all other aspects of ACT 3 product usage, your organization's policies apply.
 
 ### Third Party Access and Data Protection
 
 When you use third-party extensions, integrations, or follow references and links within our Services, the privacy policies of these third parties apply to any Personal Data you provide or consent to share with them. Their privacy statements will govern how this data is processed.
 
-These third parties may include: advertisers; analytics companies; your mobile device manufacturer; your mobile service provider; your Internet provider; and others. Such parties may use tracking technologies to collect information about you when you use ACT 3. The information they collect may be associated with your Personal Data or they may collect information about your online activities over time and across different websites, apps, and other online services websites.
-
-ACT 3 does not control these third parties' tracking technologies or collection of Personal Data. If you have any questions about an advertisement or other targeted content, you should contact the responsible third party provider directly. 
+**No third-party ads or cross-app tracking in our apps.** Our web app and our desktop apps (Mac and Windows) show no third-party advertising, contain no third-party advertising code, and do not track you across other companies' apps or websites. We do measure how our own apps are used, as described under Product Analytics and Session Replays below.
 
 ## Personal Data We Collect
 
-Personal Data is collected from you directly, automatically from your device, and also from third parties. The Personal Data ACT 3 processes when you use the Services depends on variables like how you interact with our Services (such as through web interfaces, desktop or mobile applications), the features you use (such as pull requests), and your method of accessing the Services (your preferred IDE).
+Personal Data is collected from you directly, automatically from your device, and also from third parties. The Personal Data ACT 3 processes when you use the Services depends on variables like how you interact with our Services (such as through web interfaces, desktop or mobile applications), the features you use (such as script import, image, video and voice generation, and digital actors), and your method of accessing the Services (such as our web app, command-line tools or MCP integration).
 
 Below we detail the information we collect through each of these channels:
 
@@ -50,9 +46,9 @@ Below we detail the information we collect through each of these channels:
 
 **Account Data**: We collect certain information when you open an account such as your ACT 3 handle, name, email address, password, payment information, and transaction information.
 
-**User Content and Files**: When you use our Services, we collect Personal Data included as part of the information you provide such as code, inputs, text, documents, images, or feedback.
+**User Content and Files**: When you use our Services, we collect Personal Data included as part of the information you provide such as scripts, prompts, text, documents, images, video, audio, voice recordings, or feedback.
 
-**Demographic Information**: In some cases, you provide us with ethnicity, gender, or similar demographic details.
+**Demographic Information**: If you are a voice actor, you may give us your voice gender for casting. You may also include details such as gender or ethnicity in your content (for example, in character descriptions); we use them only to provide the Services.
 
 **Feedback Data**: This consists of information you submit through surveys, reviews, or interactive features.
 
@@ -64,7 +60,7 @@ Below we detail the information we collect through each of these channels:
 
 **Sales and Marketing Data**: This includes information provided for promotional communications, such as name, email address, and company name.
 
-**Support Data**: When you seek customer support, we collect details like code, text, or multimedia files.
+**Support Data**: When you seek customer support, we collect details like text, screenshots, or multimedia files.
 
 ### Automatically
 
@@ -72,25 +68,29 @@ Below we detail the information we collect through each of these channels:
 
 **Essential Cookies and Similar Tracking Technologies**: We use cookies and similar technologies to provide essential functionality like storing settings and recognizing you while using our Services.
 
-**Non-essential Cookies**: Depending on your jurisdiction, we may use online analytics products that use cookies to help us analyze how de-identified users use our Services and to enhance your experience. We may also employ third-party cookies to gather data for interest-based advertising. In some jurisdictions, we only use non-essential cookies after obtaining your consent.
+**Non-essential Cookies**: Depending on your jurisdiction, we may use online analytics products that use cookies to help us analyze how people use our Services and to enhance your experience.
 
 **Email Marketing Interactions**: Our emails may have web beacons that offer information on your device type, email client, email reception, opens, and link clicks.
 
-**Geolocation Information**: Depending on the Service's functionality, we collect regional geolocation data.
+**Geolocation Information**: We do not collect your device's precise location. We estimate your approximate location (such as country or region) from your IP address, for security and analytics. When you use the Map page in Sets, the places you search for and the map areas you view are sent from your browser directly to Google Maps, together with your IP address and browser information, and Google handles them under the Google Privacy Policy (https://policies.google.com/privacy). We save the map area you choose for a set with that set.
 
-**Service Usage Information**: We collect data about your interactions with the Services, such as IP address, device information, session details, date and time of requests, device type and ID, operating system and application version, information related to your contributions to repositories, and performance of specific features or Services.
+**Service Usage Information**: We collect data about your interactions with the Services, such as IP address, device information, session details, date and time of requests, device type and ID, operating system and application version, and performance of specific features or Services.
+
+**Error Session Replays**: To find and fix errors, our error-monitoring provider (Sentry) records a replay of a sample of web-app sessions, showing page layout, clicks and navigation. Text on the page is masked and images and videos are blocked in these replays.
+
+**Product Analytics and Session Replays**: To see how people use our Services and to find and fix problems, we run a product analytics service (PostHog) on our own servers. It records the pages you visit, your clicks (including clicks that get no response), errors you run into, steps such as creating a Project or a first video, and a replay of your sessions in our web and desktop apps. This data is linked to your user ID, not to your name or email, and is stored with your IP address and an approximate location derived from it. Replays show our interface, the names of your Projects and of what they contain (such as scenes, shots, sets and characters), and the images and videos in them. Replays are set up to mask what you type, the text you write (such as scripts, prompts, descriptions, notes and chat), the names and email addresses of people and organizations, and credentials. Our staff use this data only to fix problems and improve the Services, and we do not sell it or give it to third parties for their own use. We keep analytics events for up to 12 months and replays for up to 90 days.
 
 **Website Usage Data**: We automatically log data about your Website interactions, including the referring site, date and time of visit, pages viewed, and links clicked.
 
+**Desktop Apps (Mac and Windows)**: Our desktop apps collect: your user ID and an ID for each computer you sign in on (so you can see and sign out your devices); crash and error reports, which the app sends to us automatically and which include the error's details and the app version, and problem reports you send; audio and video you record with your microphone or camera, once you allow the app to use them, and the files you upload; and the interactions described under Product Analytics and Session Replays for the pages of our web app that the desktop app shows. The app keeps a copy of your Projects and media on your computer so you can work with them. Signing out does not delete that copy; you can delete it with "Remove this computer's copy" in the app. The copy relies on your computer's own disk encryption, so turn that on if other people can use your computer.
+
 ### From Third Parties
 
-**Information from Other Users of the Services**: Other users may share information about you when they submit issues and comments. We may also receive information about you if you are identified as a representative or administrator on your company's account.
-
-**Publicly Available Sources**: We may acquire information about you from publicly available sources like public ACT 3 repositories.
+**Information from Other Users of the Services**: Other users may share information about you, for example in comments or in content they upload. We may also receive information about you if you are identified as a representative or administrator on your company's account.
 
 **Services You Linked to Your ACT 3 Account**: When you or your administrator integrate third-party apps or services with our Services, we receive information based on your settings with those services. This can include details like your name and email from services like Google for authentication. The information we receive depends on the third-party's settings and privacy policies. Always review these to understand what data is shared with our Services.
 
-**Vendors, Partners, and Affiliates**: We may receive information about you from third parties, like vendors, resellers, partners, or affiliates for the purposes outlined in this statement. 
+**Payment Processor**: Our payment processor (Stripe) tells us whether a payment succeeded and the card brand and last four digits; we never receive your full card number.
 
 ## Biometric Data (Faces and Voices)
 
@@ -100,7 +100,12 @@ Below we detail the information we collect through each of these channels:
 
 **Who may receive it**: The AI Providers that generate Outputs from it (listed at https://act3ai.com/docs/ownership_of_output), which handle it under their own terms; our hosting and storage providers; our staff when they help you with support; people you share it with or who can access your Organization's Projects; and others where the law requires.
 
-**How long we keep it**: We keep Biometric Data while it is needed to provide the Services to you, and we retain and destroy it as required by applicable law, including the Illinois Biometric Information Privacy Act (BIPA) where it applies.
+**How long we keep it**: We keep Biometric Data only while it is needed to provide the Services to you. We delete it:
+
+- **when you delete it:** when you delete the digital actor, character, Project or Organization that holds it, about 30 days later, once it leaves the Trash. Its files leave our storage within about 30 more days. A digital actor that a character in one of your Projects still uses stays until that character is deleted;
+- **when your Organization is no longer used:** in any case, if no one has used your Organization for 3 years, we email its members, and 30 days later we delete its face photos and voice recordings.
+
+Copies in our backups are removed as those backups expire. AI Providers handle the copies they received under their own terms (listed at https://act3ai.com/docs/ownership_of_output). We keep Biometric Data longer only where the law requires it, and we retain and destroy it as required by applicable law, including the Illinois Biometric Information Privacy Act (BIPA) where it applies.
 
 **Consent of the people shown**: You must have the written consent of each real person whose face, body or voice you upload or use, as required by Section 5.2 (item 1) and Section 13.3 of our Terms of Service.
 
@@ -108,7 +113,7 @@ Below we detail the information we collect through each of these channels:
 
 ## Processing Purposes: How We Use Your Personal Data
 
-The Personal Data we process depends on your interaction and access methods with our Services, including the interfaces (web, desktop, mobile apps), features used (pull requests), and your preferred access tools (like your IDE). This section details all the potential ways ACT 3 may process your Personal Data:
+The Personal Data we process depends on your interaction and access methods with our Services, including the interfaces and features you use and how you access them. This section details all the potential ways ACT 3 may process your Personal Data:
 
 **Business Operations**: We use Personal Data for activities like billing, accounting, and compensation. This includes creating aggregated statistical data for internal reporting, financial reporting, revenue planning, capacity planning, and forecast modeling (including product strategy).
 
@@ -126,15 +131,11 @@ The Personal Data we process depends on your interaction and access methods with
 
 **Ongoing Service Performance**: Personal Data helps us keep the Services up to date and performant, and meet user productivity, reliability, efficacy, quality, privacy, accessibility and security needs.
 
-**Complying with and resolving legal obligations**: Including responding to Data Subject Requests for Personal Data processed by ACT 3 as Controller (for example website data), tax requirements, agreements, and disputes.
-
-**Delivering Professional Services**: We use Personal Data to deliver training, consulting or implementation ("Professional Services"). This includes providing technical support, professional planning, advice, guidance, data migration, deployment, and solution/software development services.
-
-**Improving Professional Services**: Enhancing delivery, efficacy, quality, and security of Professional Services and the underlying product(s) based on issues identified while providing Professional Services, including fixing software defects, and otherwise keeping the Professional Services up to date and performant.
+**Complying with and resolving legal obligations**: Including responding to requests about your Personal Data, tax requirements, agreements, and disputes.
 
 **No AI Training on Your Content**: ACT 3 does not use the content you upload or create, including any Personal Data in it, to train or fine-tune artificial-intelligence models. See Section 8 of our Terms of Service.
 
-When carrying out these activities, ACT 3 practices data minimization and uses the minimum amount of Personal Information required. 
+When carrying out these activities, we try to limit the Personal Data we use to what each activity needs.
 
 ## Sharing of Personal Data
 
@@ -144,25 +145,27 @@ We may share Personal Data with the following recipients:
 
 **Affiliates**: If ACT 3 AI, Inc. has affiliates now or in the future, Personal Data may be shared with them to provide customer service, billing, technical support, and legal and compliance functions, consistent with this Privacy Statement.
 
-**ACT 3 Organization Accounts**: If an organization adds you to their ACT 3 account, we might share Personal Data with that organization to fulfill the commercial relationship. In such a case, your use of the Services is protected by a data protection agreement and terms between your organization and ACT 3.
+**ACT 3 Organization Accounts**: If an organization adds you to their ACT 3 account, we might share Personal Data with that organization to fulfill the commercial relationship. In such a case, any terms between your organization and ACT 3 also apply.
 
 **Payment and Tax Processors**: We share payment and tax information with our payment processor, Stripe, which processes payments and calculates taxes for us, and with our tax advisers. Stripe's privacy policy is at https://stripe.com/privacy.
 
 **Tax Authorities**: Where the law requires, we report sales and the information needed to show where a customer is located (for example the country of the customer) to tax authorities, including in tax returns and audits.
 
-**Competent Authorities**: We may disclose Personal Data to authorized law enforcement, regulators, courts, or other public authorities in response to lawful requests or to protect our rights and safety. Please refer to our Guidelines for Legal Requests of User Data for more information.
+**Competent Authorities**: We may disclose Personal Data to authorized law enforcement, regulators, courts, or other public authorities in response to lawful requests or to protect our rights and safety.
 
 **Corporate Transaction Entities**: We might disclose Personal Data within the limits of the law and in accordance with this Privacy Statement for strategic business transactions such as sales or a merger.
 
 **Partners and Resellers**: We cooperate with third-parties that offer sales, consulting, support, and technical services for our Services. We may share your data with these partners and resellers where allowed, and with your consent when required.
 
-**AI Providers**: To run the features you choose, we send the content those features need (which may include Personal Data, such as faces, voices, or names in scripts or images) to the third-party generative-AI providers listed at https://act3ai.com/docs/ownership_of_output. Each AI Provider handles that content under its own terms and privacy statement, linked from that list, which may allow it to retain the content or use it to improve its models. Where an AI Provider offers us a no-training or limited-retention option, we use it where available. You can choose among AI Providers for many features.
+**AI Providers**: To run the features you choose, we send the content those features need (which may include Personal Data, such as faces, voices, or names in scripts or images) to the third-party generative-AI providers listed at https://act3ai.com/docs/ownership_of_output. Each AI Provider handles that content under its own terms and privacy statement, linked from that list, which may allow it to retain the content or use it to improve its models. Where an AI Provider offers us a no-training or limited-retention option, we use it where available. You can choose among AI Providers for many features. Before our Mac App Store app first sends your content to AI Providers, it tells you what is sent, names the main providers and asks your permission; if you do not agree, the app signs you out.
 
-**Subprocessors and Service Providers**: We may use vendors to provide services on our behalf, including hosting, marketing, advertising, social, analytics, support ticketing, credit card processing, or security services. They are bound by contractual obligations to ensure the security, privacy, and confidentiality of your information.
+**Subprocessors and Service Providers**: We use vendors to provide services on our behalf, including hosting and storage, email, analytics, error monitoring, support ticketing, payment processing and security. Some of these vendors, such as our payment processor, also handle the data they receive under their own terms and privacy policies.
+
+**How AI Providers may use your data**: Our Training page (https://act3ai.com/docs/training) summarizes what each AI Provider's terms say about training on, keeping or reviewing the content sent to it, and links to those terms, so you can read them before you choose a provider.
 
 **Other Third-party Applications**: Upon your instruction, we may share Personal Data with third-party applications you choose to connect, where available. You are responsible for the data you instruct us to share with these applications.
 
-**Other Users and the Public**: Depending on your account settings, we may share Personal Data with other users of the Services and the public. You control what information is made public. To adjust your settings, visit User Settings in your profile. Please be aware that any information you share in a collaborative context may become publicly accessible. 
+**Other Users and the Public**: Depending on your account settings, we may share Personal Data with other users of the Services and the public. You control what information is made public. Please be aware that any information you share in a collaborative context may become publicly accessible. 
 
 ## Private Projects: ACT 3 Access
 
@@ -173,8 +176,8 @@ If your ACT 3 account has private Projects, you control the access to that infor
 - **To assist the Project owner with a support matter**
 - **To maintain the integrity of the Services**
 - **To fix and improve the Services' prompts, templates and quality checks**
+- **To fix problems and improve the Services by viewing the product analytics and session replays described under Product Analytics and Session Replays above, which may show the names of your Projects and of what they contain, and the images and videos in them**
 - **To comply with our legal obligations if we have reason to believe the contents are in violation of the law**
-
 
 ## Lawful Bases for Processing Personal Data (Applicable to EEA and UK End Users)
 
@@ -186,7 +189,7 @@ ACT 3 processes Personal Data in compliance with the General Data Protection Reg
 
 **Legitimate Interests**: We process data for purposes that are in our legitimate interests, such as securing our Services, communicating with you, and improving our Services. This is done only when these interests are not overridden by your data protection rights or your fundamental rights and freedoms.
 
-**Consent**: We process data when you have explicitly consented to such processing. When we rely on consent as the legal basis, you have the right to withdraw your consent for data processing at any time. The procedures for withdrawal are detailed in this Statement and available on our website. 
+**Consent**: We process data when you have explicitly consented to such processing. When we rely on consent as the legal basis, you have the right to withdraw your consent at any time by emailing contactus@act3ai.com; we then stop that processing, and features that need it stop working for you. You can also delete your account at any time (see "Delete your account" below).
 
 ## Your Privacy Rights
 
@@ -202,7 +205,11 @@ Depending on your residence location, you may have specific legal rights regardi
 
 To exercise these rights, please send an email to us at contactus@act3ai.com and follow the instructions provided. To verify your identity for security, we may request extra information before addressing your data-related request.
 
-Please contact our Data Protection Officer at contactus@act3ai.com for any feedback or concerns. Depending on your region, you have the right to complain to your local Data Protection Authority.
+### Delete your account
+
+You can delete your account yourself in our web and desktop apps: Settings › Account › Cancel subscription or delete account. This ends the paid plans of the Organizations you own right away, without a refund, and locks your account. Download what you want to keep first: the 90-day download period that follows the end of a paid plan does not apply when you delete your account. For 7 days you can ask us to undo the deletion by emailing contactus@act3ai.com. After that it cannot be undone, and we delete your account's Personal Data and the Organizations you own with their Projects, files, face photos and voice recordings. Files leave our storage about a month later, and copies in our backups are removed as those backups expire. Organizations you only belong to keep the Projects you made there. We keep records we need for legal, tax and security reasons, such as past invoices. Copies that AI Providers already received are handled as described under "AI Providers". You can also ask us to delete your account by emailing contactus@act3ai.com.
+
+Please contact us at contactus@act3ai.com with any feedback or concerns. Depending on your region, you have the right to complain to your local Data Protection Authority.
 
 - European Users can find authority contacts on the European Data Protection Board website.
 - UK Users can visit the Information Commissioner's Office website.
@@ -211,31 +218,15 @@ We aim to promptly respond to requests in compliance with legal requirements. Pl
 
 ## International Data Transfers
 
-ACT 3 stores and processes Personal Data in a variety of locations, including your local region, the United States, and other countries where ACT 3, its affiliates, subsidiaries, or subprocessors have operations.
+ACT 3 stores and processes Personal Data in a variety of locations, including your local region, the United States, and other countries where ACT 3, its affiliates, subsidiaries, or subprocessors have operations. When you use an AI feature, the AI Provider that runs it processes the content it needs, which may include faces, voices and script text, in its own locations, which may be outside your country. For example, Seedance and Seedream are run by BytePlus Pte. Ltd. of Singapore, part of the ByteDance group, through its Southeast Asia service region, and BytePlus says it may store data in Singapore, Malaysia, the United States, Hong Kong, Indonesia and Japan and may give other companies in its group limited remote access. The AI Providers list at https://act3ai.com/docs/ownership_of_output names each AI Provider and links its own privacy terms.
 
 We transfer Personal Data from the European Union, the United Kingdom, and Switzerland to countries that the European Commission has not recognized as having an adequate level of data protection. When we engage in such transfers, we generally rely on the Standard Contractual Clauses published by the European Commission under Commission Implementing Decision 2021/914. These clauses help protect your rights and ensure these protections travel with your data.
 
 To learn more about the European Commission's decisions on the adequacy of the protection of personal data in countries where ACT 3 processes personal data, see the relevant article on the European Commission website. 
 
-## Data Privacy Framework (DPF)
-
-ACT 3 also complies with the EU-U.S. Data Privacy Framework (EU-U.S. DPF), the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. Data Privacy Framework (Swiss-U.S. DPF) as set forth by the U.S. Department of Commerce. ACT 3 has certified to the U.S. Department of Commerce that it adheres to the EU-U.S. Data Privacy Framework Principles (EU-U.S. DPF Principles) with regard to the processing of personal data received from the European Union in reliance on the EU-U.S. DPF and from the United Kingdom (and Gibraltar) in reliance on the UK Extension to the EU-U.S. DPF. ACT 3 has certified to the U.S. Department of Commerce that it adheres to the Swiss-U.S. Data Privacy Framework Principles (Swiss-U.S. DPF Principles) with regard to the processing of personal data received from Switzerland in reliance on the Swiss-U.S. DPF. If there is any conflict between the terms in this privacy statement and the EU-U.S. DPF Principles and/or the Swiss-U.S. DPF Principles, the Principles shall govern. To learn more about the Data Privacy Framework (DPF) program, and to view our certification, please visit https://www.dataprivacyframework.gov/.
-
-ACT 3 has the responsibility for the processing of Personal Data it receives under the Data Privacy Framework (DPF) Principles and subsequently transfers to a third party acting as an agent on ACT 3's behalf. ACT 3 shall remain liable under the DPF Principles if its agent processes such Personal Data in a manner inconsistent with the DPF Principles, unless the organization proves that it is not responsible for the event giving rise to the damage.
-
-### Dispute Resolution Process
-
-In compliance with the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF, ACT 3 commits to resolve DPF Principles-related complaints about our collection and use of our handling of personal data received in reliance on the EU-U.S. DPF, the UK Extension, and the Swiss-U.S. DPF should first contact ACT 3 at: contactus@act3ai.com.
-
-If you do not receive timely acknowledgment of your DPF Principles-related complaint from us, or if we have not addressed your DPF Principles-related complaint to your satisfaction, please visit https://go.adr.org/dpf_irm.html for more information or to file a complaint. The services of the International Centre for Dispute Resolution are provided at no cost to you. An individual has the possibility, under certain conditions, to invoke binding arbitration for complaints regarding DPF compliance not resolved by any of the other DPF mechanisms. For additional information visit https://www.dataprivacyframework.gov.
-
-### Government Enforcement
-
-ACT 3 is subject to the investigatory and enforcement powers of the Federal Trade Commission (FTC). Under Section 5 of the Federal Trade Commission Act (15 U.S.C. § 45), an organization's failure to abide by commitments to implement the DPF Principles may be challenged as deceptive by the FTC. The FTC has the power to prohibit such misrepresentations through administrative orders or by seeking court orders. 
-
 ## Security and Retention
 
-ACT 3 uses appropriate administrative, technical, and physical security controls to protect your Personal Data. We will retain your Personal Data as long as your ACT 3 account is active and as needed to fulfill contractual obligations, comply with legal requirements, resolve disputes, and enforce agreements. After your paid plan ends, you have 30 days to download your content, and we may then delete your profile and content, as described in Section 2.3 of our Terms of Service, except encrypted backups (removed on our normal backup cycle) and data we must keep by law. The retention duration depends on the purpose of data collection and any legal obligations. Records of your purchases, invoices and the information used to determine the tax on them are kept for as long as tax law requires, which can be up to 10 years (for example under the European Union's VAT rules), even after your account is closed. ACT 3 uses administrative, technical, and physical security controls where appropriate to protect your Personal Data.
+ACT 3 uses appropriate administrative, technical, and physical security controls to protect your Personal Data. We will retain your Personal Data as long as your ACT 3 account is active and as needed to fulfill contractual obligations, comply with legal requirements, resolve disputes, and enforce agreements. After your paid plan ends, you have 90 days to download your content, and we may then delete your profile and content, as described in Section 2.3 of our Terms of Service, except encrypted backups (removed on our normal backup cycle) and data we must keep by law. The retention duration depends on the purpose of data collection and any legal obligations. Records of your purchases, invoices and the information used to determine the tax on them are kept for as long as tax law requires, which can be up to 10 years (for example under the European Union's VAT rules), even after your account is closed. ACT 3 uses administrative, technical, and physical security controls where appropriate to protect your Personal Data.
 
 The safety and security of your information also depends on you. Where we have given you (or where you have chosen) a password for access to certain parts of ACT 3, you are responsible for keeping this password confidential. We ask you not to share your password with anyone.
 
@@ -243,21 +234,17 @@ Unfortunately, the transmission of information via the internet and mobile platf
 
 ## Information for Minors
 
-Our Services are not intended for individuals under the age of 18 (see Section 3.1 of our Terms of Service). No one under age 13 may provide any Personal Data of children under 13. We do not intentionally gather Personal Data from such individuals.
+Our Services are not intended for individuals under the age of 18 (see Section 3.1 of our Terms of Service). We do not intentionally gather Personal Data from such individuals.
 
 If you are under the age of 18, do not create an ACT 3 account or use or provide any information on ACT 3, through any of its features, make any purchases through the Services, use any of the interactive or public comment features of ACT 3, or provide any information about yourself to us, including your name, address, telephone number, email address, or any screen name or user name you may use.
 
-If we learn we have collected or received Personal Data from a child under the age of 13 without verification of parental consent, we will delete that information. If you believe we might have any information from or about a child under the age of 13, please contact us immediately at contactus@act3ai.com.
-
-Residents of certain states between the ages of 13 and 18 may have additional rights regarding the collection and sale of their Personal Data. Please see US State Specific Information for more information. 
+If we learn we have collected or received Personal Data from a child under the age of 13, we will delete that information. If you believe we might have any information from or about a child under the age of 13, please contact us immediately at contactus@act3ai.com.
 
 ## Our use of cookies and tracking technologies
 
 ### Cookies and tracking technologies
 
-ACT 3 uses cookies to provide, secure and improve our Service or to develop new features and functionality of our Service. For example, we use them to (i) keep you logged in, (ii) remember your preferences, (iii) identify your device for security and fraud purposes, including as needed to maintain the integrity of our Service, (iv) compile statistical reports, and (v) provide information and insight for future development of ACT 3. We provide more information about cookies on ACT 3 that describes the cookies we set, the needs we have for those cookies, and the expiration of such cookies.
-
-For Enterprise Marketing Pages, we may also use non-essential cookies to (i) gather information about enterprise Users' interests and online activities to personalize their experiences, including by making the ads, content, recommendations, and marketing seen or received more relevant and (ii) serve and measure the effectiveness of targeted advertising and other marketing efforts. If you disable the non-essential cookies on the Enterprise Marketing Pages, the ads, content, and marketing you see may be less relevant.
+ACT 3 uses cookies to provide, secure and improve our Service or to develop new features and functionality of our Service. For example, we use them to (i) keep you logged in, (ii) remember your preferences, (iii) identify your device for security and fraud purposes, including as needed to maintain the integrity of our Service, (iv) compile statistical reports, and (v) provide information and insight for future development of ACT 3.
 
 Our emails to Users may contain a pixel tag, which is a small, clear image that can tell us whether or not you have opened an email and what your IP address is. We use this pixel tag to make our email communications more effective and to make sure we are not sending you unwanted email.
 
@@ -269,46 +256,32 @@ We use cookies and similar technologies, such as web beacons, local storage, and
 
 Web beacons are electronic images (also called "single-pixel" or "clear GIFs") that are contained within a website or email. When your browser opens a webpage or email that contains a web beacon, it automatically connects to the web server that hosts the image (typically operated by a third party). This allows that web server to log information about your device and to set and read its own cookies. In the same way, third-party content on our websites (such as embedded videos, plug-ins, or ads) results in your browser connecting to the third-party web server that hosts that content.
 
-Mobile identifiers for analytics can be accessed and used by apps on mobile devices in much the same way that websites access and use cookies.
-
-We may also use so-called "flash cookies" (also known as "Local Shared Objects" or "LSOs") to collect and store information about your use of our Services. Flash cookies are commonly used for advertisements and videos.
-
 ### How do we and our partners use cookies and similar technologies?
 
-The Services use cookies and similar technologies for a variety of purposes, including to store your preferences and settings, enable you to sign-in, analyze how our Services perform, track your interaction with the Services, develop inferences, combat fraud, and fulfill other legitimate purposes. Some of these cookies and technologies may be provided by third parties, including service providers and advertising partners. For example, our analytics and advertising partners may use these technologies in our Services to collect personal information (such as the pages you visit, the links you click on, and similar usage information, identifiers, and device information) related to your online activities over time and across Services for various purposes, including targeted advertising. ACT 3 will place non-essential cookies on pages where we market products and services to customers.
-
-We and/or our partners also share the information we collect or infer with third parties for these purposes.
+The Services use cookies and similar technologies for a variety of purposes, including to store your preferences and settings, enable you to sign-in, analyze how our Services perform, combat fraud, and fulfill other legitimate purposes. Some of these cookies and technologies may be provided by third parties, such as our analytics providers, which may collect usage information (such as the pages you visit and the links you click), identifiers, and device information when you use our Services. On our marketing website (act3ai.com) we also use non-essential analytics cookies. Our web app, including the pages of it that our desktop apps show, keeps the identifiers for our own product analytics in your browser's local storage.
 
 The table below provides additional information about how we use different types of cookies:
 
 | Purpose | Description |
 |---------|-------------|
-| **Required Cookies** | ACT 3 uses required cookies to perform essential website functions and to provide the services. For example, cookies are used to log you in, save your language preferences, provide a shopping cart experience, improve performance, route traffic between web servers, detect the size of your screen, determine page load times, improve User experience, and for audience measurement. These cookies are necessary for our websites to work. |
-| **Analytics** | We allow third parties to use analytics cookies to understand how you use our websites so we can make them better. For example, cookies are used to gather information about the pages you visit and how many clicks you need to accomplish a task. We also use some analytics cookies to provide personalized advertising. |
-| **Social Media** | ACT 3 and third parties use social media cookies to show you ads and content based on your social media profiles and activity on ACT 3's websites. This ensures that the ads and content you see on our websites and on social media will better reflect your interests. This also enables third parties to develop and improve their products, which they may use on websites that are not owned or operated by ACT 3. |
-| **Advertising** | In addition, ACT 3 and third parties use advertising cookies to show you new ads based on ads you've already seen. Cookies also track which ads you click or purchases you make after clicking an ad. This is done both for payment purposes and to show you ads that are more relevant to you. For example, cookies are used to detect when you click an ad and to show you ads based on your social media interests and website browsing history. |
+| **Required Cookies** | ACT 3 uses required cookies to perform essential website functions and to provide the services. For example, cookies are used to log you in, save your language preferences, improve performance, route traffic between web servers, detect the size of your screen, determine page load times, improve User experience, and for audience measurement. These cookies are necessary for our websites to work. |
+| **Analytics** | On our marketing website, we allow third parties to use analytics cookies to understand how you use the website so we can make it better. For example, cookies are used to gather information about the pages you visit and how many clicks you need to accomplish a task. |
 
 ### What are your cookie choices and controls?
 
 You have several options to disable non-essential cookies:
 
-**1 – Specifically on ACT 3 Enterprise Marketing Pages**
-- Any ACT 3 page that serves non-essential cookies will have a link in the page's footer to cookie settings. You can express your preferences at any time by clicking on that linking and updating your settings.
-- Some Users will also be able to manage non-essential cookies via a cookie consent banner, including the options to accept, manage, and reject all non-essential cookies.
+**1 – On ACT 3 websites**
+- Turn on Global Privacy Control in your browser, as described below.
 
 **2 – Generally for all websites**
 You can control the cookies you encounter on the web using a variety of widely-available tools. For example:
 
-- If your browser sends a Do Not Track (DNT) signal, ACT 3 will not set non-essential cookies and will not load third party resources which set non-essential cookies.
+- Do Not Track (DNT): our web and desktop apps do not change what they collect when your browser sends a DNT signal. Our marketing website does not load Google Analytics when your browser sends a DNT or Global Privacy Control signal.
 - Many browsers provide cookie controls which may limit the types of cookies you encounter online. Check out the documentation for your browser to learn more.
 - If you enable a browser extension designed to block tracking, such as Privacy Badger, non-essential cookies set by a website or third parties may be disabled.
 - If you enable a browser extension designed to block unwanted content, such as uBlock Origin, non-essential cookies will be disabled to the extent that content that sets non-essential cookies will be blocked.
-- You may use the Global Privacy Control (GPC) to communicate your privacy preferences. If ACT 3 detects the GPC signal from your device, ACT 3 will not share your data (we do not sell your data). To learn more, visit Global Privacy Control — Take Control Of Your Privacy.
-
-**Advertising controls.** Our advertising partners may participate in associations that provide simple ways to opt out of ad targeting, which you can access at:
-- United States: NAI and DAA
-- Canada: Digital Advertising Alliance of Canada
-- Europe: European Digital Advertising Alliance
+- You may use the Global Privacy Control (GPC) to communicate your privacy preferences. If ACT 3 detects the GPC signal from your browser, ACT 3 treats it as a request to opt out of the sale and sharing of your personal information for that browser. ACT 3 does not sell your personal information for money. Some companies whose services run features you use, such as Google Maps for map features, Stripe for payments, and some AI Providers (see Sharing of Personal Data above), receive information directly or from us and use it under their own privacy policies. To learn more, visit Global Privacy Control — Take Control Of Your Privacy.
 
 These choices are specific to the browser you are using. If you access our Services from other devices or browsers, take these actions from those systems to ensure your choices apply to the data collected when you use those systems.
 
@@ -322,9 +295,9 @@ These rights are common to the US State privacy laws:
 
 **Right to Knowledge and Correction**: You have the right to request details on the specific personal information we've collected about you and the right to correct inaccurate information. You can exercise this right by contacting us. You can also access and edit basic account information in your settings.
 
-**Right to Know Data Recipients**: We share your information with service providers for legitimate business operations, such as data storage and hosting. For more details, please see "Sharing Your Information" below.
+**Right to Know Data Recipients**: We share your information with service providers and AI Providers for legitimate business operations, such as data storage and hosting, payment processing, and running the AI features you use. For more details, please see "Sharing of Personal Data" above.
 
-**Right to request Deletion**: You reserve the right to request the deletion of your data, barring a few exceptions. Such exceptions include circumstances where we are required to retain data to comply with legal obligations, detect fraudulent activity, investigate reports of abuse or other violations of our Terms of Service, or rectify security issues. Upon receiving your verified request, we will promptly delete your personal information (unless an exception applies), and instruct our service providers to do the same. We employ brief retention terms by design.
+**Right to request Deletion**: You reserve the right to request the deletion of your data, barring a few exceptions. Such exceptions include circumstances where we are required to retain data to comply with legal obligations, detect fraudulent activity, investigate reports of abuse or other violations of our Terms of Service, or rectify security issues. Upon receiving your verified request, we will promptly delete your personal information (unless an exception applies), and instruct our service providers to do the same. Copies that AI Providers already received are handled under their own terms (see "AI Providers" under Sharing of Personal Data). How long we keep data is described under Security and Retention and Biometric Data above.
 
 **Right to a Timely Response**: You are allowed to make two free requests in any 12-month period. We commit to responding to your request within 45 days. In complex cases, we may extend our response time by an additional 45 days.
 
@@ -332,15 +305,15 @@ These rights are common to the US State privacy laws:
 
 ### Notice of Collection of Personal Information
 
-We may collect various categories of personal information about our website visitors and users of "Services" which includes ACT 3 applications, software, products, or services. That information includes identifiers/contact information, demographic information, payment information, commercial information, internet or electronic network activity information, geolocation data, audio, electronic, visual, or similar information, and inferences drawn from such information.
+We may collect various categories of personal information about our website visitors and users of "Services" which includes ACT 3 applications, software, products, or services. That information includes identifiers/contact information, demographic information, payment information, commercial information, internet or electronic network activity information, geolocation data, audio, electronic, visual, or similar information, biometric information (faces and voices in images and voice recordings you upload or generate), and inferences drawn from such information.
 
-We collect this information for various purposes. This includes identifying accessibility gaps and offering targeted support, fostering diversity and representation, providing services, troubleshooting, conducting business operations such as billing and security, improving products and supporting research, communicating important information, ensuring personalized experiences, and promoting safety and security.
+We collect this information for various purposes. This includes identifying accessibility gaps and offering targeted support, providing services, troubleshooting, conducting business operations such as billing and security, improving products and supporting research, communicating important information, ensuring personalized experiences, and promoting safety and security.
 
 ### Exercising your Privacy Rights
 
 To make an access, deletion, correction, or opt-out request, please send an email to contactus@act3ai.com and follow the instructions provided. We may need to verify your identity before processing your request. If you choose to use an authorized agent to submit a request on your behalf, please ensure they have your signed permission or power of attorney as required.
 
-To opt out of the sharing of your personal information, you can click on the "Do Not Share My Personal Information" link on the footer of our Websites or use the Global Privacy Control ("GPC") if available. Authorized agents can also submit opt-out requests on your behalf.
+We do not sell your personal information or share it for cross-context behavioral advertising. If you have a question about this, email us at contactus@act3ai.com. Authorized agents can also submit requests on your behalf.
 
 ### California
 
@@ -348,17 +321,17 @@ To opt out of the sharing of your personal information, you can click on the "Do
 
 We also make the following disclosures for purposes of compliance with California privacy law:
 
-- We collected the following categories of personal information in the last 12 months: identifiers/contact information, demographic information (such as gender), payment card information associated with you, commercial information, Internet or other electronic network activity information, geolocation data, audio, electronic, visual or similar information, and inferences drawn from the above.
+- We collected the following categories of personal information in the last 12 months: identifiers/contact information, demographic information (such as gender), payment card information associated with you, commercial information, Internet or other electronic network activity information, geolocation data, audio, electronic, visual or similar information, biometric information (see Biometric Data above), and inferences drawn from the above.
 
 - The sources of personal information from whom we collected are: directly from you, automatically or from third parties.
 
 - The business or commercial purposes of collecting personal information are as summarized above and in our Privacy Statement under Processing Purposes.
 
-- We disclosed the following categories of personal information for a business purpose in the last 12 months: identifiers/contact information, demographic information (such as gender and rough geographic location), payment information, commercial information, Internet or other electronic network activity information, geolocation data, audio, electronic, visual or similar information, and inferences drawn from the above. We disclosed each category to third-party business partners and service providers, third-party sites or platforms such as social networking sites, and other third parties as described in the Sharing of Personal Data section of our Privacy Statement.
+- We disclosed the following categories of personal information for a business purpose in the last 12 months: identifiers/contact information, demographic information (such as gender and rough geographic location), payment information, commercial information, Internet or other electronic network activity information, geolocation data, audio, electronic, visual or similar information, biometric information (only to the AI Providers that generate Outputs from it and to our hosting and storage providers), and inferences drawn from the above. We disclosed each category to service providers and AI Providers, and other third parties as described in the Sharing of Personal Data section of our Privacy Statement.
 
-- As defined by applicable law, we "shared" the following categories of personal information in the last 12 months: identifiers/contact information, Internet or other electronic network activity information, and inferences drawn from the above. We shared each category to or with advertising networks, data analytics providers, and social networks.
+- **Sensitive personal information:** the biometric information above is sensitive personal information under California law. We use and disclose it only to provide and support the Services you request. We do not use it to infer characteristics about you, and we do not sell or share it.
 
-- The business or commercial purpose of sharing personal information is to assist us with marketing, advertising, and audience measurement.
+- In the last 12 months we have not "shared" personal information for cross-context behavioral advertising, as that term is defined by California law.
 
 - We do not "sell" or "share" the personal information of known minors under 16 years of age.
 
@@ -368,7 +341,7 @@ Under California Civil Code section 1798.83, also known as the "Shine the Light"
 
 #### Removal of Content
 
-California residents under the age of 18 who are registered users of online sites, services, or applications have a right under California Business and Professions Code Section 22581 to remove, or request and obtain removal of, content or information they have publicly posted. To remove content or information you have publicly posted, please submit a Private Information Removal request. Alternatively, to request that we remove such content or information, please send a detailed description of the specific content or information you wish to have removed to ACT 3 support. Please be aware that your request does not guarantee complete or comprehensive removal of content or information posted online and that the law may not permit or require removal in certain circumstances. If you have any questions about our privacy practices with respect to California residents, please send an email to contactus@act3ai.com.
+California residents under the age of 18 who are registered users of online sites, services, or applications have a right under California Business and Professions Code Section 22581 to remove, or request and obtain removal of, content or information they have publicly posted. To request that we remove content or information you have publicly posted, please email contactus@act3ai.com with a detailed description of the specific content or information you wish to have removed. Please be aware that your request does not guarantee complete or comprehensive removal of content or information posted online and that the law may not permit or require removal in certain circumstances. If you have any questions about our privacy practices with respect to California residents, please send an email to contactus@act3ai.com.
 
 We value the trust you place in us and are committed to handling your personal information with care and respect. If you have any questions or concerns about our privacy practices, please email our Data Protection Officer at contactus@act3ai.com.
 
@@ -381,14 +354,6 @@ If you live in Colorado, Connecticut, or Virginia you have some additional right
 - You have the right to opt out of profiling in furtherance of decisions that produce legal or similarly significant effects concerning the consumer. ACT 3 does not engage in such profiling as defined by Colorado law, so there's no need to opt out.
 
 We do not sell your covered information, as defined under Chapter 603A of the Nevada Revised Statutes. If you still have questions about your covered information or anything else in our Privacy Statement, please send an email to contactus@act3ai.com.
-
-## SMS/Text Messaging
-
-ACT 3 does not send promotional or marketing SMS messages. However, certain ACT 3 services may require SMS/text messaging for service-related communications, including project coordination, scheduling, account or security alerts, support messages, service updates, and operational notifications.
-
-If you provide your mobile phone number and consent to receive SMS messages from ACT 3, we may send you service-related text messages. Message frequency may vary. Message and data rates may apply. You may reply STOP to opt out at any time and HELP for help.
-
-ACT 3 does not sell, rent, share, or disclose mobile phone numbers, SMS opt-in data, or text message consent information with third parties or affiliates for marketing or promotional purposes. No mobile opt-in or text message consent will be shared with third parties or affiliates.
 
 ## Changes to Our Privacy Statement
 

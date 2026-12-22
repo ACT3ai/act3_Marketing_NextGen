@@ -5,7 +5,7 @@ keywords: ["roi of ai video for marketing teams", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "roi_ai_output"
 article_target_query: "roi of ai video for marketing teams"
@@ -63,7 +63,7 @@ Do not fabricate the "after" column. Run a pilot on real briefs and use its actu
 ## The metrics leadership will push on
 
 - **"Is the quality good enough for our brand?"** Answer with output, not argument. Produce three real assets in the pilot.
-- **"What about licensing and commercial rights?"** Confirm that commercial use is included in your plan tier and that your organization owns what it creates.
+- **"What about licensing and commercial rights?"** On ACT 3 AI, every plan includes commercial use, and your organization owns what it creates.
 - **"What happens to the agency relationship?"** Usually AI absorbs the volume and repeatable work; the agency keeps the flagship brand film. Say that explicitly.
 - **"What is the ramp?"** Be honest: the first project is slower than the fifth. Model a learning curve.
 
@@ -79,12 +79,12 @@ ACT 3 AI automates end to end. It takes rough copy or a script and carries it to
 - **Automatic shot planning.** A beat-to-scene-to-shot planner auto-computes the shot list and embeds cinematography metadata — camera, lens, movement, framing — so nobody is manually storyboarding.
 - **Automatic prompt assembly.** Shot-level prompt assembly bundles narrative, style, camera, lighting, audio, and motion into a composed prompt per shot. Your team never sits in a prompt box.
 - **Automatic assembly.** Approved shots are stitched with transitions and audio into a production-ready cut, with built-in text-to-speech generating dialogue from the script and driving lipsync.
-- **Automatic model routing.** Multi-model generative routing picks the appropriate engine per shot across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, selecting for quality constraints and cost rather than locking you to one vendor.
+- **Automatic model routing.** Multi-model generative routing picks the appropriate engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, selecting for quality constraints and cost rather than locking you to one vendor.
 - **One-click regeneration.** Review a shot, request a change to lighting, pacing, or mood, and regenerate — the mechanism that makes revision rounds cheap.
 
-For marketing teams specifically, the platform also carries multi-platform export (16:9 for YouTube, 9:16 for TikTok and Reels, 1:1 for Instagram), automated captioning and multi-lingual dubbing, a render queue with cost estimation so spend is approved before it is incurred, role-based collaboration so product and legal can review inside the tool, and multi-tenant security with optional SAML SSO. Three-stage content moderation scans prompts, scripts, and finished outputs before download.
+For marketing teams specifically, the platform also carries multi-platform export (16:9 for YouTube, 9:16 for TikTok and Reels, 1:1 for Instagram), automated captioning and multi-lingual dubbing, the exact credit cost shown before each job so spend is approved before it is incurred, role-based collaboration so product and legal can review inside the tool, and multi-tenant security with optional SAML SSO. Three-stage content moderation scans prompts, scripts, and finished outputs before download.
 
-On plans: Pro at $175/month includes commercial use for audiences up to 100,000 and six concurrent jobs; Creator at $49 runs three but is for personal use; Enterprise is quoted for unlimited commercial use and ten concurrent jobs. Concurrency is the plan variable that matters most for a team running several campaigns at once.
+On plans: Pro at $175/month includes 70,000 credits a month; Creator at $49 includes 19,600; Enterprise is quoted per contract. Every plan allows commercial use and every video model. Monthly credits are the plan variable that matters most for a team running several campaigns at once.
 
 ## Be honest about what does not change
 
@@ -108,11 +108,11 @@ Usually not entirely. It typically absorbs volume, versioning, and repeatable fo
 
 **Can we use AI-generated video commercially?**
 
-Commercial use starts at the Pro plan on ACT 3 AI, for audiences up to 100,000, and the Organization — your team's workspace — legally owns the projects and assets created within it. Confirm specifics against the Terms of Service for your account.
+Yes. Every ACT 3 AI plan, including Free, allows commercial use, and the Organization — your team's workspace — legally owns the projects and assets created within it. Confirm specifics against the Terms of Service for your account.
 
 **How do we control spend across a team?**
 
-ACT 3 AI uses a credit model with granular permissions — a "Use Credits" permission separate from editing, plus a Billing role — and every generation action shows its exact cost before it runs. The render queue displays predicted spend so a manager approves or postpones by budget.
+ACT 3 AI uses a credit model with granular permissions — a "Use Credits" permission separate from editing, plus a Billing role — and every generation action shows its exact cost before it runs. Member credit budgets cap what each person can spend.
 
 **How long before the team is productive?**
 

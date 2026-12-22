@@ -5,7 +5,7 @@ keywords: ["free vs paid ai video generator", "AI filmmaking", "AI video generat
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "free_paid_ai"
 article_target_query: "free vs paid ai video generator"
@@ -33,7 +33,7 @@ Free tiers usually watermark output. Check each tool's plan page to see which pl
 
 ### 2. Commercial-use rights
 
-This is the one that bites people after they have already shipped. Low tiers are usually for personal use. On ACT 3 AI, commercial use starts at the **Pro** plan ($175/month) for audiences up to 100,000. Check this before a client campaign, not after.
+This is the one that bites people after they have already shipped. Low tiers of many tools are for personal use only. On ACT 3 AI, every plan, including Free, allows commercial use of what you make. Check this for any tool before a client campaign, not after.
 
 ### 3. Length, consistency, and structure
 
@@ -49,14 +49,14 @@ With a free tool, a revision means regenerating and re-editing by hand. With a s
 
 ACT 3 AI's published subscription tiers, as an example of how the ladder is usually built:
 
-| Plan | Price | Monthly credits | Rollover cap | Key features |
+| Plan | Price | Monthly credits | Rollover cap | Cloud storage |
 |---|---|---|---|---|
-| Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 24,500 | 61,250 | Personal use, 3 concurrent jobs |
-| Pro | $175 | 87,500 | 218,750 | Commercial use up to 100k audience, 6 concurrent jobs, all AI video models, 4K upscale |
-| Enterprise | Call | High volume | High | Unlimited commercial use, 10 concurrent jobs |
+| Free | $0 | 800 | 0 | 50 MB (choose it in your first 6 months after sign-up and keep it after that) |
+| Creator | $49 | 19,600 | 49,000 | 50 GB |
+| Pro | $175 | 70,000 | 175,000 | 740 GB |
+| Enterprise | Call | High volume | High | Unlimited |
 
-Larger Editions start at $395/month with 197,500 credits. One mechanic worth knowing: unused credits roll into a rollover bank up to your plan's cap, so a light month funds a heavy one.
+Larger Editions start at $395/month with 158,000 credits. One mechanic worth knowing: unused credits roll into a rollover bank up to your plan's cap, so a light month funds a heavy one.
 
 That dormancy rule matters more than it looks. If your project sits idle for a season on a free tier, the assets may not be there when you come back.
 
@@ -88,9 +88,9 @@ Be fair about the other side: for a single clip, a free prompt-to-video tool is 
 
 1. **Start on the free tier and hit a real wall.** Do not guess which limit binds first — find out.
 2. **Prototype at Draft quality.** Quality tiers are priced separately; iterate cheap, finish expensive.
-3. **Watch the cost display.** Every credit-consuming action shows its exact price before you commit, and the render queue shows predicted spend.
+3. **Watch the cost display.** Every credit-consuming action shows its exact price before you commit, and member credit budgets cap what each person can spend.
 4. **Cancel bad jobs.** The progress panel lets you cancel a running job and reclaim credits.
-5. **Match the tier to the constraint that is actually blocking you** — watermark, rights, concurrency, or volume — not to the feature list.
+5. **Match the tier to the constraint that is actually blocking you** — watermark, rights, storage, or volume — not to the feature list.
 6. **Keep projects you care about on a paid plan**, where you get rollover and more storage.
 
 ## FAQ
@@ -101,11 +101,11 @@ Many free tiers watermark output, so check the plan page of the tool you're usin
 
 **Can I use free AI video output commercially?**
 
-Usually not, and you should check the specific terms rather than assume. In ACT 3 AI's published plans, commercial use starts at Pro ($175/month) for audiences up to 100,000. Plans also differ in storage, concurrency and model access.
+Often not on free tools, so check the specific terms rather than assume. On ACT 3 AI, every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage, and every plan can use every video model.
 
 **What is the cheapest paid ACT 3 AI plan?**
 
-Creator, at $49/month with 24,500 monthly credits and a 61,250-credit rollover bank.
+Creator, at $49/month with 19,600 monthly credits and a 49,000-credit rollover bank.
 
 **Do unused credits carry over?**
 
@@ -117,7 +117,7 @@ Yes — the Free plan exists for exactly that: 800 credits a month, enough to se
 
 **How long can I stay on a free plan?**
 
-Free plans are meant for trying a product. ACT 3 AI's Free plan gives 800 credits a month with no rollover; for regular work, the first paid plan is Creator at $49/month.
+Free plans are meant for trying a product. ACT 3 AI's Free plan gives 800 credits a month, no rollover and 50 MB of storage; choose it in your first 6 months after sign-up and keep it after that. For regular work, the first paid plan is Creator at $49/month.
 
 **When is a free tool genuinely the right answer?**
 

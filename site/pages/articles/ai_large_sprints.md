@@ -5,7 +5,7 @@ keywords: ["ai video for large marketing teams", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_large_sprints"
 article_target_query: "ai video for large marketing teams"
@@ -74,11 +74,11 @@ This is what makes a **sprint** possible. A two-to-three-hour working session on
 Credits are the billing unit, and the platform surfaces cost at the point of decision rather than in a monthly invoice:
 
 - Every credit-consuming button displays its exact cost — "Generate [40 Credits]" — with separate pricing per quality tier.
-- The render queue shows predicted GPU-minute spend so teams can approve or postpone.
-- A GPU-minute billing dashboard gives real-time spend forecasts and budget alerts.
+- Every job shows its exact credit cost before you commit.
+- Member credit budgets cap what each person can spend, and a spend report shows who spent what.
 - The progress panel lets you cancel a running job and reclaim credits instantly.
 - Unused credits roll into a Rollover Bank up to a per-plan cap, used after the monthly allocation is exhausted.
-- Concurrency scales by plan: 3 jobs on Creator, 6 on Pro and 10 on Enterprise. 4K upscaling starts at Pro.
+- Every plan can use every video model and 4K upscaling, and no plan caps how many jobs run at once.
 
 ## Enterprise plumbing your IT team will ask about
 
@@ -86,7 +86,7 @@ Credits are the billing unit, and the platform surfaces cost at the point of dec
 - **Three-stage content moderation** scanning prompts before generation, scripts before production, and finished outputs before download, with auto-redact or admin review.
 - **Private assets** — sets can be kept private within the organization rather than shared, and community discovery is opt-in and admin-approved.
 - **Interop** — import/export across FDX, PDF, EDL, MP4/MOV and project archives, with Premiere Pro and DaVinci Resolve compatibility and shot-list export to Premiere.
-- **Multi-model access** under one contract — Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, Wan 2.1 — with routing that selects an engine per shot, so model churn is the platform's problem rather than a procurement cycle.
+- **Multi-model access** under one contract — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — with routing that selects an engine per shot, so model churn is the platform's problem rather than a procurement cycle.
 
 ## A 30-day rollout plan
 
@@ -106,11 +106,11 @@ Not every marketing organization wants to staff an AI video practice. The option
 
 **How do we stop uncontrolled spending across a big team?**
 
-"Use Credits" is a separate permission from editing and from running AI, and it is described as the primary resource control. Combine it with per-action cost display, the render queue's predicted spend, budget alerts, and cancel-to-reclaim on running jobs.
+"Use Credits" is a separate permission from editing and from running AI, and it is described as the primary resource control. Combine it with per-action cost display, member credit budgets, a spend report, and cancel-to-reclaim on running jobs.
 
 **Who owns the content our team creates?**
 
-The Organization legally owns all projects, created content, and generated assets per the Terms of Service. Commercial rights depend on your plan: commercial use starts at the Pro plan ($175/month) for audiences up to 100,000, and Enterprise covers unlimited commercial use.
+The Organization legally owns all projects, created content, and generated assets per the Terms of Service. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **Can multiple people work on the same production at the same time?**
 
@@ -122,7 +122,7 @@ Granular lock-down controls let project owners freeze approved pages, scenes, an
 
 **What are the enterprise-tier capabilities?**
 
-Enterprise is priced on request and covers high-volume credits, unlimited storage, unlimited commercial use and ten concurrent jobs.
+Enterprise is priced on request and covers high-volume credits and high cloud storage set with our team.
 
 **Can we separate brands, divisions, or clients?**
 

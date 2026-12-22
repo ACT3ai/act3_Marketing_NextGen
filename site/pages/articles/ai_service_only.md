@@ -81,7 +81,7 @@ This works because of how ACT 3 is built:
 - **Permissions are granular.** Read, Modify/Edit, Run AI, Use Credits, Billing and Owner are separate. You can grant execution rights without granting spend rights, or the reverse, and revoke either instantly.
 - **The work is visible as it happens.** Version-controlled collaboration with full change history, comment threads, and real-time co-editing mean your team reviews continuously instead of waiting for a delivery.
 - **Approved work stays approved.** Lock-down controls freeze pages, scenes and shots read-only.
-- **Costs are legible.** Every credit-consuming action shows its cost before it runs, and the render queue shows predicted spend for approval or postponement.
+- **Costs are legible.** Every credit-consuming action shows its cost before it runs, and member credit budgets cap what each person can spend.
 - **Output is portable.** EDL, MP4/MOV, FDX and ProRes exports plus handoff to Premiere Pro and DaVinci Resolve, and Blender round-trip sync for custom 3D.
 
 ## What the Assistant Director Team actually takes on

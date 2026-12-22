@@ -5,7 +5,7 @@ keywords: ["how to make a full length ai movie", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "make_ai_clips"
 article_target_query: "how to make a full length ai movie"
@@ -89,7 +89,7 @@ Here is where ACT 3 AI is genuinely the answer, and it is worth being specific a
 
 That matters because the value proposition for a feature is speed at *whole-movie* scale. ACT 3 AI can import a script and mass-automate the entire film — a three-hour movie built in about three hours. That is the difference between a feature being a two-year hobby and a feature being a production you can actually finish.
 
-Under the hood, shot data is composed into a single detailed "mega prompt" per shot — narrative, style, camera, lighting, audio, and motion — and routed to the right generation engine. ACT 3 integrates Google Veo 3, Runway, FLUX, Stable Diffusion SDXL, ComfyUI, Hunyuan, and Wan 2.1, so you are not locked to one model's strengths across an entire feature.
+Under the hood, shot data is composed into a single detailed "mega prompt" per shot — narrative, style, camera, lighting, audio, and motion — and routed to the right generation engine. ACT 3 integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni, so you are not locked to one model's strengths across an entire feature.
 
 ## Step 6 — Assemble and watch the whole runtime
 

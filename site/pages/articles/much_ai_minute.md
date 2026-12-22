@@ -5,7 +5,7 @@ keywords: ["how much does ai video cost", "AI filmmaking", "AI video generation"
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "much_ai_minute"
 article_target_query: "how much does ai video cost"
@@ -79,16 +79,16 @@ Published plan tiers:
 | Plan | Price | Monthly credits | Rollover cap | Notes |
 |---|---|---|---|---|
 | Free | $0 | 800 | 0 | Try it out |
-| Creator | $49 | 24,500 | 61,250 | Personal use, 3 concurrent jobs |
-| Pro | $175 | 87,500 | 218,750 | Commercial use up to 100k audience, 6 concurrent jobs |
-| Enterprise | Contact | High volume | High | Unlimited commercial use, 10 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000 | Regular production |
+| Pro | $175 | 70,000 | 175,000 | Higher volume |
+| Enterprise | Contact | High volume | High | Custom quote, high cloud storage |
 
 Credits are consumed by resource-intensive actions: AI script and story generation, generative video shots, 3D set rendering, and text-to-speech. Cheaper actions — planning, editing, restructuring — do not carry the weight that rendering does.
 
 Three things in the product exist specifically to keep spend predictable:
 
 - **Cost is displayed before the action.** Generate buttons carry the exact number, e.g. "Generate [40 Credits]", and where multiple quality levels are available each is priced separately so you can choose a draft pass deliberately.
-- **A render queue with cost estimation.** Every generation job is queued with its predicted spend, so a team can approve or postpone based on budget rather than discovering the bill later.
+- **Member credit budgets.** Each person's spend has a hard cap, and the exact credit cost shows before every job, so nobody discovers the bill later.
 - **Cancel and reclaim.** The progress panel shows live logs and percentage complete, with a cancel button that reclaims credits.
 
 Unused credits roll into a rollover bank up to each plan's cap, about two and a half months of that plan's credits. Anything above the cap is forfeited.

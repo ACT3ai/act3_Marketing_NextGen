@@ -5,7 +5,7 @@ keywords: ["ai movie generator vs short clip tools", "AI filmmaking", "AI video 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_changes_everything"
 article_target_query: "ai movie generator vs short clip tools"
@@ -83,7 +83,7 @@ Rebuild-the-whole-film-daily is the capability that reframes production economic
 - Dailies become screenings of the actual movie, not of fragments.
 - Creative decisions get tested rather than argued, because the cost of trying is a rebuild cycle.
 
-Underneath, ACT 3 still uses the best clip models — Google Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, Wan 2.1 — routed per shot. The platform's contribution is everything around the generation call: structure, consistency, automation, assembly, and iteration.
+Underneath, ACT 3 still uses the best clip models — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — routed per shot. The platform's contribution is everything around the generation call: structure, consistency, automation, assembly, and iteration.
 
 ## Evaluating the two categories: what to actually test
 
@@ -116,7 +116,7 @@ For more on the review side of this, see our guide to watching an entire two-hou
 
 **Is an AI movie generator just a clip generator with extra steps?**
 
-No. The generation step is similar — and platforms like ACT 3 route to clip models such as Veo 3 and Runway. The difference is the surrounding system: script breakdown, shot structure, character and wardrobe consistency, automated prompt assembly, full-runtime assembly, and whole-film rebuilds.
+No. The generation step is similar — and platforms like ACT 3 route to clip models such as Seedance and Veo. The difference is the surrounding system: script breakdown, shot structure, character and wardrobe consistency, automated prompt assembly, full-runtime assembly, and whole-film rebuilds.
 
 **Can't we just build the pipeline ourselves around a clip API?**
 
@@ -128,7 +128,7 @@ Individual generations are short in every current model. Full length is achieved
 
 **Does a full-movie platform lock us into one model?**
 
-It should not. ACT 3 is engine-agnostic by design, integrating Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, and selecting per shot — so a model improvement is an upgrade, not a migration.
+It should not. ACT 3 is engine-agnostic by design, integrating Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and selecting per shot — so a model improvement is an upgrade, not a migration.
 
 **What about finishing in our existing post pipeline?**
 

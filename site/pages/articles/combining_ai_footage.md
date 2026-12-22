@@ -5,7 +5,7 @@ keywords: ["combine ai footage with real actors", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-07
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "combining_ai_footage"
 article_target_query: "combine ai footage with real actors"
@@ -66,7 +66,7 @@ The actor system is built for performance capture without a stage:
 - **Hardware-free motion capture** — full-body motion is extracted from ordinary video, from a phone or a webcam. No MoCap suit, no markers, no volume rental. Your actor performs; the motion drives the digital character.
 - **Facial motion capture** for expressions and dialogue delivery, which is what emotional scenes hinge on.
 - **Dialogue-driven lip-sync** using Audio2Face, generating mouth shapes on a 52-blend-shape rig from dialogue text or an audio clip.
-- **Built-in text-to-speech** (Azure Neural TTS) per shot, with voice settings including language and accent — useful for temp tracks, and for ADR-style replacement before your actor's real recording exists.
+- **Built-in text-to-speech** (our own open-source voice models or ElevenLabs) per shot, with voice settings including language and accent — useful for temp tracks, and for ADR-style replacement before your actor's real recording exists.
 - **Independent body and head orientation**, so a character can face one way and look another. It is a small control that makes blocking read as real acting.
 
 The practical consequence: your actor's real timing and body language survive into the generated shot, instead of being replaced by a model's guess at motion. If you want the phone-based version of this specifically, see our guide to iPhone motion capture.

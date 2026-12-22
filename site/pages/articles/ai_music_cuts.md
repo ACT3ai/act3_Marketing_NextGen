@@ -5,7 +5,7 @@ keywords: ["ai music video generator", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_music_cuts"
 article_target_query: "ai music video generator"
@@ -81,7 +81,7 @@ Sets can be 2D image plates, 3D Blender models, or procedurally generated enviro
 
 ## Deliver every version
 
-Multi-model routing sends each shot to a suitable engine — Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, Wan 2.1 — by style and complexity. Approved shots assemble automatically with transitions and audio, cloud rendering produces 4K ProRes masters, and standard exports (MP4/MOV, EDL) carry the cut into Premiere Pro or DaVinci Resolve for final grade.
+Multi-model routing sends each shot to a suitable engine — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — by style and complexity. Approved shots assemble automatically with transitions and audio, cloud rendering produces 4K ProRes masters, and standard exports (MP4/MOV, EDL) carry the cut into Premiere Pro or DaVinci Resolve for final grade.
 
 Plan your aspect ratios before you compose shots: 16:9 for YouTube, 9:16 for TikTok and Reels, 1:1 for feed posts. Framing a close-up for vertical is a different composition, not a crop.
 
@@ -92,11 +92,11 @@ Plan your aspect ratios before you compose shots: 16:9 for YouTube, 9:16 for Tik
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
 | Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | Personal use, 3 concurrent jobs |
-| Pro | $175 | 87,500 | Commercial use up to 100k audience, 6 concurrent jobs |
-| Enterprise | Contact | High volume | Unlimited commercial use, 10 concurrent jobs |
+| Creator | $49 | 19,600 | 49,000-credit rollover bank, 50 GB storage |
+| Pro | $175 | 70,000 | 175,000-credit rollover bank, 740 GB storage |
+| Enterprise | Contact | High volume | High cloud storage |
 
-Every generation displays its exact credit cost before you commit. Your Organization owns all projects, content, and generated assets; commercial use starts at Pro for audiences up to 100,000.
+Every generation displays its exact credit cost before you commit. Your Organization owns all projects, content, and generated assets; every plan, including Free, allows commercial use.
 
 ---
 

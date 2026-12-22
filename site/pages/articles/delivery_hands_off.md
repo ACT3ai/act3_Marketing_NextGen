@@ -5,7 +5,7 @@ keywords: ["automated video production software", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "delivery_hands_off"
 article_target_query: "automated video production software"
@@ -62,7 +62,7 @@ ACT 3 AI is a hosted web app for script-to-screen production, and its differenti
 
 **It automates the assembly.** Approved shots are stitched with transitions and audio into a production-ready cut. Text-to-speech generates spoken lines from the script and embeds them directly into the rendered timeline, and lipsync is driven from that audio.
 
-**It routes to the right model automatically.** Rather than committing you to one engine, ACT 3 AI does multi-model generative routing across Google Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, and Wan 2.1, selecting per shot by style and complexity — and the adapter layer is designed to pick the cheapest engine that meets the quality constraint. Your team never has to learn which model is good at what this month.
+**It routes to the right model automatically.** Rather than committing you to one engine, ACT 3 AI does multi-model generative routing across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, selecting per shot by style and complexity — and the adapter layer is designed to pick the cheapest engine that meets the quality constraint. Your team never has to learn which model is good at what this month.
 
 The honest scope note: automation is not autopilot. ACT 3 AI is explicitly human-in-the-loop — the machine proposes, you approve or override, at every level from act down to shot. That is a deliberate design choice, because fully unattended video is how brands ship something off-message. What you get back is review time instead of production time.
 
@@ -74,7 +74,7 @@ Use this as your evaluation checklist for any automated video production softwar
 - **Does it produce a structure you can edit?** A beat/scene/shot tree you can reorder and revise is worth far more than a flat list of generated clips you have to re-prompt one by one.
 - **Does it hold a character's look and wardrobe steady?** ACT 3 AI trains a per-character LoRA behind the scenes so a character looks identical across dozens of renders, and wardrobe items are described per scene ("Evening Party", "Working in Office").
 - **Can non-engineers drive it?** The platform is built for storytellers rather than node graphs, with persona-aware layouts for writer, director, and actor views.
-- **Is cost visible before you commit?** ACT 3 AI shows an exact credit cost on the generate button and in a render queue before a job runs, with a progress panel and a cancel that reclaims credits.
+- **Is cost visible before you commit?** ACT 3 AI shows an exact credit cost on the generate button before a job runs, with a progress panel and a cancel that reclaims credits.
 - **Does it export where your team already works?** FDX, PDF, EDL, MP4/MOV, plus shot-list export to Adobe Premiere and round-trip Blender sync for anyone doing custom 3D.
 - **Does it fit team governance?** Organization-level workspaces own the projects and the IP, with granular permissions — Read, Modify, Run AI, Use Credits, Billing, Owner — so you can let a junior edit scripts without letting them burn the credit pool.
 
@@ -84,12 +84,12 @@ ACT 3 AI is a SaaS subscription with metered usage. Credits are consumed by reso
 
 | Plan | Price | Monthly credits | Notes |
 |---|---|---|---|
-| Free | $0 | 800 | Try it out |
-| Creator | $49 | 24,500 | Personal use, 3 concurrent jobs |
-| Pro | $175 | 87,500 | Commercial use up to 100k audience, 6 concurrent jobs |
-| Enterprise | Contact | High volume | Unlimited commercial use, 10 concurrent jobs |
+| Free | $0 | 800 | Try it out (50 MB storage) |
+| Creator | $49 | 19,600 | 50 GB storage |
+| Pro | $175 | 70,000 | 740 GB storage |
+| Enterprise | Contact | High volume | High cloud storage |
 
-For a marketing team, the practical variable is concurrency and commercial-use rights, not the sticker price — being able to run six jobs at once is what makes a weekly cadence work.
+For a marketing team, the practical variable is monthly credits, not the sticker price — every plan can use every video model, so the credit allotment is what makes a weekly cadence work.
 
 ## FAQ
 
@@ -115,7 +115,7 @@ Export supports 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagr
 
 **Does the team own the output?**
 
-The Organization — your workspace — owns the projects, content, and generated assets, with ownership transfer available between members. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use.
+The Organization — your workspace — owns the projects, content, and generated assets, with ownership transfer available between members. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 ---
 

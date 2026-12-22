@@ -5,7 +5,7 @@ keywords: ["act3 ai vs kling", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_kling_photoreal"
 article_target_query: "act3 ai vs kling"
@@ -70,7 +70,7 @@ Three failures show up in the same order every time:
 
 **You can watch the whole thing.** An entire 1-hour TV show or 2-hour movie can be reviewed on a unified Adobe Premiere timeline — zoom around the full runtime and watch the clips flow together. Notes become pacing notes instead of clip notes.
 
-**Models are a component, not the product.** ACT 3 AI routes shots across multiple engines — Google Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, Wan 2.1 — selecting per shot by style and complexity. The generative model layer is swappable by design, which is the sane posture in a market where the best model changes every few months.
+**Models are a component, not the product.** ACT 3 AI routes shots across multiple engines — Seedance, Veo 3.1, Grok Imagine and Gemini Omni — selecting per shot by style and complexity. The generative model layer is swappable by design, which is the sane posture in a market where the best model changes every few months.
 
 ## Can you use both?
 
@@ -95,7 +95,7 @@ If you already have a clip you love, ACT 3 AI's import/export bridge (FDX, PDF, 
 
 **Is Kling better at photorealism than ACT 3 AI?**
 
-That framing mismatches the tools. Clip-first models compete on per-clip fidelity and are excellent at it. ACT 3 AI's output quality depends on which generation engine a shot is routed to — it integrates Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1 — and its own contribution is control, consistency, and structure across the whole film.
+That framing mismatches the tools. Clip-first models compete on per-clip fidelity and are excellent at it. ACT 3 AI's output quality depends on which generation engine a shot is routed to — it integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni — and its own contribution is control, consistency, and structure across the whole film.
 
 **Can I make a feature-length film with a clip generator?**
 

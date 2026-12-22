@@ -5,7 +5,7 @@ keywords: ["ai cartoon generator from script", "AI filmmaking", "AI video genera
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-07
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_cartoon_2d"
 article_target_query: "ai cartoon generator from script"
@@ -77,13 +77,13 @@ A beat → scene → shot planner auto-computes shot lists and embeds cinematogr
 
 ### 5. Voice, lip-sync, and performance
 
-- **Built-in text-to-speech** generates spoken lines directly from the script and embeds them into the rendered timeline; Azure Neural TTS drives per-shot conversion, and TTS duration drives lip-sync timing.
+- **Built-in text-to-speech** generates spoken lines directly from the script and embeds them into the rendered timeline; our own open-source voice models and ElevenLabs drive per-shot conversion, and TTS duration drives lip-sync timing.
 - **Facial auto-lip-sync** — drop in dialogue text or an audio clip and Audio2Face generates believable mouth shapes on a 52-blend-shape rig.
 - **Hardware-free motion capture** — extract full-body motion from ordinary video from a phone or webcam, with no MoCap suit. For a cartoon, that means an animator can act a walk cycle or a gesture instead of keyframing it.
 
 ### 6. Render, assemble, export
 
-Approved shots are seamlessly stitched with automatic transitions and audio integration into a production-ready cut, and episode and season assembly handles encoding and playback. Renders run at Draft, Medium, High, or 4K, with 4K ProRes masters produced per shot, scene, episode, or season. Export covers FDX, PDF, EDL, MP4/MOV and project archives, so finishing continues in Premiere Pro or DaVinci Resolve if that is where your post lives. Every job shows its exact credit cost before you commit, and the render queue shows predicted spend.
+Approved shots are seamlessly stitched with automatic transitions and audio integration into a production-ready cut, and episode and season assembly handles encoding and playback. Renders run at Draft, Medium, High, or 4K, with 4K ProRes masters produced per shot, scene, episode, or season. Export covers FDX, PDF, EDL, MP4/MOV and project archives, so finishing continues in Premiere Pro or DaVinci Resolve if that is where your post lives. Every job shows its exact credit cost before you commit, and member credit budgets cap what each person can spend.
 
 ## Why this is built for series, not one-offs
 

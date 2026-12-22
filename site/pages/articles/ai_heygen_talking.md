@@ -5,7 +5,7 @@ keywords: ["act3 ai vs heygen", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_heygen_talking"
 article_target_query: "act3 ai vs heygen"
@@ -70,7 +70,7 @@ Marketing teams often discover the gap mid-project. Here is the concrete list of
 
 **The edit, built in.** A three-column editor with a zoomable interactive timeline (full-feature overview down to single-frame), smooth scrubbing, selection-based playback for reviewing transitions, hierarchical timeline rows for beats, camera, motion, and audio, and keyframe management. Approved shots assemble automatically into scenes and episodes with transitions and audio.
 
-Underneath all of it, shots route across Google Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1, chosen per shot by style and complexity — with a per-shot render mode selector for 3D characters on a 2D background, full 3D environments, generative-only, or hybrid.
+Underneath all of it, shots route across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, chosen per shot by style and complexity — with a per-shot render mode selector for 3D characters on a 2D background, full 3D environments, generative-only, or hybrid.
 
 ## Practical considerations for a marketing team
 
@@ -78,7 +78,7 @@ Underneath all of it, shots route across Google Veo 3, Runway, FLUX, SDXL, Comfy
 - **Safety:** three-stage content moderation scanning prompts before generation, scripts before production, and outputs before download.
 - **Approval hygiene:** granular lock-down freezes approved pages, scenes, and shots as read-only.
 - **Ownership:** your Organization owns all projects, content, and generated assets, with formal ownership transfer.
-- **Budget control:** credits with exact cost shown before each job, a render queue with predicted spend, and cancel-to-reclaim on running jobs.
+- **Budget control:** credits with exact cost shown before each job, member credit budgets that cap what each person can spend, and cancel-to-reclaim on running jobs.
 - **Delivery:** 16:9, 9:16, and 1:1 exports plus FDX/PDF/EDL/MP4/MOV and project archives into Premiere Pro or DaVinci Resolve.
 
 ## Can you run both?
@@ -122,7 +122,7 @@ Fidelity depends on which engine a shot routes to and which style preset you pic
 
 **How do we control spend across a campaign?**
 
-Credit costs are displayed before each generation, the render queue shows predicted spend for approval, quality tiers (Draft, Medium, High, 4K) let you rough things in cheaply, and canceling a job reclaims credits.
+Credit costs are displayed before each generation, member credit budgets cap what each person can spend, quality tiers (Draft, Medium, High, 4K) let you rough things in cheaply, and canceling a job reclaims credits.
 
 ---
 

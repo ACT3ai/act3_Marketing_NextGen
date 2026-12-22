@@ -5,7 +5,7 @@ keywords: ["ai video vs traditional video production", "AI filmmaking", "AI vide
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_traditional_speed"
 article_target_query: "ai video vs traditional video production"
@@ -58,7 +58,7 @@ Everyone quotes first-draft speed. It is the less interesting number.
 
 **Pre-production** is where AI compresses the calendar hardest. The traditional pre-production pipeline — script breakdown, location scouting, set design, cinematography planning, lighting design, blocking — runs roughly 80 to 200 hours of work. A platform that unifies those tasks into one editor collapses that to roughly 2 hours. That is the single biggest time delta in the comparison, and it happens before anyone points a camera.
 
-**Production** in the traditional model is bounded by scheduling. You cannot compress a shoot day past the day. In AI production, generation runs as queued background jobs, in parallel, at whatever concurrency your plan allows.
+**Production** in the traditional model is bounded by scheduling. You cannot compress a shoot day past the day. In AI production, generation runs as queued background jobs, in parallel on every plan.
 
 **Revision** is where the models diverge most for marketing teams. Traditional: feedback arrives, you evaluate whether a reshoot is affordable, you usually work around it in the edit. AI: feedback arrives, you regenerate. ACT 3 AI is explicitly built for the extreme version of this — importing a script and mass-automating an entire film, then **rebuilding the entire movie every day from the previous day's feedback**. Whatever your project size, that is the shape of the advantage: the loop from note to new cut collapses from weeks to a day.
 

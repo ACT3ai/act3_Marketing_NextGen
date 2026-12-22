@@ -5,7 +5,7 @@ keywords: ["scale video production for agencies", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "scaling_without_headcount"
 article_target_query: "scale video production for agencies"
@@ -67,7 +67,7 @@ ACT 3 AI generates:
 - **The shot list** — the Beat → Scene → Shot planner auto-computes shots and embeds cinematography metadata: camera settings, lens, movement, framing.
 - **The prompts** — shot-level prompt assembly combines scripted action, visual instructions, and cinematography cues; a "Mega Prompt" composer bundles narrative, style, camera, lighting, audio, and motion into one multi-modal prompt.
 - **The first frames and character sheets**, with the correct outfits per scene.
-- **The engine choice** — multi-model routing picks the best engine per shot across Flux, SDXL, Runway, Google Veo 3, ComfyUI, Hunyuan, and Wan 2.1, with auto-selection favoring the cheapest engine that meets your quality constraint.
+- **The engine choice** — multi-model routing picks the best engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, with auto-selection favoring the cheapest engine that meets your quality constraint.
 - **The assembly** — approved shots stitched automatically with transitions and audio into a production-ready cut.
 
 What stays human: the creative call, the client relationship, and the taste. Your senior people spend their hours where the margin is.
@@ -84,7 +84,7 @@ For an agency, that changes the client conversation from "we'll have revisions n
 |---|---|
 | Concept + script, 1–2 weeks | Script expansion in a session; client sees structure same day |
 | Storyboard, 1 week | Auto-computed shot list with cinematography attached |
-| Production, 2–4 weeks | Generation runs; render queue shows cost before approval |
+| Production, 2–4 weeks | Generation runs; each job shows its credit cost before it runs |
 | Revision rounds, 1–2 weeks each | Same-day rebuild from feedback |
 | Assembly + delivery, 1 week | Automatic assembly; export to Premiere, EDL, 4K ProRes |
 
@@ -111,7 +111,7 @@ Track these, not "videos produced":
 1. **Deliverables per person per month** — the actual capacity number.
 2. **Revision cycle time** — hours from client note to revised cut. This is the one that predicts margin.
 3. **Setup hours per new project** — should fall every quarter as the library grows.
-4. **Concurrent active productions** — capped by concurrency limits (3 jobs on Creator, 6 on Pro, 10 on Enterprise), not by people.
+4. **Concurrent active productions** — capped by monthly credits, not by people.
 5. **Cost per delivered minute** — visible up front, since every job is queued with a predicted credit spend and every generate button shows exact cost.
 6. **Senior-hours share** — the percentage of total hours spent by senior staff on judgment rather than assembly.
 
@@ -128,7 +128,7 @@ Automation isn't a substitute for everything, and pretending otherwise costs cre
 
 **How many videos can a small agency team realistically produce?**
 
-It depends on complexity, but the constraint moves from headcount to concurrency and credits. Concurrent job limits are 3 on Creator ($49/mo), 6 on Pro ($175/mo), and 10 on Enterprise — that's the ceiling to plan against, not team size.
+It depends on complexity, but the constraint moves from headcount to credits: 19,600 a month on Creator ($49/mo), 70,000 on Pro ($175/mo), and more on the Editions and Enterprise — that's the ceiling to plan against, not team size.
 
 **Can multiple people work on the same production at once?**
 
@@ -140,11 +140,11 @@ Through Organizations. Each is an isolated workspace owning its own projects, me
 
 **Who owns the work we produce for clients?**
 
-The Organization legally owns all projects, content, and generated assets per the Terms of Service, and ownership can be transferred to another member with confirmation from both parties. Commercial use starts at Pro for audiences up to 100,000, and Enterprise covers unlimited commercial use.
+The Organization legally owns all projects, content, and generated assets per the Terms of Service, and ownership can be transferred to another member with confirmation from both parties. Every plan, including Free, allows commercial use of what you make; plans differ in monthly credits, roll-over bank and storage.
 
 **How do we control spend across many concurrent projects?**
 
-Credits are pooled per Organization with "Use Credits" as a separate permission, every job is queued with predicted spend for approval, exact credit cost appears on the button before you commit, and canceling a running job reclaims credits instantly.
+Credits are pooled per Organization with "Use Credits" as a separate permission, member credit budgets cap each person's spend, exact credit cost appears on the button before you commit, and canceling a running job reclaims credits instantly.
 
 **Does this work with our existing post pipeline?**
 

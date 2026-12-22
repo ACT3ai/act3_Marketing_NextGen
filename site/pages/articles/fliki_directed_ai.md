@@ -5,7 +5,7 @@ keywords: ["fliki alternative for cinematic video", "AI filmmaking", "AI video g
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "fliki_directed_ai"
 article_target_query: "fliki alternative for cinematic video"
@@ -46,7 +46,7 @@ If your channel is informational and your visuals are illustrative — B-roll un
 ### 1. It selects footage; it doesn't author it
 Stock assembly matches your script's keywords to clips someone else shot. The clip is approximately about your sentence. It's never *your* moment — never this character, in this room, doing this specific thing.
 
-Authored footage means the frame is generated for your shot spec. ACT 3 AI composes a "Mega Prompt" per shot bundling narrative, style, camera, lighting, audio, and motion data, then routes it to whichever generative engine fits — Flux, Stable Diffusion SDXL, Runway, Google Veo 3, ComfyUI, Hunyuan, or Wan 2.1 — chosen per shot on style and complexity.
+Authored footage means the frame is generated for your shot spec. ACT 3 AI composes a "Mega Prompt" per shot bundling narrative, style, camera, lighting, audio, and motion data, then routes it to whichever generative engine fits — Seedance, Veo 3.1, Grok Imagine or Gemini Omni — chosen per shot on style and complexity.
 
 ### 2. There's no camera to direct
 "Cinematic" isn't a filter. It's shot choice, lens, movement, framing, and light. In ACT 3 AI those are fields on the shot:
@@ -83,7 +83,7 @@ That last row is an honest cost. A directed pipeline asks more of you than a pas
 
 ## Does switching mean giving up voice and captions?
 
-No — that's the usual worry and it's misplaced. ACT 3 AI includes built-in text-to-speech that generates spoken lines from the script and embeds them directly into the rendered video timeline, with Azure Neural TTS handling per-shot conversion and driving lip-sync duration. Character voice settings cover language and accent. Automated captioning and multi-lingual dubbing are part of the creator toolset, and one-click export produces 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagram.
+No — that's the usual worry and it's misplaced. ACT 3 AI includes built-in text-to-speech that generates spoken lines from the script and embeds them directly into the rendered video timeline, with our own open-source voice models and ElevenLabs handling per-shot conversion and driving lip-sync duration. Character voice settings cover language and accent. Automated captioning and multi-lingual dubbing are part of the creator toolset, and one-click export produces 16:9 for YouTube, 9:16 for TikTok and Reels, and 1:1 for Instagram.
 
 You also still get flexible input: import formal scripts, articles, books, or Wikipedia pages, or paste raw text straight into a freeform box — the same low-friction start the stock tools trained you to expect.
 
@@ -127,7 +127,7 @@ The cinematic quality comes from the shot decisions — shot type, lens, movemen
 
 **Can I use it for commercial content?**
 
-Commercial use starts at the Pro plan ($175/month), for audiences up to 100,000. The Organization legally owns all projects, content, and generated assets per the Terms of Service.
+Yes. Every plan, including Free, allows commercial use. The Organization legally owns all projects, content, and generated assets per the Terms of Service.
 
 **Does it export to my existing editor?**
 

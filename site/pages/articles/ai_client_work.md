@@ -5,7 +5,7 @@ keywords: ["ai video generator for ad agencies", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_client_work"
 article_target_query: "ai video generator for ad agencies"
@@ -85,13 +85,13 @@ ACT 3 AI is a hosted web app for AI filmmaking that takes a script or a rough id
 
 A producer can hold Billing and Use Credits while creatives hold Run AI, and a client contact can hold Read. That is budget control by design.
 
-**Concurrency and rights by plan.** Creator at $49/month runs three concurrent jobs. Pro at $175/month runs six and includes commercial use for audiences up to 100,000. Enterprise runs ten concurrent jobs with unlimited commercial use. For an agency, concurrency and commercial rights are the plan-deciding variables, not the raw credit count.
+**Plans by credits.** Creator at $49/month includes 19,600 credits a month, Pro at $175/month 70,000, the Editions start at $395/month with 158,000, and Enterprise is quoted. Every plan allows commercial use and can use every model, and no plan caps how many jobs run at once, so for an agency, monthly credits and storage are the plan-deciding variables.
 
 **Collaboration in the work itself.** Version-controlled, role-based collaboration with full change history lets people work concurrently without conflicts. Approved pages, scenes, and shots can be locked read-only so a signed-off sequence cannot be changed by accident. Real-time co-editing with presence cursors and comment threads keep review inside the tool rather than in email.
 
-**Production capability underneath it.** The reason the collaboration matters is that the productions are real: structure runs up to two-hour movies and shows; a beat-to-scene-to-shot planner auto-computes shot lists with cinematography metadata; per-character LoRA training holds a face identical across dozens of renders; sets can be 2D images, 3D Blender models, or procedural city and building generation; and multi-model routing selects an appropriate engine per shot across Veo 3, Runway, FLUX, SDXL, ComfyUI, Hunyuan, and Wan 2.1.
+**Production capability underneath it.** The reason the collaboration matters is that the productions are real: structure runs up to two-hour movies and shows; a beat-to-scene-to-shot planner auto-computes shot lists with cinematography metadata; per-character LoRA training holds a face identical across dozens of renders; sets can be 2D images, 3D Blender models, or procedural city and building generation; and multi-model routing selects an appropriate engine per shot across Seedance, Veo 3.1, Grok Imagine and Gemini Omni.
 
-**Cost transparency for client billing.** Every generation action shows its exact credit cost before it runs, and the render queue displays predicted spend so a job can be approved or postponed against a client budget. Invoices are viewable and downloadable from the billing section.
+**Cost transparency for client billing.** Every generation action shows its exact credit cost before it runs, and member credit budgets cap what each person can spend. Invoices are viewable and downloadable from the billing section.
 
 **Handoff to your post stack.** Import/export covers FDX, PDF, EDL, and MP4/MOV, with shot-list export to Adobe Premiere, ProRes masters from cloud rendering, and Blender round-trip sync for teams that want custom 3D. Three-stage content moderation scans prompts, scripts, and finished outputs before download — useful when brand-safety sign-off is contractual.
 
@@ -115,11 +115,11 @@ The Organization legally owns all projects, created content, and generated asset
 
 **How many client jobs can we run at once?**
 
-Concurrency scales by plan: three concurrent jobs on Creator, six on Pro, and ten on Enterprise. This is usually the deciding factor for an agency rather than credit volume.
+No plan caps it: jobs queue on GPU nodes and run in parallel on every plan. Plans differ in monthly credits, roll-over bank and storage, so credit volume is usually the deciding factor for an agency.
 
 **How do we stop creatives from burning the budget?**
 
-"Use Credits" is a distinct permission from editing and from running AI, so spending authority sits with whoever should hold it. Every action displays its exact cost before it runs, and the render queue shows predicted spend for approval.
+"Use Credits" is a distinct permission from editing and from running AI, so spending authority sits with whoever should hold it. Every action displays its exact cost before it runs, and member credit budgets cap what each person can spend.
 
 **Does it fit our existing post workflow?**
 
@@ -127,7 +127,7 @@ Yes. Shot lists export to Adobe Premiere, cloud rendering produces ProRes master
 
 **Is commercial use included?**
 
-It starts at the Pro plan, for audiences up to 100,000, and Enterprise covers unlimited commercial use. Confirm the specifics for your engagement against the Terms of Service.
+Yes, on every plan, including Free. Confirm the specifics for your engagement against the Terms of Service.
 
 ---
 

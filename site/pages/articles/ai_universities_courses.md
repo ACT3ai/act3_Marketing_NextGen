@@ -5,7 +5,7 @@ keywords: ["ai video generator for universities", "AI filmmaking", "AI video gen
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_universities_courses"
 article_target_query: "ai video generator for universities"
@@ -60,19 +60,19 @@ Universities buy differently from agencies. The relevant capabilities:
 - **Granular roles.** Permission levels of Read, Modify/Edit, Run AI, Use Credits, Billing, and Owner. In practice: faculty get Modify/Edit so they can shape scripts, media services get Run AI, and only administrators get Use Credits — which is how you stop a departmental budget from evaporating.
 - **Ownership.** The Organization legally owns all projects, created content, and generated assets, stated in the Terms of Service, with ownership transfer requiring confirmation from both parties. Departments can hold separate Organizations if the institution wants budget and IP separation.
 - **Content safety.** Three-stage moderation scans prompts before generation, scripts before production, and finished outputs before download, with auto-redact or admin-review options — a real requirement for student-facing content.
-- **Cost predictability.** Every generation shows its exact credit cost before you commit ("Generate [40 Credits]"), multiple quality tiers are offered per job, the render queue displays predicted spend for approval, canceling a running job reclaims credits instantly, and unused credits roll over up to a per-plan cap.
+- **Cost predictability.** Every generation shows its exact credit cost before you commit ("Generate [40 Credits]"), multiple quality tiers are offered per job, member credit budgets cap what each person can spend, canceling a running job reclaims credits instantly, and unused credits roll over up to a per-plan cap.
 - **Approval locking.** Granular lock-down freezes approved pages, scenes, or shots read-only, so signed-off compliance content can't be quietly altered.
 - **Privacy of assets.** Sets can be made available to all users or kept private within the organization — campus-specific assets stay internal.
 
 ## Plans and how to size a deployment
 
-Published pricing: Free ($0, 800 credits), Creator ($49, 24,500 credits, 3 concurrent jobs), Pro ($175, 87,500 credits, commercial use for audiences up to 100,000, 6 concurrent jobs), larger Editions from $395/month, and Enterprise on request — high-volume credits, unlimited commercial use, and 10 concurrent jobs.
+Published pricing: Free ($0, 800 credits), Creator ($49, 19,600 credits), Pro ($175, 70,000 credits), larger Editions from $395/month, and Enterprise on request — high-volume credits and high cloud storage set with our team. Plans differ only in monthly credits, roll-over bank and storage; every plan can use every model. Every plan allows commercial use.
 
 Practical sizing guidance:
 
 1. **Pilot on Free or Creator with one department.** Take a course that already has written material and produce three modules end to end. You learn the real credit consumption for your content type, which no vendor estimate can give you.
-2. **Concurrency is the throughput lever, not seats.** Three concurrent jobs on Creator, six on Pro, ten on Enterprise. If your semester schedule means 40 modules in three weeks, concurrency is what you're buying.
-3. **Enterprise is the plan for institution-wide volume** — unlimited commercial use, unlimited storage and ten concurrent jobs.
+2. **Credits are the throughput lever, not seats.** 19,600 a month on Creator, 70,000 on Pro, 158,000 and up on the Editions. If your semester schedule means 40 modules in three weeks, credits are what you're buying.
+3. **Enterprise is the plan for institution-wide volume** — high-volume credits and high cloud storage set with our team.
 4. **Separate Organizations per school or department** if budgets are separate; a single user can belong to several.
 
 ## A realistic production model
@@ -110,7 +110,7 @@ The Organization legally owns all projects, created content, and generated asset
 
 **How do we stop departments from overspending on credits?**
 
-"Use Credits" is a separate permission from editing and from running AI, so you can let people build without letting them spend. Every job displays exact cost before commitment and queues with predicted spend for approval, and canceling reclaims credits instantly.
+"Use Credits" is a separate permission from editing and from running AI, so you can let people build without letting them spend. Every job displays exact cost before commitment and member credit budgets cap each person's spend, and canceling reclaims credits instantly.
 
 **Can we produce accessible, multi-language versions?**
 
@@ -118,7 +118,7 @@ Automated captioning and multi-lingual dubbing are supported, and built-in text-
 
 **What does a pilot look like?**
 
-One department, one course, three modules, on Free or Standard. Measure credits consumed per finished minute and hours of media-services time per module — those two numbers size the institutional deployment better than any quote.
+One department, one course, three modules, on Free or Creator. Measure credits consumed per finished minute and hours of media-services time per module — those two numbers size the institutional deployment better than any quote.
 
 ## Start a campus pilot
 

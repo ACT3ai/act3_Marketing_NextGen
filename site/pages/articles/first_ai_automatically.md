@@ -5,7 +5,7 @@ keywords: ["auto generate first frame for ai video", "AI filmmaking", "AI video 
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-07-21
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "first_ai_automatically"
 article_target_query: "auto generate first frame for ai video"
@@ -71,9 +71,9 @@ You keep an override: the AI prompt editing panel lets you view and directly edi
 
 Then run it. The things that make a batch pass survivable:
 
-- **Multi-model routing** — the platform selects the engine per shot based on style and complexity across FLUX, Stable Diffusion SDXL, ComfyUI and the rest, and can pick the cheapest engine that meets the quality constraint.
+- **Multi-model routing** — the platform selects the engine per shot based on style and complexity across Nano Banana, GPT Image, Seedream and the rest, and can pick the cheapest engine that meets the quality constraint.
 - **Background job queueing** so the UI stays responsive while volume renders.
-- **A render queue with cost estimation**, showing predicted spend before you commit, plus a per-action credit cost on the button itself.
+- **The exact credit cost on the button itself**, shown before you commit, plus member credit budgets that cap what each person can spend.
 - **A progress panel** with live logs, percentage complete, and a cancel button that reclaims credits instantly.
 - **Tagging for bulk operations**, so "regenerate all first frames tagged beach scenes" is one action.
 
@@ -108,7 +108,7 @@ Yes, if the shot list is structured data and prompts are assembled rather than h
 
 **Which image model should generate the frames?**
 
-It depends on style and complexity, which is why routing helps more than picking one. ACT 3 AI integrates FLUX, Stable Diffusion SDXL, ComfyUI, Runway, Google Veo 3, Hunyuan and Wan 2.1, and selects per shot.
+It depends on style and complexity, which is why routing helps more than picking one. ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni, and selects per shot.
 
 **How do I stop characters changing between frames?**
 
@@ -120,7 +120,7 @@ Yes. The AI prompt editing panel exposes the generative task prompt for direct e
 
 **How much does a full first-frame pass cost?**
 
-Generation is metered in credits, with the exact cost displayed before you commit and a render queue showing predicted spend. Draft-quality passes cost meaningfully less than high-quality ones, so batch in draft and finish selectively.
+Generation is metered in credits, with the exact cost displayed before you commit and member credit budgets that cap what each person can spend. Draft-quality passes cost meaningfully less than high-quality ones, so batch in draft and finish selectively.
 
 ## Try the automated pass
 

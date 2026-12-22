@@ -5,7 +5,7 @@ keywords: ["best ai video generator for professionals", "AI filmmaking", "AI vid
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_professionals_productions"
 article_target_query: "best ai video generator for professionals"
@@ -53,7 +53,7 @@ Amateur criteria are "does it look good." Professional criteria are operational:
 | Character consistency across hundreds of shots | Manual | N/A | Manual | Per-character LoRA training |
 | Team roles and permissions | Limited | Varies | Project-file based | Organization model with granular roles |
 | Full-length assembly | No | No | Manual | Automated scene and episode assembly |
-| Multi-model routing | Single vendor | N/A | N/A | Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan, Wan 2.1 |
+| Multi-model routing | Single vendor | N/A | N/A | Seedance, Veo 3.1, Grok Imagine and Gemini Omni |
 | Learning curve | Very low | Low | Steep | Designed for storytellers, not engineers |
 
 Nothing here says the other categories are bad. Prompt-to-video models are the state of the art at what they do, and ACT 3 *uses* several of them. Blender is extraordinarily powerful, and ACT 3 syncs with it. The point is that none of them spans scriptwriting, visual planning, generative render and iterative directing — and a production needs all four.
@@ -82,7 +82,7 @@ Granular permissions — Read, Modify/Edit, Run AI, Use Credits, Billing, Owner 
 - Figma-style top-down canvas for blocking talent and cameras, with movement splines and independent head/body orientation.
 - Per-shot render mode selection: 3D characters on 2D backgrounds, full 3D environments, generative-only, or hybrids.
 - Integrated Blender sync with a full round trip for custom 3D work.
-- Motion capture from ordinary video with no suits or rigs, plus Audio2Face-class lipsync and Azure Neural TTS dialogue.
+- Motion capture from ordinary video with no suits or rigs, plus Audio2Face-class lipsync and text-to-speech dialogue (our own open-source voice models or ElevenLabs).
 - In-editor rendering at Draft, Medium, High and 4K, with a credit estimator before every commit.
 - Export to FDX, PDF, EDL, MP4/MOV and 4K ProRes masters per shot, scene, episode or season.
 
@@ -113,11 +113,11 @@ Per-character LoRA models are trained behind the scenes so a character looks ide
 
 **Does it lock me into one AI model?**
 
-No. It routes across Veo 3, Runway, Flux, SDXL, ComfyUI, Hunyuan and Wan 2.1, choosing per shot, with an adapter layer and engine-agnostic architecture so back-ends can be swapped as the market moves.
+No. It routes across Seedance, Veo 3.1, Grok Imagine and Gemini Omni, choosing per shot, with an adapter layer and engine-agnostic architecture so back-ends can be swapped as the market moves.
 
 **How do studios control spend?**
 
-Credit costs are shown before every action, a render queue displays predicted spend for approval or postponement, and the Use Credits permission separates people who can edit from people who can spend.
+Credit costs are shown before every action, member credit budgets cap what each person can spend, and the Use Credits permission separates people who can edit from people who can spend.
 
 **Does it fit into an existing post workflow?**
 

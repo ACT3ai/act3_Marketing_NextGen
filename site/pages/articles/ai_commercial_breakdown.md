@@ -5,7 +5,7 @@ keywords: ["cost of ai commercial vs traditional shoot", "AI filmmaking", "AI vi
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "ai_commercial_breakdown"
 article_target_query: "cost of ai commercial vs traditional shoot"
@@ -84,9 +84,9 @@ For agency work specifically, four capabilities carry the cost argument:
 - **Virtual sets instead of locations.** Sets can be 2D images, 3D Blender models, or procedurally generated — including "City on Rails" for whole city blocks and "Building on Rails" for interiors. Location fees, permits, and travel leave the budget entirely.
 - **Directorial control that reduces retries.** A shot carries camera settings, lens, movement, framing, and lighting as structured metadata, assembled into a single composed prompt for the generative engine. Control is what keeps your retry multiplier low, and the retry multiplier is what decides your real cost per finished second.
 - **Character consistency across shots.** Per-character LoRA training keeps a face identical across dozens of renders, and wardrobe variants are managed per scene. Inconsistency is the classic reason AI ad footage gets thrown away.
-- **Cost transparency before you spend.** Every generation action displays its exact credit cost before you commit, and a render queue shows predicted spend so a producer can approve or postpone. Multiple quality levels — draft through 4K — let you iterate cheap and finish expensive.
+- **Cost transparency before you spend.** Every generation action displays its exact credit cost before you commit, and member credit budgets cap what each person can spend. Multiple quality levels — draft through 4K — let you iterate cheap and finish expensive.
 
-Plans run from a $0 Free plan through Creator at $49 and Pro at $175, which adds commercial use for audiences up to 100,000 and six concurrent jobs, with Enterprise on request for unlimited commercial use and ten concurrent jobs. For an agency running several client projects at once, concurrency and commercial rights are the plan-deciding features, not the credit count.
+Plans run from a $0 Free plan through Creator at $49 and Pro at $175, with larger Editions from $395 and Enterprise on request. Every plan allows commercial use and every model, so for an agency running several client projects at once, the plan-deciding feature is the monthly credit count, with the rollover bank smoothing the busy months.
 
 Be straightforward with clients about scope: AI production is not the answer when the brief requires a real, identifiable person, a real product photographed in real light for a substantiated claim, or documentary capture of an actual event. It is a strong answer for narrative and concept spots, product and lifestyle scenarios, campaign variants, and anything that needs many versions.
 
@@ -116,11 +116,11 @@ Retries. If you cannot control camera, framing, lighting, and character appearan
 
 **How do I budget compute for a client project?**
 
-Count shots rather than minutes, apply a realistic retry multiplier, and use a platform that shows the cost of each action before you run it. ACT 3 AI displays exact credit costs on generation buttons and predicted spend in the render queue, which makes a producer's estimate defensible.
+Count shots rather than minutes, apply a realistic retry multiplier, and use a platform that shows the cost of each action before you run it. ACT 3 AI displays exact credit costs on generation buttons and caps each member's spend with a credit budget, which makes a producer's estimate defensible.
 
 **Can we hold commercial rights to AI-generated work?**
 
-On ACT 3 AI, the Organization — your agency workspace — legally owns the projects and generated assets created within it, and commercial use starts at the Pro plan for audiences up to 100,000. Confirm the specifics against the Terms of Service for your engagement.
+Yes. On ACT 3 AI, the Organization — your agency workspace — legally owns the projects and generated assets created within it, and every plan, including Free, allows commercial use of them. Confirm the specifics against the Terms of Service for your engagement.
 
 **How many people does an AI commercial take?**
 
@@ -130,5 +130,5 @@ Typically one to three: someone driving the script and direction, and someone on
 
 ## Build the comparison on a real brief
 
-The most persuasive number is your own. Take a live brief, build it in ACT 3 AI, and read the credit spend directly off the render queue — then set it beside the shoot estimate you would otherwise have sent. Start on the Free plan to calibrate, or book a walkthrough with our team to see how an agency runs several client productions in parallel.
+The most persuasive number is your own. Take a live brief, build it in ACT 3 AI, and read the credit spend directly off the spend report — then set it beside the shoot estimate you would otherwise have sent. Start on the Free plan to calibrate, or book a walkthrough with our team to see how an agency runs several client productions in parallel.
 

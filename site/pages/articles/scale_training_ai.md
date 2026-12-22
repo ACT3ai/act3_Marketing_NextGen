@@ -5,7 +5,7 @@ keywords: ["ai training and onboarding videos at scale", "AI filmmaking", "AI vi
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-10-09
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "scale_training_ai"
 article_target_query: "ai training and onboarding videos at scale"
@@ -105,9 +105,9 @@ Training content touches legal, HR, and compliance, so the platform controls mat
 - **Three-stage content moderation.** Prompts scanned before generation, scripts before production, outputs before download, with auto-redaction or admin review.
 - **Lock-down controls.** Project owners freeze approved pages, scenes, and shots as read-only, so a signed-off compliance module cannot be silently altered.
 - **Version control.** Full change history with accepted-versus-proposed versions and rollback — which is exactly what an auditor asks for when they want to know what the module said in Q2.
-- **Cost governance.** Exact credit cost displayed before every action, render queue with predicted spend, real-time forecasts, and budget alerts.
+- **Cost governance.** Exact credit cost displayed before every action, member credit budgets, a spend report, and credits back on a failed job.
 
-Enterprise plans add unlimited commercial use, unlimited storage and ten concurrent jobs, with pricing quoted individually; the published plans run Free, Creator at $49/month and Pro at $175/month, which adds commercial use for audiences up to 100,000.
+Enterprise plans add high-volume credits and high cloud storage set with our team, with pricing quoted individually; the published plans run Free, Creator at $49/month and Pro at $175/month, and every plan allows commercial use.
 
 ---
 

@@ -5,7 +5,7 @@ keywords: ["how to choose an ai video platform", "AI filmmaking", "AI video gene
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
 last_update:
-  date: 2026-09-15
+  date: 2026-12-11
 # Provenance -- authored upstream, published by scripts/sync-articles.js.
 article_slug: "choose_ai_buyer"
 article_target_query: "how to choose an ai video platform"
@@ -71,12 +71,12 @@ Marketing teams don't buy single-seat tools. Check for real multi-user structure
 ### 5. Cost transparency
 Metered AI spend goes sideways fast if the meter is invisible.
 
-*Look for:* cost shown before the job runs, a render queue with estimates, live spend visibility, and cancel-to-refund. ACT 3 AI displays exact credit cost on the button (for example "Generate [40 Credits]"), offers multiple quality/price options per generation, queues every job with predicted spend for approval, and its progress panel lets you cancel and reclaim credits instantly. Published plans: Free $0, Creator $49, Pro $175, larger Editions from $395, Enterprise on request.
+*Look for:* cost shown before the job runs, spending caps per person, a spend report, and cancel-to-refund. ACT 3 AI displays exact credit cost on the button (for example "Generate [40 Credits]"), offers multiple quality/price options per generation, caps each member's spend with a credit budget, and its progress panel lets you cancel and reclaim credits instantly. Published plans: Free $0, Creator $49, Pro $175, larger Editions from $395, Enterprise on request.
 
 ### 6. Rights and ownership
 Get this in writing before the pilot, not after the campaign.
 
-*Ask three questions:* Who owns the generated assets? Is commercial use included at my tier? What's the moderation/compliance posture? For ACT 3 AI: the Organization legally owns all projects, created content, and generated assets, stated in the Terms of Service, with owner-initiated ownership transfer requiring confirmation from both parties. Commercial use starts at Pro for audiences up to 100,000. Content moderation runs in three stages — prompts before generation, scripts before production, and finished outputs before download.
+*Ask three questions:* Who owns the generated assets? Is commercial use included at my tier? What's the moderation/compliance posture? For ACT 3 AI: the Organization legally owns all projects, created content, and generated assets, stated in the Terms of Service, with owner-initiated ownership transfer requiring confirmation from both parties. Every plan, including Free, allows commercial use. Content moderation runs in three stages — prompts before generation, scripts before production, and finished outputs before download.
 
 ### 7. Export and integration
 Your video doesn't live in the platform. It lives in Premiere, in an ad account, in a CMS.
@@ -86,7 +86,7 @@ Your video doesn't live in the platform. It lives in Premiere, in an ad account,
 ### 8. Model flexibility
 Single-model platforms inherit that model's outages, price changes, and shutdowns.
 
-*Ask:* which engines can you route to, and who chooses? ACT 3 AI integrates Flux, Stable Diffusion SDXL, Runway, Google Veo 3, ComfyUI, Hunyuan, and Wan 2.1, routes per shot based on style and complexity, and its architecture is deliberately engine-agnostic with swappable back-ends and open-standard asset formats.
+*Ask:* which engines can you route to, and who chooses? ACT 3 AI integrates Seedance, Veo 3.1, Grok Imagine and Gemini Omni, routes per shot based on style and complexity, and its architecture is deliberately engine-agnostic with swappable back-ends and open-standard asset formats.
 
 ## Step 3 — Run a real pilot, not a demo
 
