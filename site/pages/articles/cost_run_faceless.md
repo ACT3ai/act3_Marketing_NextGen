@@ -1,6 +1,6 @@
 ---
 title: "Cost to Run a Faceless AI YouTube Channel in 2026"
-description: "A weekly 15-minute faceless AI YouTube channel with every shot generated costs about $646 to $1,238 a month in 2026, before music licensing."
+description: "A weekly 15-minute faceless AI YouTube channel with every shot generated costs about $626 to $1,198 a month in 2026, before music licensing."
 keywords: ["cost to run a faceless ai youtube channel 2026", "AI filmmaking", "AI video generation"]
 image: "https://act3ai.com/img/act3-social-card.jpg"
 wrapperClassName: article-page
@@ -21,7 +21,7 @@ article_key_value: "General"
     Regenerate with: node scripts/sync-articles.js */}
 # Cost to Run a Faceless AI YouTube Channel in 2026
 
-**Short answer:** a weekly 15-minute faceless AI YouTube channel with every shot generated costs about $646 to $1,238 a month in 2026, before music licensing. The habit that decides where you land is attempts per shot.
+**Short answer:** a weekly 15-minute faceless AI YouTube channel with every shot generated costs about $626 to $1,198 a month in 2026, before music licensing. The habit that decides where you land is attempts per shot.
 
 A slideshow over narration, or one generation per shot with nothing ever rejected, would cost far less. This guide prices four fully generated episodes a month, with retries, voice, thumbnails and the final render included (the render is free). For choosing a format and building the workflow, see [how to run a faceless YouTube channel with AI video](/articles/run_faceless_ai). This page is about the monthly bill, and how to cut it.
 
@@ -46,7 +46,7 @@ The inputs:
 | Generated seconds per shot | 8, trimmed to the 6 you use |
 | Video rate | Seedance 2.0 Fast 720p: 314 credits per 8-second shot ($0.628) |
 | First frames | 2 images per shot at 22 credits (Nano Banana 2) |
-| Voice | 14,000 characters per episode (about 2,250 words) at 240 credits per 1,000 |
+| Voice | 14,000 characters per episode (about 2,250 words) at 64 credits per 1,000 |
 | Thumbnails | 4 options per episode at 22 credits |
 | Final render | One per episode, free (0 credits) |
 | Lean habits | 1.5 attempts per shot, 1 voice pass |
@@ -62,20 +62,20 @@ Cut faster and the shot count rises: 180 shots at 5 seconds, 300 at 3 seconds. M
 | --- | --- | --- | --- |
 | Motion | 600 shots × attempts × 314 | 282,600 credits ($565.20) | 565,200 credits ($1,130.40) |
 | First frames | 600 × 2 × 22 | 26,400 ($52.80) | 26,400 ($52.80) |
-| Voice | 4 × 14,000 characters ÷ 1,000 × 240 × passes | 13,440 ($26.88) | 26,880 ($53.76) |
+| Voice | 4 × 14,000 characters ÷ 1,000 × 64 × passes | 3,584 ($7.17) | 7,168 ($14.34) |
 | Thumbnails | 4 × 4 × 22 | 352 ($0.70) | 352 ($0.70) |
 | Final render | Free | 0 ($0.00) | 0 ($0.00) |
-| **Total** | | **322,792 credits ($645.58)** | **618,832 credits ($1,237.66)** |
+| **Total** | | **312,936 credits ($625.87)** | **599,120 credits ($1,198.24)** |
 
-Per finished shot, lean is 1.5 × 314 + 2 × 22 = 515 credits ($1.03), and typical is 3 × 314 + 2 × 22 = 986 credits ($1.972). Per episode, that is $161.40 lean and $309.42 typical.
+Per finished shot, lean is 1.5 × 314 + 2 × 22 = 515 credits ($1.03), and typical is 3 × 314 + 2 × 22 = 986 credits ($1.972). Per episode, that is $156.47 lean and $299.56 typical.
 
-Two things stand out. First, motion is almost the whole bill: 88 percent of the lean month and 91 percent of the typical one. It is priced on generated seconds, not the trimmed cut, so an 8-second generation used as a 6-second shot pays for all 8. Second, the $592.08 gap between columns is neither the model nor the script. Both use the same model and the same 600 shots. Doubling attempts and voice passes is what adds 92 percent to the bill.
+Two things stand out. First, motion is almost the whole bill: 90 percent of the lean month and 94 percent of the typical one. It is priced on generated seconds, not the trimmed cut, so an 8-second generation used as a 6-second shot pays for all 8. Second, the $572.37 gap between columns is neither the model nor the script. Both use the same model and the same 600 shots. Doubling attempts and voice passes is what adds 91 percent to the bill.
 
 ## What costs do faceless channels forget?
 
 * **Over-long generations.** 4,800 generated seconds a month go into a 3,600-second cut. Video is priced on generated length, so the 2 seconds you trim from every 8-second shot are paid for and thrown away. The final render itself is free.
-* **The scrapped episode.** Abandon one after generating, and the lean column loses a quarter of its motion, first-frame and voice lines: 80,610 credits ($161.22).
-* **Script changes after voice.** A 14,000-character pass is only 3,360 credits ($6.72), but shots cut to the old timing often need regenerating. See [adding TTS voiceover and lipsync](/articles/adding_voiceover_ai).
+* **The scrapped episode.** Abandon one after generating, and the lean column loses a quarter of its motion, first-frame and voice lines: 78,146 credits ($156.29).
+* **Script changes after voice.** A 14,000-character pass is only 896 credits ($1.79), but shots cut to the old timing often need regenerating. See [adding TTS voiceover and lipsync](/articles/adding_voiceover_ai).
 * **Thumbnails on a premium model.** Nano Banana 2 costs 22 credits at any size; Nano Banana Pro is 98, and 166 at 4K.
 * **Music licensing.** Generated video does not license a soundtrack. Budget an example rate of $10 to $30 a month for a creator music subscription, on top of the range above.
 * **Storage** for a growing library of takes and renders. Pro includes 740 GB; Blockbuster Edition includes 3.3 TB.
@@ -112,9 +112,9 @@ Plans against the lean rate of 515 credits per finished shot, before voice and t
 | Pro | $175 | 70,000 | 135 | About 34 shots, roughly 3.4 minutes |
 | Advanced Edition | $395 | 158,000 | 306 | About 76 shots, roughly 7.5 minutes |
 | Premiere Edition | $795 | 318,000 | 617 | About 154 shots, roughly 15 minutes |
-| Blockbuster Edition | $1,950 | 780,000 | 1,514 | 15 minutes at typical habits, 161,168 credits spare |
+| Blockbuster Edition | $1,950 | 780,000 | 1,514 | 15 minutes at typical habits, 180,880 credits spare |
 
-Plainly: at lean habits, Premiere Edition is the smallest plan that covers a weekly 15-minute channel with every shot generated. The full lean month, with voice and thumbnails, is 322,792 credits, 4,792 more than Premiere's 318,000, so it draws a little on banked credits. At typical habits the month is 618,832 credits, which needs Blockbuster Edition and leaves 161,168 spare. Fix the habits before buying a bigger plan, or match a smaller plan to shorter episodes.
+Plainly: at lean habits, Premiere Edition is the smallest plan that covers a weekly 15-minute channel with every shot generated. The full lean month, with voice and thumbnails, is 312,936 credits, so it fits Premiere's 318,000 with 5,064 to spare. At typical habits the month is 599,120 credits, which needs Blockbuster Edition and leaves 180,880 spare. Fix the habits before buying a bigger plan, or match a smaller plan to shorter episodes.
 
 **Commercial use.** A monetised channel is commercial, and every plan, including Free, allows commercial use of what you make. Every plan can use Seedance and the other video models; plans differ in monthly credits, roll-over bank and storage. Check plan details on the [plans page](https://app.act3ai.com/settings/plans/).
 
@@ -124,7 +124,7 @@ If you would rather not produce every episode yourself, the [Assistant Director 
 
 **How much does it cost to run a faceless AI YouTube channel per month in 2026?**
 
-About $646 to $1,238 a month for four fully generated 15-minute episodes, before music licensing. The low end assumes 1.5 attempts per shot and one voice pass; the high end, 3 attempts and two voice passes, with one free final render per episode in both.
+About $626 to $1,198 a month for four fully generated 15-minute episodes, before music licensing. The low end assumes 1.5 attempts per shot and one voice pass; the high end, 3 attempts and two voice passes, with one free final render per episode in both.
 
 **How many shots are in a 15-minute YouTube episode?**
 
@@ -132,7 +132,7 @@ Divide 900 seconds by your average shot length: 150 shots at 6 seconds, 180 at 5
 
 **What is the most expensive part of a faceless AI channel?**
 
-Motion. At lean habits, 600 shots × 1.5 attempts × 314 credits = 282,600 credits ($565.20) a month, about 88 percent of the bill. The final render is free.
+Motion. At lean habits, 600 shots × 1.5 attempts × 314 credits = 282,600 credits ($565.20) a month, about 90 percent of the bill. The final render is free.
 
 **How much does one extra attempt per shot cost?**
 
@@ -144,7 +144,7 @@ Yes. Every plan, including Free and Creator, allows commercial use of what you m
 
 **Which ACT 3 AI plan fits a weekly faceless channel?**
 
-At 515 credits per finished shot, Pro covers about 3.4 minutes a week and Advanced Edition about 7.5. A weekly 15-minute episode needs Premiere Edition's 318,000 credits at lean habits (plus 4,792 banked credits for voice and thumbnails), or Blockbuster Edition's 780,000 at typical habits.
+At 515 credits per finished shot, Pro covers about 3.4 minutes a week and Advanced Edition about 7.5. A weekly 15-minute episode needs Premiere Edition's 318,000 credits at lean habits (voice and thumbnails included), or Blockbuster Edition's 780,000 at typical habits.
 
 ## The test worth running
 
