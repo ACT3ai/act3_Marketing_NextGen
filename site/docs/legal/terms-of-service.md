@@ -818,7 +818,7 @@ ACT 3 AI is not liable for any damages or losses resulting from our actions to c
 
 ### 12.7 Contact for DMCA Notices
 
-All DMCA notices and counter-notices must be sent to our designated copyright agent at contactus@act3ai.com. For other inquiries related to copyright infringement, you may contact us at contactus@act3ai.com, as described in [Section 19.11](#1911-contact-information) (Contact Information).
+All DMCA notices and counter-notices must be sent to our designated copyright agent: ACT 3 AI, Inc., Attn: Copyright Agent, 16430 NE 50th St, Redmond, WA 98052, USA, contactus@act3ai.com. Email is the fastest way to reach us. For other inquiries related to copyright infringement, you may contact us at contactus@act3ai.com, as described in [Section 19.11](#1911-contact-information) (Contact Information).
 
 ## 13. Intellectual Property
 

@@ -157,7 +157,7 @@ We may share Personal Data with the following recipients:
 
 **Corporate Transaction Entities**: We might disclose Personal Data within the limits of the law and in accordance with this Privacy Statement for strategic business transactions such as sales or a merger.
 
-**WeTheCitizens Ads and the Partner Who Sent You**: If you arrived through a partner's link or entered a promo code, we report results to WeTheCitizens Ads so that the right partner can be credited and paid. We report your ACT 3 user ID, the click number or promo code, when you signed up, your Plan, the date and amount of each subscription payment, and any refund or chargeback. We do not send your name, email address, card details, or your content. The partner can see results such as how many customers used the code and the sales and earnings credited to them, but we do not give them your name or email address. The [WeTheCitizens Privacy Policy](https://m.wecitizens.social/consumer/privacy/) explains how that network handles this information.
+**WeTheCitizens Ads and the Partner Who Sent You**: If you arrived through a partner's link or entered a promo code, we report results to WeTheCitizens Ads so that the right partner can be credited and paid. We report your ACT 3 user ID, the click number or promo code, when you signed up, your Plan, the date and amount of each subscription payment, and any refund or chargeback. We do not send your name, email address, card details, or your content. The partner can see results such as how many customers used the code, and details of the sales credited to them, such as the date, the amount, and what they earned. We do not give them your name or email address. The [WeTheCitizens Privacy Policy](https://m.wecitizens.social/consumer/privacy/) explains how that network handles this information.
 
 **Partners and Resellers**: We cooperate with third-parties that offer sales, consulting, support, and technical services for our Services. We may share your data with these partners and resellers where allowed, and with your consent when required.
 
@@ -281,7 +281,7 @@ You have several options to disable non-essential cookies:
 **2 – Generally for all websites**
 You can control the cookies you encounter on the web using a variety of widely-available tools. For example:
 
-- Do Not Track (DNT): our web and desktop apps do not change what they collect when your browser sends a DNT signal. Our marketing website does not load Google Analytics when your browser sends a DNT or Global Privacy Control signal.
+- Do Not Track (DNT): our web and desktop apps do not change what they collect when your browser sends a DNT signal, with one exception: we keep a partner link's click number only for that browser tab (see Partner Links and Promo Codes above). Our marketing website does not load Google Analytics when your browser sends a DNT or Global Privacy Control signal.
 - Many browsers provide cookie controls which may limit the types of cookies you encounter online. Check out the documentation for your browser to learn more.
 - If you enable a browser extension designed to block tracking, such as Privacy Badger, non-essential cookies set by a website or third parties may be disabled.
 - If you enable a browser extension designed to block unwanted content, such as uBlock Origin, non-essential cookies will be disabled to the extent that content that sets non-essential cookies will be blocked.
