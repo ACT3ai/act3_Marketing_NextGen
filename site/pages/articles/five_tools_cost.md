@@ -81,7 +81,7 @@ dollars       = total credits ÷ 500
 
 **Retakes are the line you control.** Each costs 314 credits ($0.628). Suppose re-describing the character between separate tools had doubled the retakes from 5 to 10: that adds 5 × 314 = 1,570 credits ($3.14) to this video, and the same again to every similar video that month.
 
-**First frames are cheap insurance.** All 15 cost 405 credits, less than two retakes (2 × 314 = 628). Approving a still before paying for motion keeps the retake line small. For the same arithmetic at feature length, see [how much an AI movie costs to make](/articles/ai_movie_cost).
+**First frames are cheap insurance.** The table counts the pictures alone, with prompts you supply; when AI writes the frame's prompt for you, that adds up to 46 credits each time, on any image model. All 15 pictures cost 405 credits, less than two retakes (2 × 314 = 628). Approving a still before paying for motion keeps the retake line small. For the same arithmetic at feature length, see [how much an AI movie costs to make](/articles/ai_movie_cost).
 
 ## What does ACT 3 AI change about the bill?
 

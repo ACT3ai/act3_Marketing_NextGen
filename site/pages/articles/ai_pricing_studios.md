@@ -56,6 +56,7 @@ Credit consumption is driven by what you generate, not by how long you sit in th
 
 - **Generative video** — the dominant line item. Scales with model, resolution, and length, and the generate button shows the exact cost before you commit: an 8-second clip on Seedance 2.5 is 535 credits at 480p, 1,202 at 720p and 2,957 at 1080p.
 - **AI script and story generation** — scales with script length and depth of development.
+- **First frames** — the picture, at the image model's price; when AI writes the frame's prompt for you, that adds up to 46 credits each time, on any image model.
 - **Blender and 3D assets** — set and prop generation.
 - **Ancillary services** — text-to-speech, AI upscaling, B-roll.
 
