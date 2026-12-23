@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised December 21, 2026**
+**Effective as of July 1, 2025 · Last revised December 23, 2026**
 
 ## Welcome
 
@@ -82,6 +82,8 @@ Below we detail the information we collect through each of these channels:
 
 **Website Usage Data**: We automatically log data about your Website interactions, including the referring site, date and time of visit, pages viewed, and links clicked.
 
+**Partner Links and Promo Codes**: Podcasters and other partners can send people to us through WeTheCitizens Ads, an ad network that ACT 3 AI, Inc. also runs. If you arrive through one of their links, the link carries a random click number. We keep that number in your browser for up to 30 days, or only for that browser tab if your browser sends a Global Privacy Control or Do Not Track signal. If you create an account, we save the number with it. If you enter a promo code, we save the code, when you entered it, the partner it belongs to, and the bonus Credits it gave you.
+
 **Desktop Apps (Mac and Windows)**: Our desktop apps collect: your user ID and an ID for each computer you sign in on (so you can see and sign out your devices); crash and error reports, which the app sends to us automatically and which include the error's details and the app version, and problem reports you send; audio and video you record with your microphone or camera, once you allow the app to use them, and the files you upload; and the interactions described under Product Analytics and Session Replays for the pages of our web app that the desktop app shows. The app keeps a copy of your Projects and media on your computer so you can work with them. Signing out does not delete that copy; you can delete it with "Remove this computer's copy" in the app. The copy relies on your computer's own disk encryption, so turn that on if other people can use your computer.
 
 ### From Third Parties
@@ -154,6 +156,8 @@ We may share Personal Data with the following recipients:
 **Competent Authorities**: We may disclose Personal Data to authorized law enforcement, regulators, courts, or other public authorities in response to lawful requests or to protect our rights and safety.
 
 **Corporate Transaction Entities**: We might disclose Personal Data within the limits of the law and in accordance with this Privacy Statement for strategic business transactions such as sales or a merger.
+
+**WeTheCitizens Ads and the Partner Who Sent You**: If you arrived through a partner's link or entered a promo code, we report results to WeTheCitizens Ads so that the right partner can be credited and paid. We report your ACT 3 user ID, the click number or promo code, when you signed up, your Plan, the date and amount of each subscription payment, and any refund or chargeback. We do not send your name, email address, card details, or your content. The partner can see results such as how many customers used the code and the sales and earnings credited to them, but we do not give them your name or email address. The [WeTheCitizens Privacy Policy](https://m.wecitizens.social/consumer/privacy/) explains how that network handles this information.
 
 **Partners and Resellers**: We cooperate with third-parties that offer sales, consulting, support, and technical services for our Services. We may share your data with these partners and resellers where allowed, and with your consent when required.
 
