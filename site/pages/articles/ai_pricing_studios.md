@@ -59,7 +59,7 @@ Credit consumption is driven by what you generate, not by how long you sit in th
 - **Blender and 3D assets** — set and prop generation.
 - **Ancillary services** — text-to-speech, AI upscaling, B-roll.
 
-Scene planning, script structure, and storyboarding cost far less than video: Generate Scenes & Shots is 1,000 credits per beat and a Nano Banana first frame is 22 credits, while one 8-second Seedance 2.5 clip is 535 credits at 480p and 2,957 at 1080p. **This is the budgeting insight for studios: previs is cheap, renders are not.** Plan and re-plan freely; gate the renders.
+Scene planning, script structure, and storyboarding cost far less than video: Generate Scenes & Shots is 1,000 credits per beat and a Nano Banana first frame is 27 credits, while one 8-second Seedance 2.5 clip is 535 credits at 480p and 2,957 at 1080p. **This is the budgeting insight for studios: previs is cheap, renders are not.** Plan and re-plan freely; gate the renders.
 
 ## Controlling spend at studio scale
 
