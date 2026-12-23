@@ -42,7 +42,7 @@ The two questions procurement always asks after price are **"how do seats work?"
 | Blockbuster – Iconic Editions | $1,950–$49,000/mo | 780,000–19,600,000/mo | 2.5 months of credits | Studio and enterprise volume |
 | Enterprise | Contact | High volume, custom | High | High cloud storage |
 
-Credits are consumed by resource-intensive actions — AI script and story generation, video shot generation, 3D set rendering, text-to-speech, upscaling, B-roll — and cost is displayed before every action. Editing costs nothing, and AI planning and structure cost far fewer credits than video (Generate Scenes & Shots is 1,000 credits, $2, per beat). Practically, that means an enterprise can put many reviewers and stakeholders into the workspace cheaply and gate only the generation.
+Credits are consumed by resource-intensive actions — AI script and story generation, video shot generation, 3D set rendering, text-to-speech, upscaling, B-roll — and cost is displayed before every action. Editing costs nothing, and AI planning and structure cost far fewer credits than video (Generate Scenes & Shots is 18 credits per planned 8-second shot). Practically, that means an enterprise can put many reviewers and stakeholders into the workspace cheaply and gate only the generation.
 
 <ArticleCTA />
 

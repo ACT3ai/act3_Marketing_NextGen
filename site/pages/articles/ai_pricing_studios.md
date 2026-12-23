@@ -21,7 +21,7 @@ article_key_value: "Serious_Production"
     Regenerate with: node scripts/sync-articles.js */}
 # AI Film Production Pricing for Studios and Full Productions
 
-**Short answer:** AI film production is not priced per movie — it is priced as a software subscription plus metered compute. On ACT 3 AI, published plans run from a free plan through Creator at $49/month and Pro at $175/month, with larger Editions from $395/month up to $49,000/month, and Enterprise on request. Each plan carries a monthly credit allotment; credits are consumed by the resource-intensive actions — AI script and story generation, video shot generation, 3D set rendering, text-to-speech, upscaling — while editing is free and AI planning and structure cost far fewer credits than video (Generate Scenes & Shots is 1,000 credits, $2, per beat). Every action shows its exact credit cost before you commit.
+**Short answer:** AI film production is not priced per movie — it is priced as a software subscription plus metered compute. On ACT 3 AI, published plans run from a free plan through Creator at $49/month and Pro at $175/month, with larger Editions from $395/month up to $49,000/month, and Enterprise on request. Each plan carries a monthly credit allotment; credits are consumed by the resource-intensive actions — AI script and story generation, video shot generation, 3D set rendering, text-to-speech, upscaling — while editing is free and AI planning and structure cost far fewer credits than video (Generate Scenes & Shots is 18 credits per planned 8-second shot). Every action shows its exact credit cost before you commit.
 
 For a studio, the number that matters is not the seat price. It is **cost per delivered minute of finished footage**, plus whether the platform can hold an entire production — a real 2-hour movie or a full season — without falling apart. This page covers both.
 
@@ -59,7 +59,7 @@ Credit consumption is driven by what you generate, not by how long you sit in th
 - **Blender and 3D assets** — set and prop generation.
 - **Ancillary services** — text-to-speech, AI upscaling, B-roll.
 
-Scene planning, script structure, and storyboarding cost far less than video: Generate Scenes & Shots is 1,000 credits per beat and a Nano Banana first frame is 27 credits, while one 8-second Seedance 2.5 clip is 535 credits at 480p and 2,957 at 1080p. **This is the budgeting insight for studios: previs is cheap, renders are not.** Plan and re-plan freely; gate the renders.
+Scene planning, script structure, and storyboarding cost far less than video: Generate Scenes & Shots is 18 credits per planned 8-second shot and a Nano Banana first frame is 27 credits, while one 8-second Seedance 2.5 clip is 535 credits at 480p and 2,957 at 1080p. **This is the budgeting insight for studios: previs is cheap, renders are not.** Plan and re-plan freely; gate the renders.
 
 ## Controlling spend at studio scale
 
