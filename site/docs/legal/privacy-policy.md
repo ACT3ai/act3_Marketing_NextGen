@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised December 23, 2026**
+**Effective as of July 1, 2025 · Last revised December 24, 2026**
 
 ## Welcome
 
@@ -222,7 +222,7 @@ We aim to promptly respond to requests in compliance with legal requirements. Pl
 
 ## International Data Transfers
 
-ACT 3 stores and processes Personal Data in a variety of locations, including your local region, the United States, and other countries where ACT 3, its affiliates, subsidiaries, or subprocessors have operations. When you use an AI feature, the AI Provider that runs it processes the content it needs, which may include faces, voices and script text, in its own locations, which may be outside your country. For example, Seedance and Seedream are run by BytePlus Pte. Ltd. of Singapore, part of the ByteDance group, through its Southeast Asia service region, and BytePlus says it may store data in Singapore, Malaysia, the United States, Hong Kong, Indonesia and Japan and may give other companies in its group limited remote access. The AI Providers list at https://act3ai.com/docs/ownership_of_output names each AI Provider and links its own privacy terms.
+ACT 3 stores and processes Personal Data in a variety of locations, including your local region, the United States, and other countries where ACT 3, its affiliates, subsidiaries, or subprocessors have operations. When you use an AI feature, the AI Provider that runs it processes the content it needs, which may include faces, voices and script text, in its own locations, which may be outside your country. For example, we use Seedance, Seedream and the DeepSeek text model, which can receive your script, through BytePlus Pte. Ltd. of Singapore, part of the ByteDance group, and its Southeast Asia service region. BytePlus says it may store data in Singapore, Malaysia, the United States, Hong Kong, Indonesia and Japan and may give other companies in its group limited remote access. The AI Providers list at https://act3ai.com/docs/ownership_of_output names each AI Provider and links its own privacy terms.
 
 We transfer Personal Data from the European Union, the United Kingdom, and Switzerland to countries that the European Commission has not recognized as having an adequate level of data protection. When we engage in such transfers, we generally rely on the Standard Contractual Clauses published by the European Commission under Commission Implementing Decision 2021/914. These clauses help protect your rights and ensure these protections travel with your data.
 
