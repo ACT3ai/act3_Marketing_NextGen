@@ -88,7 +88,7 @@ Two batch days a month produces a weekly cadence with room for one reactive vide
 Startup-specific budgeting notes:
 
 - **Every plan allows commercial use.** Size your plan by how many videos you ship, not by rights.
-- **Planning is cheap; rendering is not.** Script expansion, structuring, and storyboarding cost credits too (Generate Scenes & Shots is 1,000 credits per beat), but far fewer than video. Iterate the story before you render.
+- **Planning is cheap; rendering is not.** Script expansion, structuring, and storyboarding cost credits too (Generate Scenes & Shots is 18 credits per planned 8-second shot), but far fewer than video. Iterate the story before you render.
 - **Quality tiers are priced openly** — `Generate: [Q=1 C=80]`, `[Q=2 C=200]`, `[Q=3 C=400]`. Draft everything, finish selectively. This single habit is worth more than any plan upgrade.
 - **Unused credits roll over** up to a per-plan cap, which suits lumpy startup content calendars.
 - **Cancel reclaims credits** instantly from the progress panel.

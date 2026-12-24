@@ -95,7 +95,7 @@ Pricing is a subscription plus credits, where most credits go to generation rath
 Two budget levers matter more than the plan you pick:
 
 1. **Quality tier per shot.** The interface shows the price before you generate: per 8-second clip, Seedance 2.0 Mini 480p is 73 credits, Seedance 2.5 480p 535 and Seedance 2.5 1080p 2,957. Block out your whole piece at the cheapest tier, watch it, and only spend the high tier on the shots that survive.
-2. **Plan before you render.** Scene planning, script expansion and storyboarding cost far fewer credits than video (Generate Scenes & Shots is 1,000 credits per beat). Iterate structure while it is cheap; spend on pixels last.
+2. **Plan before you render.** Scene planning, script expansion and storyboarding cost far fewer credits than video (Generate Scenes & Shots is 18 credits per planned 8-second shot). Iterate structure while it is cheap; spend on pixels last.
 
 Do those two things and your cost per finished minute drops far more than switching plans ever would.
 
