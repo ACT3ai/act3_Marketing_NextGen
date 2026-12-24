@@ -129,6 +129,8 @@ The Personal Data we process depends on your interaction and access methods with
 
 **Safety and Security**: To promote safety, integrity, and security across our Services, we process Personal Data, using both automated and, at times, manual techniques for abuse detection, prevention, and violations of terms of service.
 
+**Checks for Other People's Characters**: Our own servers compare imported scripts and character names with a list of characters that belong to others. When something matches, we keep a record with your account: what matched, a few lines quoted from the script, the project, and what you chose to do. Our staff can see these records. The quoted lines are deleted when the project is permanently deleted. If you ask us to rewrite a script, an AI Provider does the rewriting, and we keep a copy of your script and the rewritten version for up to 90 days, or until the project is permanently deleted if that is sooner.
+
 **Service Provision**: We use Personal Data to deliver and update our Services as configured and used by you, and to make ongoing personalized experiences and recommendations.
 
 **Troubleshooting**: We use Personal Data to identify and resolve technical issues.
