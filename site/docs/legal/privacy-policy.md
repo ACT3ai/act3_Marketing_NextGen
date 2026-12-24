@@ -68,6 +68,8 @@ Below we detail the information we collect through each of these channels:
 
 **Essential Cookies and Similar Tracking Technologies**: We use cookies and similar technologies to provide essential functionality like storing settings and recognizing you while using our Services.
 
+**Scripts and Recordings Kept in Your Browser**: So that you do not lose work, our web app keeps some files in your own browser. If you choose or paste a script and do not import it, we keep it there for up to 7 days. After that we do not use it, and we remove it when you next use that part of the app. We remove it sooner if you import it, remove it, or sign out. Copies of the scripts that you open stay in your browser until you sign out. Voice recordings that you have not sent yet stay in your browser until you send or discard them, even if you sign out. On a shared computer, sign out and discard recordings that you do not want to keep. You can also delete all of this in your browser's settings.
+
 **Non-essential Cookies**: Depending on your jurisdiction, we may use online analytics products that use cookies to help us analyze how people use our Services and to enhance your experience.
 
 **Email Marketing Interactions**: Our emails may have web beacons that offer information on your device type, email client, email reception, opens, and link clicks.
@@ -126,6 +128,8 @@ The Personal Data we process depends on your interaction and access methods with
 **Personalization**: We use Personal Data to customize the Service to your preferences, to evaluate the effectiveness of enterprise business ads and promotional communications, and to ensure a seamless and consistent user experience.
 
 **Safety and Security**: To promote safety, integrity, and security across our Services, we process Personal Data, using both automated and, at times, manual techniques for abuse detection, prevention, and violations of terms of service.
+
+**Checks for Other People's Characters**: Our own servers compare imported scripts and character names with a list of characters that belong to others. When something matches, we keep a record with your account: what matched, a few lines quoted from the script, the project, and what you chose to do. Our staff can see these records. The quoted lines are deleted when the project is permanently deleted. If you ask us to rewrite a script, an AI Provider does the rewriting, and we keep a copy of your script and the rewritten version for up to 90 days, or until the project is permanently deleted if that is sooner.
 
 **Service Provision**: We use Personal Data to deliver and update our Services as configured and used by you, and to make ongoing personalized experiences and recommendations.
 
