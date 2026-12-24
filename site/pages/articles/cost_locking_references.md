@@ -27,7 +27,7 @@ Locking a reference means settling a decision once, on something cheap, and reus
 
 ## What does one rejection cost at each stage?
 
-All rates are ACT 3 AI credits at $1 = 500 credits. A still costs 27 credits ($0.054) on Nano Banana 2 or 98 ($0.196) on Nano Banana Pro, per 1K or 2K image. Video rates are per 8-second shot (Seedance at 16:9), and cost scales with duration.
+All rates are ACT 3 AI credits at $1 = 500 credits. A still costs 27 credits ($0.054) on Nano Banana 2 or 98 ($0.196) on Nano Banana Pro, per 1K or 2K image. That is the picture alone, with a prompt you supply; when AI writes the frame's prompt for you, that adds up to 46 credits each time, on any image model. Video rates are per 8-second shot (Seedance at 16:9), and cost scales with duration.
 
 | Rejected 8 s video | Credits | USD | × a Nano Banana 2 still | × a Nano Banana Pro still |
 | --- | --- | --- | --- | --- |

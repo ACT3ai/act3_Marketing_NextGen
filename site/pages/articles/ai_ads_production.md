@@ -56,6 +56,8 @@ The hero is the first variant, built from scratch, where product shots, location
 
 Attempts are the assumption to replace with your own. Two models from the ACT 3 AI credit table bracket the range: Seedance 2.0 Fast 720p at 314 credits per 8-second shot ($0.628) and Veo 3.1 1080p at 2,080 ($4.16). Seedance figures are for 16:9.
 
+The first-frame line is the picture alone, with a prompt you supply; when AI writes the frame's prompt for you, that adds up to 46 credits each time, on any image model.
+
 ## How much does one 30-second variant cost?
 
 | Line | Seedance, hero | Seedance, locked | Veo 3.1, hero | Veo 3.1, locked |

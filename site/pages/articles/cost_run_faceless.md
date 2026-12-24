@@ -54,6 +54,8 @@ The inputs:
 
 Cut faster and the shot count rises: 180 shots at 5 seconds, 300 at 3 seconds. Motion and first frames scale with it; voice and thumbnails do not.
 
+The first-frame rate is the picture alone, with a prompt you supply; when AI writes the frame's prompt for you, that adds up to 46 credits each time, on any image model.
+
 <ArticleCTA />
 
 ## How much does a weekly 15-minute channel cost?
