@@ -14,6 +14,8 @@ const DOCS = {
 }
 const LINE = /^version:\s*"?(\d+)\.(\d+)\.(\d+)"?\s*$/m
 const DATE = /^last_modified:\s*"?([^"\n]+?)"?\s*$/m
+const AGREE_LINE = /^agree_version:\s*"?(\d+)\.(\d+)\.(\d+)"?\s*$/m
+const AGREE_DATE = /^agree_modified:\s*"?([^"\n]+?)"?\s*$/m
 
 const git = (...args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8' }).trim()
 
@@ -23,6 +25,17 @@ const parse = (body, name) => {
   if (!version) throw new Error(`${name}: no version "1.2.3"`)
   if (!date || Number.isNaN(Date.parse(date[1]))) throw new Error(`${name}: last_modified is not a date`)
   return version.slice(1, 4).map(Number)
+}
+
+/** When people last had to agree to the document; the homepage box shows for 4 months after it. Throws when it does not fit. */
+const agreeModified = (body, name) => {
+  const version = parse(body, name)
+  const agree = AGREE_LINE.exec(body)?.slice(1, 4).map(Number)
+  const date = AGREE_DATE.exec(body)?.[1]
+  if (!agree || agree[0] !== version[0] || agree[1] !== version[1] || agree[2] > version[2])
+    throw new Error(`${name}: agree_version must be the version that last raised the material or urgent number`)
+  if (!date || Number.isNaN(Date.parse(date))) throw new Error(`${name}: agree_modified is not a date`)
+  return date
 }
 
 const next = ([material, urgent, small], kind) => {
@@ -41,6 +54,7 @@ function check() {
     try {
       const body = fs.readFileSync(path.join(ROOT, file), 'utf8')
       const now = parse(body, file)
+      agreeModified(body, file)
       if (!new RegExp(`^document:\\s*${document}\\s*$`, 'm').test(body)) problems.push(`${file}: document must be ${document}`)
       // the newest commit that changed the version line, and the text as it was then
       const [numbered] = git('log', '--format=%H', '-G^version:', '--', file).split('\n').filter(Boolean)
@@ -67,14 +81,20 @@ function bump(name, kind) {
   const body = fs.readFileSync(file, 'utf8')
   const version = next(parse(body, name), kind).join('.')
   const now = new Date().toISOString().replace(/\.\d+Z$/, 'Z')
-  fs.writeFileSync(file, body.replace(LINE, `version: "${version}"`).replace(DATE, `last_modified: "${now}"`))
+  let out = body.replace(LINE, `version: "${version}"`).replace(DATE, `last_modified: "${now}"`)
+  if (kind !== 'non-material') out = out.replace(AGREE_LINE, `agree_version: "${version}"`).replace(AGREE_DATE, `agree_modified: "${now}"`)
+  fs.writeFileSync(file, out)
   console.log(`${name}: ${version}, ${now}. Commit it together with ${DOCS[name].text}.`)
 }
 
-const [command, ...args] = process.argv.slice(2)
-if (command === 'check') check()
-else if (command === 'bump') bump(...args)
-else {
-  console.error('node scripts/legal-version.js check | bump terms|privacy material|urgent|non-material')
-  process.exit(2)
+module.exports = { DIR, agreeModified }
+
+if (require.main === module) {
+  const [command, ...args] = process.argv.slice(2)
+  if (command === 'check') check()
+  else if (command === 'bump') bump(...args)
+  else {
+    console.error('node scripts/legal-version.js check | bump terms|privacy material|urgent|non-material')
+    process.exit(2)
+  }
 }

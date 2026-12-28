@@ -1,5 +1,8 @@
 import React from "react";
 import Head from "@docusaurus/Head";
+import { usePluginData } from "@docusaurus/useGlobalData";
+import LegalHomeBox from "../../src/components/LegalHomeBox";
+import type { HomeDocs } from "../../src/components/LegalHomeBox/rule.mjs";
 import { V4_ROWS, type V4Row } from "./_rows.generated";
 import V4RowsPage, { V4_PAGE_GROUND } from "../components/v4/V4RowsPage";
 import { applySiteNav, replaceCopy } from "../components/v4/rowTransforms";
@@ -99,7 +102,12 @@ function addLearnMore(row: V4Row): V4Row {
 // A module constant: V4RowsPage restarts the row engines if this array changes identity.
 const ROWS = V4_ROWS.map(applySiteNav).map(addLearnMore);
 
+/** The hero row's top bar, and its side padding (row 1 css): the legal box hangs under it, below GET STARTED. */
+const TOP_BAR = `.${ROWS[0].prefix}-top`;
+const TOP_BAR_PADDING = "clamp(16px, 3.4vw, 52px)";
+
 export default function Home(): React.JSX.Element {
+  const legal = usePluginData("legal-home-box") as HomeDocs;
   return (
     <>
       <Head>
@@ -121,6 +129,7 @@ export default function Home(): React.JSX.Element {
       {/* A [Get Started] band after every 3rd row, never after the last row
           (Bryan, 2026-10-07: "Have [Get Started] call to action buttons between every 3rd row"). */}
       <V4RowsPage rows={ROWS} ctaEvery={3} />
+      <LegalHomeBox docs={legal} bar={TOP_BAR} inset={TOP_BAR_PADDING} />
     </>
   );
 }

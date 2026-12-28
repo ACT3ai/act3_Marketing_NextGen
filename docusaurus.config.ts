@@ -473,7 +473,7 @@ const config: Config = {
 
   staticDirectories: ["site/static"],
 
-  plugins: [v4RowsSheetPlugin, rawHtmlPlugin, docsHtmlAssetPlugin],
+  plugins: [v4RowsSheetPlugin, rawHtmlPlugin, docsHtmlAssetPlugin, "./src/plugins/legal-home-box.js"],
 
   presets: [
     [
