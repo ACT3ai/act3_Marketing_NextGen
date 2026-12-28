@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised December 24, 2026**
+**Effective as of July 1, 2025 · Last revised December 28, 2026**
 
 ## Welcome
 
@@ -371,4 +371,6 @@ The date this Privacy Statement was last revised is identified at the top of thi
 
 ## Contact Us
 
-Contact us by emailing us at contactus@act3ai.com. 
+Contact us by emailing us at contactus@act3ai.com.
+
+Reports of unsafe or illegal content: safety@act3ai.com. We use your report, and the email address you send it from, to look into it and answer you.
