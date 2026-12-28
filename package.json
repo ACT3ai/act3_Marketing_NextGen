@@ -12,6 +12,7 @@
     "serve": "docusaurus serve",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
+    "test:unit": "node --test tests/unit/*.test.mjs",
     "typecheck": "tsc",
     "sync-articles": "node scripts/sync-articles.js",
     "update-plans": "node scripts/update-plans.js"
