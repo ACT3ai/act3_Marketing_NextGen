@@ -100,16 +100,16 @@ Below we detail the information we collect through each of these channels:
 
 **What we collect**: Images of faces and bodies, and voice recordings, that you upload or generate for characters, digital actors, cast and voices. These may contain biometric data (such as facial geometry or voiceprints) of the people in them ("Biometric Data").
 
-**Why we use it**: To provide and support the Services for you. We do not sell Biometric Data.
+**Why we use it**: To provide and support the Services for you, and to check uploaded pictures for child sexual abuse material. We do not sell Biometric Data.
 
-**Who may receive it**: The AI Providers that generate Outputs from it (listed at https://act3ai.com/docs/ownership_of_output), which handle it under their own terms; our hosting and storage providers; our staff when they help you with support; people you share it with or who can access your Organization's Projects; and others where the law requires.
+**Who may receive it**: The AI Providers that generate Outputs from it (listed at https://act3ai.com/docs/ownership_of_output), which handle it under their own terms; our hosting and storage providers; our staff when they help you with support; people you share it with or who can access your Organization's Projects; the companies that check uploaded pictures for child sexual abuse material (see "Companies That Check Pictures" below); and others where the law requires.
 
 **How long we keep it**: We keep Biometric Data only while it is needed to provide the Services to you. We delete it:
 
 - **when you delete it:** when you delete the digital actor, character, Project or Organization that holds it, about 30 days later, once it leaves the Trash. Its files leave our storage within about 30 more days. A digital actor that a character in one of your Projects still uses stays until that character is deleted;
 - **when your Organization is no longer used:** in any case, if no one has used your Organization for 3 years, we email its members, and 30 days later we delete its face photos and voice recordings.
 
-Copies in our backups are removed as those backups expire. AI Providers handle the copies they received under their own terms (listed at https://act3ai.com/docs/ownership_of_output). We keep Biometric Data longer only where the law requires it, and we retain and destroy it as required by applicable law, including the Illinois Biometric Information Privacy Act (BIPA) where it applies.
+Copies in our backups are removed as those backups expire. AI Providers handle the copies they received under their own terms (listed at https://act3ai.com/docs/ownership_of_output). We keep Biometric Data longer only where the law requires it, or where a picture was blocked because it may show child sexual abuse material (see "Companies That Check Pictures" below), and we retain and destroy it as required by applicable law, including the Illinois Biometric Information Privacy Act (BIPA) where it applies.
 
 **Consent of the people shown**: You must have the written consent of each real person whose face, body or voice you upload or use, as required by Section 5.2 (item 1) and Section 13.3 of our Terms of Service.
 
@@ -169,6 +169,8 @@ We may share Personal Data with the following recipients:
 
 **Subprocessors and Service Providers**: We use vendors to provide services on our behalf, including hosting and storage, email, analytics, error monitoring, support ticketing, payment processing and security. Some of these vendors, such as our payment processor, also handle the data they receive under their own terms and privacy policies.
 
+**Companies That Check Pictures**: To find child sexual abuse material, we send pictures you upload to Microsoft (PhotoDNA), and we may also send them to OpenAI. We do not send your name, username, or email address with the picture. We use these checks only to find child sexual abuse material. If a check finds that a picture may show it, we block the picture and keep it, with the records of its upload, for review by our staff. We keep them even if you delete the picture or your account. We report child sexual abuse material to the National Center for Missing & Exploited Children (NCMEC) as the law requires.
+
 **How AI Providers may use your data**: Our Training page (https://act3ai.com/docs/training) summarizes what each AI Provider's terms say about training on, keeping or reviewing the content sent to it, and links to those terms, so you can read them before you choose a provider.
 
 **Other Third-party Applications**: Upon your instruction, we may share Personal Data with third-party applications you choose to connect, where available. You are responsible for the data you instruct us to share with these applications.
@@ -215,7 +217,7 @@ To exercise these rights, please send an email to us at contactus@act3ai.com and
 
 ### Delete your account
 
-You can delete your account yourself in our web and desktop apps: Settings › Account › Cancel subscription or delete account. This ends the paid plans of the Organizations you own right away, without a refund, and locks your account. Download what you want to keep first: the 90-day download period that follows the end of a paid plan does not apply when you delete your account. For 7 days you can ask us to undo the deletion by emailing contactus@act3ai.com. After that it cannot be undone, and we delete your account's Personal Data and the Organizations you own with their Projects, files, face photos and voice recordings. Files leave our storage about a month later, and copies in our backups are removed as those backups expire. Organizations you only belong to keep the Projects you made there. We keep records we need for legal, tax and security reasons, such as past invoices. Copies that AI Providers already received are handled as described under "AI Providers". You can also ask us to delete your account by emailing contactus@act3ai.com.
+You can delete your account yourself in our web and desktop apps: Settings › Account › Cancel subscription or delete account. This ends the paid plans of the Organizations you own right away, without a refund, and locks your account. Download what you want to keep first: the 90-day download period that follows the end of a paid plan does not apply when you delete your account. For 7 days you can ask us to undo the deletion by emailing contactus@act3ai.com. After that it cannot be undone, and we delete your account's Personal Data and the Organizations you own with their Projects, files, face photos and voice recordings. Files leave our storage about a month later, and copies in our backups are removed as those backups expire. Organizations you only belong to keep the Projects you made there. We keep records we need for legal, tax and security reasons, such as past invoices, and pictures we blocked because they may show child sexual abuse material (see "Companies That Check Pictures" above). Copies that AI Providers already received are handled as described under "AI Providers". You can also ask us to delete your account by emailing contactus@act3ai.com.
 
 Please contact us at contactus@act3ai.com with any feedback or concerns. Depending on your region, you have the right to complain to your local Data Protection Authority.
 
@@ -335,9 +337,9 @@ We also make the following disclosures for purposes of compliance with Californi
 
 - The business or commercial purposes of collecting personal information are as summarized above and in our Privacy Statement under Processing Purposes.
 
-- We disclosed the following categories of personal information for a business purpose in the last 12 months: identifiers/contact information, demographic information (such as gender and rough geographic location), payment information, commercial information, Internet or other electronic network activity information, geolocation data, audio, electronic, visual or similar information, biometric information (only to the AI Providers that generate Outputs from it and to our hosting and storage providers), and inferences drawn from the above. We disclosed each category to service providers and AI Providers, and other third parties as described in the Sharing of Personal Data section of our Privacy Statement.
+- We disclosed the following categories of personal information for a business purpose in the last 12 months: identifiers/contact information, demographic information (such as gender and rough geographic location), payment information, commercial information, Internet or other electronic network activity information, geolocation data, audio, electronic, visual or similar information, biometric information (only to the AI Providers that generate Outputs from it, to our hosting and storage providers, and to the companies that check uploaded pictures for child sexual abuse material), and inferences drawn from the above. We disclosed each category to service providers and AI Providers, and other third parties as described in the Sharing of Personal Data section of our Privacy Statement.
 
-- **Sensitive personal information:** the biometric information above is sensitive personal information under California law. We use and disclose it only to provide and support the Services you request. We do not use it to infer characteristics about you, and we do not sell or share it.
+- **Sensitive personal information:** the biometric information above is sensitive personal information under California law. We use and disclose it only to provide and support the Services you request, and to check uploaded pictures for child sexual abuse material. We do not use it to infer characteristics about you, and we do not sell or share it.
 
 - In the last 12 months we have not "shared" personal information for cross-context behavioral advertising, as that term is defined by California law.
 
