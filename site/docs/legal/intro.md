@@ -23,7 +23,7 @@ If you have any questions about these legal documents, please contact us:
 
 ## Document Updates
 
-We may update these documents from time to time. Significant changes will be announced through our blog and email notifications. The "Last Updated" date at the top of each document indicates when it was last revised.
+We may update these documents from time to time. We tell you about significant changes by a notice in our apps, for example by showing you the new version and asking you to agree to it when you sign in. The "Last Updated" date at the top of each document indicates when it was last revised.
 
 ## Legal Disclaimer
 
