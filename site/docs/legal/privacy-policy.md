@@ -365,7 +365,7 @@ We do not sell your covered information, as defined under Chapter 603A of the Ne
 
 ## Changes to Our Privacy Statement
 
-ACT 3 may update this Privacy Statement from time to time. If ACT 3 makes material changes to how it treats Users' Personal Data, it is ACT 3's policy to notify you by email to the email address specified in your ACT 3 account and through a notice on the ACT 3 AI home page.
+ACT 3 may update this Privacy Statement from time to time. If ACT 3 makes material changes to how it treats Users' Personal Data, it is ACT 3's policy to notify you by a notice in the Services, for example by showing you the new version and asking you to agree to it when you sign in. We may also email you about a change, but we are not required to, unless the law requires it.
 
 The date this Privacy Statement was last revised is identified at the top of this Privacy Statement. Each User is responsible for ensuring ACT 3 has an up-to-date active and deliverable email address for the User and for periodically visiting this Privacy Statement to check for any changes.
 
