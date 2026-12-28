@@ -1,6 +1,7 @@
 // The version numbers of our Terms of Service and Privacy Policy: site/docs/legal/terms.yaml and privacy.yaml.
 //   node scripts/legal-version.js check                                       is every change to the text numbered?
 //   node scripts/legal-version.js bump terms|privacy material|urgent|non-material   the next number, dated now
+// bump also writes the lines at the top of the Terms that name the version and the last material change (STAMPS).
 // What each number means is written at the top of the two yaml files. The ACT 3 apps read those files.
 const fs = require('fs')
 const path = require('path')
@@ -16,6 +17,27 @@ const LINE = /^version:\s*"?(\d+)\.(\d+)\.(\d+)"?\s*$/m
 const DATE = /^last_modified:\s*"?([^"\n]+?)"?\s*$/m
 const AGREE_LINE = /^agree_version:\s*"?(\d+)\.(\d+)\.(\d+)"?\s*$/m
 const AGREE_DATE = /^agree_modified:\s*"?([^"\n]+?)"?\s*$/m
+
+/** The day in Pacific time, as every visitor reads it (also the homepage box). */
+const longDay = (at) => new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'America/Los_Angeles' }).format(new Date(at))
+
+/** Lines at the top of a text that follow from its yaml, so no date there is typed by hand. */
+const STAMPS = {
+  terms: [
+    ['Last Updated', LINE, DATE],
+    ['Last material or urgent change', AGREE_LINE, AGREE_DATE],
+  ],
+}
+
+/** The text with those lines as the yaml has them. */
+const stamped = (name, body, text) => {
+  for (const [label, version, date] of STAMPS[name] ?? []) {
+    const line = new RegExp(`^\\*\\*${label}:\\*\\* .*$`, 'm')
+    if (!line.test(text)) throw new Error(`${DOCS[name].text}: no line "**${label}:** ..."`)
+    text = text.replace(line, `**${label}:** version ${version.exec(body).slice(1, 4).join('.')} (${longDay(date.exec(body)[1])})`)
+  }
+  return text
+}
 
 const git = (...args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8' }).trim()
 
@@ -55,6 +77,8 @@ function check() {
       const body = fs.readFileSync(path.join(ROOT, file), 'utf8')
       const now = parse(body, file)
       agreeModified(body, file)
+      const words = fs.readFileSync(path.join(ROOT, DIR, text), 'utf8')
+      if (stamped(name, body, words) !== words) problems.push(`${text}: the version lines at its top are not those of ${name}.yaml; the bump command writes them`)
       if (!new RegExp(`^document:\\s*${document}\\s*$`, 'm').test(body)) problems.push(`${file}: document must be ${document}`)
       // the newest commit that changed the version line, and the text as it was then
       const [numbered] = git('log', '--format=%H', '-G^version:', '--', file).split('\n').filter(Boolean)
@@ -83,11 +107,14 @@ function bump(name, kind) {
   const now = new Date().toISOString().replace(/\.\d+Z$/, 'Z')
   let out = body.replace(LINE, `version: "${version}"`).replace(DATE, `last_modified: "${now}"`)
   if (kind !== 'non-material') out = out.replace(AGREE_LINE, `agree_version: "${version}"`).replace(AGREE_DATE, `agree_modified: "${now}"`)
+  const textFile = path.join(ROOT, DIR, DOCS[name].text)
+  const words = stamped(name, out, fs.readFileSync(textFile, 'utf8'))
+  fs.writeFileSync(textFile, words)
   fs.writeFileSync(file, out)
   console.log(`${name}: ${version}, ${now}. Commit it together with ${DOCS[name].text}.`)
 }
 
-module.exports = { DIR, agreeModified }
+module.exports = { DIR, agreeModified, stamped }
 
 if (require.main === module) {
   const [command, ...args] = process.argv.slice(2)
