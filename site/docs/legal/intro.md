@@ -23,8 +23,8 @@ If you have any questions about these legal documents, please contact us:
 
 ## Document Updates
 
-We may update these documents from time to time. We tell you about significant changes by a notice in our apps, for example by showing you the new version and asking you to agree to it when you sign in. The "Last Updated" date at the top of each document indicates when it was last revised.
+We may update these documents from time to time. We tell you about significant changes by a notice in our apps, for example by showing you the new version and asking you to agree to it when you sign in. The date at the top of each document shows when it was last revised.
 
-## Legal Disclaimer
+## About This Page
 
-This documentation is for informational purposes only and does not constitute legal advice. Please consult with a qualified legal professional for specific legal guidance.
+The Terms of Service and the Privacy Policy apply to your use of our services. This page only helps you find them and does not change them. Nothing here is legal advice to you; for advice about your own situation, ask a qualified attorney.

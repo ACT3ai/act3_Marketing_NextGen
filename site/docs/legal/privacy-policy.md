@@ -60,7 +60,7 @@ Below we detail the information we collect through each of these channels:
 
 **Sales and Marketing Data**: This includes information provided for promotional communications, such as name, email address, and company name.
 
-**Support Data**: When you seek customer support, we collect details like text, screenshots, or multimedia files.
+**Support Data**: When you seek customer support, we collect details like text, screenshots, or multimedia files. If you are signed in, we also record which account, Organization and Project the request is about, and our support staff can see the Organizations you belong to, so that they can help you.
 
 ### Automatically
 
@@ -121,19 +121,23 @@ The Personal Data we process depends on your interaction and access methods with
 
 **Business Operations**: We use Personal Data for activities like billing, accounting, and compensation. This includes creating aggregated statistical data for internal reporting, financial reporting, revenue planning, capacity planning, and forecast modeling (including product strategy).
 
-**Communication**: We use Personal Data to inform you about new Services, features, offers, promotions, and other pertinent information. This also includes sending confirmations, invoices, technical notices, updates, security alerts, and administrative messages.
+**Communication**: We use Personal Data to inform you about new Services, features, offers, promotions, and other pertinent information. This also includes sending confirmations, invoices, technical notices, updates, security alerts, and administrative messages. You can choose which optional emails you get in Settings › Emails.
 
 **Inference**: We generate new information from other data we collect to derive likely preferences or other characteristics. For instance, we infer your general geographic location based on your IP address.
 
-**Personalization**: We use Personal Data to customize the Service to your preferences, to evaluate the effectiveness of enterprise business ads and promotional communications, and to ensure a seamless and consistent user experience.
+**Personalization**: We use Personal Data to customize the Service to your preferences, to see how well our own ads and promotional messages work, and to ensure a seamless and consistent user experience.
 
 **Safety and Security**: To promote safety, integrity, and security across our Services, we process Personal Data, using both automated and, at times, manual techniques for abuse detection, prevention, and violations of terms of service.
 
 **Checks for Other People's Characters**: Our own servers compare imported scripts and character names with a list of characters that belong to others. When something matches, we keep a record with your account: what matched, a few lines quoted from the script, the project, and what you chose to do. Our staff can see these records. The quoted lines are deleted when the project is permanently deleted. If you ask us to rewrite a script, an AI Provider does the rewriting, and we keep a copy of your script and the rewritten version for up to 90 days, or until the project is permanently deleted if that is sooner.
 
+**Automatic Checks of What You Write**: We check scripts, titles, story ideas, prompts and chat messages for words and content that we do not allow, and for the names of certain real people. Our own servers do most of these checks; an AI Provider may check a story idea. When something matches, we may refuse it, and we keep a record with your account: what matched, the passage, and the Project. Our staff can see these records. Passages quoted because of a word or a name are deleted after the Project is permanently deleted, or after 12 months if they belong to no Project. A story idea that we declined is kept for up to 180 days, or longer if a legal matter needs it. If you think that a check was wrong, email contactus@act3ai.com and ask us to look again.
+
+**Payment Fraud**: If a bank, a card owner or our payment processor reports a payment as unauthorized or fraudulent, we keep what the payment processor tells us about it (such as the card's brand, last four digits and country, and the reason) with your account, and our staff can see it. Some of these reports lock the account automatically. If you think that a lock is a mistake, you can ask us to have a person review it (Sections 10.3 and 10.4 of our Terms of Service).
+
 **Service Provision**: We use Personal Data to deliver and update our Services as configured and used by you, and to make ongoing personalized experiences and recommendations.
 
-**Troubleshooting**: We use Personal Data to identify and resolve technical issues.
+**Troubleshooting**: We use Personal Data to identify and resolve technical issues. For example, we keep the prompts and settings sent to an AI Provider with the record of that generation, and our staff may read them to find out why it failed or went wrong.
 
 **Ongoing Service Performance**: Personal Data helps us keep the Services up to date and performant, and meet user productivity, reliability, efficacy, quality, privacy, accessibility and security needs.
 
@@ -161,9 +165,9 @@ We may share Personal Data with the following recipients:
 
 **Corporate Transaction Entities**: We might disclose Personal Data within the limits of the law and in accordance with this Privacy Statement for strategic business transactions such as sales or a merger.
 
-**WeTheCitizens Ads and the Partner Who Sent You**: If you arrived through a partner's link or entered a promo code, we report results to WeTheCitizens Ads so that the right partner can be credited and paid. We report your ACT 3 user ID, the click number or promo code, when you signed up, your Plan, the date and amount of each subscription payment, and any refund or chargeback. We do not send your name, email address, card details, or your content. The partner can see results such as how many customers used the code, and details of the sales credited to them, such as the date, the amount, and what they earned. We do not give them your name or email address. The [WeTheCitizens Privacy Policy](https://m.wecitizens.social/consumer/privacy/) explains how that network handles this information.
+**WeTheCitizens Ads and the Partner Who Sent You**: If you arrived through a partner's link or entered a promo code, we report results to WeTheCitizens Ads so that the right partner can be credited and paid. We report your ACT 3 user ID, the click number or promo code, when you signed up, your Plan, the date and amount of each subscription payment, and any refund or chargeback. We do not send your name, email address, card details, or your content. We pay the partner for its marketing from our own funds, and it earns from your payments only if you entered its promo code. The partner can see results such as how many customers used the code, and details of the sales credited to them, such as the date, the amount, and what they earned. We do not give them your name or email address. The [WeTheCitizens Privacy Policy](https://m.wecitizens.social/consumer/privacy/) explains how that network handles this information.
 
-**Partners and Resellers**: We cooperate with third-parties that offer sales, consulting, support, and technical services for our Services. We may share your data with these partners and resellers where allowed, and with your consent when required.
+**Companies That Help You Use the Services**: We may work with companies that offer consulting, support, or technical services for our Services. We may share with them the data they need for that work, where the law allows it, and with your consent when required. A podcaster or other partner who recommends us gets only what is described under "WeTheCitizens Ads and the Partner Who Sent You" above.
 
 **AI Providers**: To run the features you choose, we send the content those features need (which may include Personal Data, such as faces, voices, or names in scripts or images) to the third-party generative-AI providers listed at https://act3ai.com/docs/ownership_of_output. Each AI Provider handles that content under its own terms and privacy statement, linked from that list, which may allow it to retain the content or use it to improve its models. Where an AI Provider offers us a no-training or limited-retention option, we use it where available. You can choose among AI Providers for many features. Before our Mac App Store app first sends your content to AI Providers, it tells you what is sent, names the main providers and asks your permission; if you do not agree, the app signs you out.
 
@@ -173,7 +177,7 @@ We may share Personal Data with the following recipients:
 
 **How AI Providers may use your data**: Our Training page (https://act3ai.com/docs/training) summarizes what each AI Provider's terms say about training on, keeping or reviewing the content sent to it, and links to those terms, so you can read them before you choose a provider.
 
-**Other Third-party Applications**: Upon your instruction, we may share Personal Data with third-party applications you choose to connect, where available. You are responsible for the data you instruct us to share with these applications.
+**Other Third-party Applications**: Upon your instruction, we may share Personal Data with third-party applications you choose to connect, where available. You are responsible for the data you instruct us to share with these applications. This includes AI applications (such as ChatGPT or Claude) that you connect to your account: they can receive the scripts, character details, pictures and links that they ask for on your behalf, and the company that runs the application handles that data under its own privacy policy. You can disconnect an application at any time in Settings › API Keys; that does not delete what it already received.
 
 **Other Users and the Public**: Depending on your account settings, we may share Personal Data with other users of the Services and the public. You control what information is made public. Please be aware that any information you share in a collaborative context may become publicly accessible. 
 
@@ -236,7 +240,7 @@ To learn more about the European Commission's decisions on the adequacy of the p
 
 ## Security and Retention
 
-ACT 3 uses appropriate administrative, technical, and physical security controls to protect your Personal Data. We will retain your Personal Data as long as your ACT 3 account is active and as needed to fulfill contractual obligations, comply with legal requirements, resolve disputes, and enforce agreements. After your paid plan ends, you have 90 days to download your content, and we may then delete your profile and content, as described in Section 2.3 of our Terms of Service, except encrypted backups (removed on our normal backup cycle) and data we must keep by law. The retention duration depends on the purpose of data collection and any legal obligations. Records of your purchases, invoices and the information used to determine the tax on them are kept for as long as tax law requires, which can be up to 10 years (for example under the European Union's VAT rules), even after your account is closed. ACT 3 uses administrative, technical, and physical security controls where appropriate to protect your Personal Data.
+ACT 3 uses appropriate administrative, technical, and physical security controls to protect your Personal Data. We will retain your Personal Data as long as your ACT 3 account is active and as needed to fulfill contractual obligations, comply with legal requirements, resolve disputes, and enforce agreements. After your paid plan ends, you have 90 days to download your content, and we may then delete your profile and content, as described in Section 2.3 of our Terms of Service, except encrypted backups (removed on our normal backup cycle) and data we must keep by law. The retention duration depends on the purpose of data collection and any legal obligations. Records of your purchases, invoices and the information used to determine the tax on them are kept for as long as tax law requires, which can be up to 10 years (for example under the European Union's VAT rules), even after your account is closed.
 
 The safety and security of your information also depends on you. Where we have given you (or where you have chosen) a password for access to certain parts of ACT 3, you are responsible for keeping this password confidential. We ask you not to share your password with anyone.
 
@@ -248,7 +252,7 @@ Our Services are not intended for individuals under the age of 18 (see Section 3
 
 If you are under the age of 18, do not create an ACT 3 account or use or provide any information on ACT 3, through any of its features, make any purchases through the Services, use any of the interactive or public comment features of ACT 3, or provide any information about yourself to us, including your name, address, telephone number, email address, or any screen name or user name you may use.
 
-If we learn we have collected or received Personal Data from a child under the age of 13, we will delete that information. If you believe we might have any information from or about a child under the age of 13, please contact us immediately at contactus@act3ai.com.
+If we learn that a person under the age of 18 has created an account, we will close it and delete the Personal Data that belongs to it, except what the law requires us to keep. If you believe that we have Personal Data that a person under the age of 18 gave us, please contact us immediately at contactus@act3ai.com.
 
 ## Our use of cookies and tracking technologies
 
