@@ -107,8 +107,9 @@ export default function Pricing(): React.ReactNode {
               Credits pay for the AI work: script generation, storyboards and first frames, video shots, 3D set
               rendering and voices. {CREDIT_RATE}, and the cost of an action is shown before you run it:{" "}
               <a href={LINKS.modelPrices}>every model&apos;s price</a> per image and per second is in the app. Credits you do not
-              use in a month move to your rollover bank, up to your plan&apos;s limit, and are spent after the month&apos;s own
-              credits.
+              use in a month move to your rollover bank when your plan renews, up to your plan&apos;s limit, and are spent
+              after the month&apos;s own credits. If you cancel, unused plan credits and the bank end with the plan. Credits
+              you bought stay.
             </p>
             <p>{SAME_ON_EVERY_PLAN}</p>
           </V4Prose>
