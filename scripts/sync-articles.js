@@ -707,7 +707,8 @@ llms.push("- [Features](https://act3ai.com/features): the capability list.");
 llms.push(
   "- [Assistant Director Team](https://act3ai.com/level2): a dedicated team that produces your films inside ACT 3 AI.",
 );
-llms.push("- [MCP server](https://act3ai.com/mcp): drive ACT 3 AI from Claude Code.");
+llms.push("- [MCP server](https://act3ai.com/mcp): drive ACT 3 AI from ChatGPT, Claude, Cursor or Claude Code. Address: https://api.act3ai.com/mcp (OAuth sign-in).");
+llms.push("- [MCP guide](https://act3ai.com/docs/mcp): connect an AI app, what it can do, credits, privacy, how to disconnect.");
 llms.push("- [CLI](https://act3ai.com/cli): the command line interface.");
 llms.push(
   "- [Movies](https://act3ai.com/movies): feature films. Import your script, direct the movie by chat, keep the same actors, sets and outfits in every scene.",
@@ -732,6 +733,7 @@ llms.push("");
   const priced = catalog.plans.filter((p) => p.priceUsd !== null);
   const free = priced.find((p) => p.priceUsd === 0);
   const paid = priced.filter((p) => p.priceUsd > 0).sort((a, b) => a.priceUsd - b.priceUsd);
+  const planRates = new Set(paid.map((p) => Math.round(p.creditsPerMonth / p.priceUsd)));
   llms.push("## Pricing");
   llms.push("");
   llms.push(
@@ -743,11 +745,17 @@ llms.push("");
       "paid plans from " + usd(paid[0].priceUsd) + " a month (" + paid[0].name + ") to " +
       usd(paid[paid.length - 1].priceUsd) + " a month (" + paid[paid.length - 1].name + "), " +
       "billed monthly in US dollars; Enterprise by contact. Credits pay for AI work (" +
-      catalog.creditsPerDollar.toLocaleString("en-US") + " credits = $1), and unused credits " +
+      // Same two rates as CREDIT_RATE in site/data/planFacts.ts: a plan's credits, and credits a customer adds.
+      (planRates.size === 1
+        ? "every paid plan gives " + [...planRates][0].toLocaleString("en-US") + " credits a month for each dollar; "
+        : "") +
+      "credits you add are " + catalog.creditsPerDollar.toLocaleString("en-US") + " for $1), and unused credits " +
       "roll into a capped rollover bank. " +
       // Same sentence as SAME_ON_EVERY_PLAN in site/data/planFacts.ts.
       "Every plan, including Free, can use every AI model and 4K upscale on the web. The ACT 3 desktop app " +
-      "needs a paid plan. Otherwise plans differ only in credits a month, rollover bank and cloud storage. " +
+      "needs a paid plan. Sound quality rises with the plan. Uploading your own B-roll, or a picture or video for a " +
+      "screen in the film, needs a plan of $500 a month or more, and we turn it on when you ask. Otherwise plans " +
+      "differ only in credits a month, rollover bank and cloud storage. " +
       "Full table: https://act3ai.com/pricing . Every model's price: " + catalog.plansPage + "?tab=pricing-details . " +
       "Current prices: " +
       catalog.plansPage,

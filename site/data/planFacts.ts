@@ -24,15 +24,25 @@ export const usd = (n: number): string =>
   n.toLocaleString("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 0, maximumFractionDigits: 0 });
 export const count = (n: number): string => n.toLocaleString("en-US");
 
-/** "500 credits = $1". */
-export const CREDIT_RATE = `${count(CREDITS_PER_DOLLAR)} credits = $1`;
+/** Credits a month for each dollar of a paid plan, when every priced plan gives the same (400 since December 2026). */
+const PLAN_RATES = new Set(
+  PLANS.filter((p) => p.priceUsd && p.creditsPerMonth).map((p) => Math.round((p.creditsPerMonth ?? 0) / (p.priceUsd ?? 1))),
+);
 
-/** What is the same on every plan, and the one other difference: the desktop app needs a paid plan (Bryan
- *  2026-11-14, login_desktop.mdx §15; Rafin 2026-12-16, contract public_pricing_pages plans_differ_only_claim).
+/** What a dollar buys. CREDITS_PER_DOLLAR (500) is the rate of credits a customer adds, not of a plan: "500 credits = $1"
+ *  beside "$49 a month, 19,600 credits" promised 24,500. The app's plans page says the same two rates. */
+export const CREDIT_RATE =
+  PLAN_RATES.size === 1
+    ? `Every paid plan gives ${count([...PLAN_RATES][0])} credits a month for each dollar, credits you add are ${count(CREDITS_PER_DOLLAR)} for $1`
+    : `Credits you add are ${count(CREDITS_PER_DOLLAR)} for $1`;
+
+/** What is the same on every plan, and the other differences: the desktop app needs a paid plan (Bryan
+ *  2026-11-14, login_desktop.mdx §15; Rafin 2026-12-16, contract public_pricing_pages plans_differ_only_claim), sound
+ *  quality rises with the plan, and own footage needs $500 a month (enterprise_full.mdx §4.9).
  *  scripts/sync-articles.js writes the same sentence into llms.txt, and the app's Pricing details says it too
  *  (planLadder.ts SAME_ON_EVERY_PLAN); keep the three in step. */
 export const SAME_ON_EVERY_PLAN =
-  "Every plan, including Free, can use every AI model and 4K upscale on the web. The ACT 3 desktop app needs a paid plan. Otherwise plans differ only in credits a month, rollover bank and cloud storage.";
+  "Every plan, including Free, can use every AI model and 4K upscale on the web. The ACT 3 desktop app needs a paid plan. Sound quality rises with the plan. Uploading your own B-roll, or a picture or video for a screen in the film, needs a plan of $500 a month or more, and we turn it on when you ask. Otherwise plans differ only in credits a month, rollover bank and cloud storage.";
 
 export function plan(name: string): Plan {
   const p = PLANS.find((x) => x.name === name);

@@ -7,7 +7,13 @@ act3ai.com with `?wtc_clid=...&wtc_ref=...`. `site/static/js/wtc_attrib.js` (ser
 sessionStorage only under Global Privacy Control / Do Not Track), strips them from the address bar, and
 appends them to every link to `https://app.act3ai.com` so the app's sign-up can credit the click.
 With nothing stored it changes nothing. On a `*.localhost` host (local test track) app links point at
-`http://app.act3.localhost:5588`.
+`http://app.act3.localhost:5588`. Inside the built-in browser of X, Instagram, Facebook and the like the
+ids stay in the address: "Open in browser" takes the address and nothing else.
+
+The same script can hand over where a visitor came from (campaign tags `utm_*`, the linking site's host,
+the first page read here), so that the app can save it with the new account. **Off by default:** the app's
+server decides (its switch `signup_source`), the script asks `https://api.act3ai.com/auth/signup-source`,
+and without a "yes" it keeps nothing and changes no link. Tests: `tests/unit/wtcAttrib.test.mjs`.
 
 Loaded on every page: Docusaurus pages through `scripts` in `docusaurus.config.ts`; every static
 `site/static/step_guides/**/*.html` page (and `_shared/TEMPLATE_page.html`) through its own

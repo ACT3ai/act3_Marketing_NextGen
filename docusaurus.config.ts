@@ -316,7 +316,8 @@ const config: Config = {
 
   // WeTheCitizens Ads click-id hand-off (sign_up_cpa test 2026-12-08): keeps ?wtc_clid / ?wtc_ref
   // from the landing URL and adds them to every link to app.act3ai.com so the app can credit the
-  // sign-up. Inert when nothing is stored. Header comment of site/static/js/wtc_attrib.js has the rules;
+  // sign-up. Inert when nothing is stored. While the app's server allows it (off by default), the links also
+  // say where the visitor came from. Header comment of site/static/js/wtc_attrib.js has the rules;
   // the static step guides load the same file with their own <script> tag.
   // Google Analytics through Google Tag Manager (2026-12-10). Skipped entirely under Do Not Track /
   // Global Privacy Control; rules in the header of site/static/js/ga.js.
