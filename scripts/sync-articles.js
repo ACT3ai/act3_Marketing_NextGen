@@ -732,6 +732,7 @@ llms.push("");
   const priced = catalog.plans.filter((p) => p.priceUsd !== null);
   const free = priced.find((p) => p.priceUsd === 0);
   const paid = priced.filter((p) => p.priceUsd > 0).sort((a, b) => a.priceUsd - b.priceUsd);
+  const planRates = new Set(paid.map((p) => Math.round(p.creditsPerMonth / p.priceUsd)));
   llms.push("## Pricing");
   llms.push("");
   llms.push(
@@ -743,11 +744,17 @@ llms.push("");
       "paid plans from " + usd(paid[0].priceUsd) + " a month (" + paid[0].name + ") to " +
       usd(paid[paid.length - 1].priceUsd) + " a month (" + paid[paid.length - 1].name + "), " +
       "billed monthly in US dollars; Enterprise by contact. Credits pay for AI work (" +
-      catalog.creditsPerDollar.toLocaleString("en-US") + " credits = $1), and unused credits " +
+      // Same two rates as CREDIT_RATE in site/data/planFacts.ts: a plan's credits, and credits a customer adds.
+      (planRates.size === 1
+        ? "every paid plan gives " + [...planRates][0].toLocaleString("en-US") + " credits a month for each dollar; "
+        : "") +
+      "credits you add are " + catalog.creditsPerDollar.toLocaleString("en-US") + " for $1), and unused credits " +
       "roll into a capped rollover bank. " +
       // Same sentence as SAME_ON_EVERY_PLAN in site/data/planFacts.ts.
       "Every plan, including Free, can use every AI model and 4K upscale on the web. The ACT 3 desktop app " +
-      "needs a paid plan. Otherwise plans differ only in credits a month, rollover bank and cloud storage. " +
+      "needs a paid plan. Sound quality rises with the plan. Uploading your own B-roll, or a picture or video for a " +
+      "screen in the film, needs a plan of $500 a month or more, and we turn it on when you ask. Otherwise plans " +
+      "differ only in credits a month, rollover bank and cloud storage. " +
       "Full table: https://act3ai.com/pricing . Every model's price: " + catalog.plansPage + "?tab=pricing-details . " +
       "Current prices: " +
       catalog.plansPage,
