@@ -184,6 +184,14 @@ html .mcp-tools code {
 }
 `;
 
+/** The address people add in their AI app. Sign-in happens in the browser: mcp/authentication.mdx §14.5. */
+const MCP_ADDRESS = "https://api.act3ai.com/mcp";
+const APPS: { title: string; text: string }[] = [
+  { title: "ChatGPT", text: "In Settings, open Apps & Connectors, turn on Developer mode, press Create and paste the address." },
+  { title: "Claude", text: "In Settings, open Connectors, press Add custom connector and paste the address." },
+  { title: "Cursor", text: "In Settings, open MCP, add a server and give it the address as its url." },
+];
+
 /** One request, one job: the row 16 "Power to ..." lines, with the tools they call. */
 const POWERS: { title: string; text: string; tools: string[] }[] = [
   {
@@ -240,7 +248,7 @@ export default function Mcp(): React.ReactNode {
   return (
     <Layout
       title="ACT 3 Filmmaking MCP"
-      description="The ACT 3 MCP server lets Claude Code and other MCP clients import scripts, storyboard scenes and render shots in ACT 3. Git clone it or download the binary."
+      description="The ACT 3 MCP server lets Claude Code and other MCP clients import scripts, storyboard scenes and render shots in ACT 3. Add it by its web address, git clone it, or download the binary."
     >
       <Head>
         <style>{PAGE_CSS}</style>
@@ -292,6 +300,27 @@ export default function Mcp(): React.ReactNode {
         </V4Hero>
 
         <V4Section
+          eyebrow="Nothing to install"
+          heading="Or add ACT 3"
+          highlight="by its address."
+          intro="Paste this address in your AI app, sign in to ACT 3 in the browser, and press Allow."
+        >
+          <div className="mcp-get" style={{ marginTop: 0, marginBottom: 36 }}>
+            <div className="mcp-clone">
+              <code className="mcp-clone__cmd">{MCP_ADDRESS}</code>
+            </div>
+          </div>
+          <V4CardGrid columns={3}>
+            {APPS.map((a) => (
+              <V4Card key={a.title} title={a.title} text={a.text} />
+            ))}
+          </V4CardGrid>
+          <p style={{ marginTop: 28, textAlign: "center" }}>
+            <a href="/docs/mcp">All steps, credits and privacy</a>
+          </p>
+        </V4Section>
+
+        <V4Section
           tone="raised"
           eyebrow="One request"
           heading="Ask in"
@@ -308,7 +337,7 @@ export default function Mcp(): React.ReactNode {
                 </div>
               </V4Card>
             ))}
-            <V4Card eyebrow="You ask in" title="Claude Code, Codex, Claude Desktop" text="Or any other MCP client." />
+            <V4Card eyebrow="You ask in" title="ChatGPT, Claude, Cursor, Codex" text="Or any other MCP client." />
           </V4CardGrid>
         </V4Section>
 

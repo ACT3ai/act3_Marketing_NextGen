@@ -18,6 +18,7 @@ const sidebars: SidebarsConfig = {
         "features/actors-characters",
         "features/video-editor",
         "features/integrations",
+        "mcp",
       ],
     },
     {
