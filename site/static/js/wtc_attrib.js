@@ -36,7 +36,7 @@
  *   5. Test track only: when location.hostname ends with ".localhost", the app origin is rewritten to
  *      http://app.act3.localhost:5588 (override: localStorage "wtc_app_base", or
  *      <meta name="act3-app-base" content="http://...">). On any real host the origin is never touched.
- *   6. Where the visitor came from (ACT3 spec create_account.mdx §12.7): the campaign tags of the link (utm_*), the
+ *   6. Where the visitor came from (ACT3 spec create_account.mdx §12.6): the campaign tags of the link (utm_*), the
  *      HOST of the site that linked here (src_site) and the first page read here, without its query (src_page).
  *      Nothing else of an address. Without this the app sees one referrer for everybody: this website.
  *      The app's server decides. A page opened from outside (or while something is kept) asks
