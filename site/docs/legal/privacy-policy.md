@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised December 28, 2026**
+**Effective as of July 1, 2025 · Last revised December 31, 2026**
 
 ## Welcome
 
@@ -68,7 +68,7 @@ Below we detail the information we collect through each of these channels:
 
 **Essential Cookies and Similar Tracking Technologies**: We use cookies and similar technologies to provide essential functionality like storing settings and recognizing you while using our Services.
 
-**Scripts and Recordings Kept in Your Browser**: So that you do not lose work, our web app keeps some files in your own browser. If you choose or paste a script and do not import it, we keep it there for up to 7 days. After that we do not use it, and we remove it when you next use that part of the app. We remove it sooner if you import it, remove it, or sign out. Copies of the scripts that you open stay in your browser until you sign out. Voice recordings that you have not sent yet stay in your browser until you send or discard them, even if you sign out. On a shared computer, sign out and discard recordings that you do not want to keep. You can also delete all of this in your browser's settings.
+**Scripts and Recordings Kept in Your Browser**: So that you do not lose work, our web app keeps some files in your own browser. If you choose or paste a script and do not import it, we keep it there for up to 7 days. After that we do not use it, and we remove it when you next use that part of the app. We remove it sooner if you import it, remove it, or sign out. We also keep it on our servers with your Project, so that you can import it later or on another computer. Only you can open it in the app. We delete it when you import it, remove it, or permanently delete the Project. Copies of the scripts that you open stay in your browser until you sign out. Voice recordings that you have not sent yet stay in your browser until you send or discard them, even if you sign out. On a shared computer, sign out and discard recordings that you do not want to keep. You can also delete all of this in your browser's settings.
 
 **Non-essential Cookies**: Depending on your jurisdiction, we may use online analytics products that use cookies to help us analyze how people use our Services and to enhance your experience.
 
