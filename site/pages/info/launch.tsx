@@ -15,7 +15,7 @@ const TARGET = "/blog/welcome";
 
 export default function LaunchRedirect(): React.JSX.Element {
   useEffect(() => {
-    window.location.replace(TARGET + window.location.hash);
+    window.location.replace(TARGET + window.location.search + window.location.hash);
   }, []);
   return (
     <>
