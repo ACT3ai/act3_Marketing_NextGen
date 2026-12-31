@@ -9,7 +9,8 @@ Everything below is a public page on https://act3ai.com. The articles are evergr
 - [Home](https://act3ai.com/): what the platform is and who it is for.
 - [Features](https://act3ai.com/features): the capability list.
 - [Assistant Director Team](https://act3ai.com/level2): a dedicated team that produces your films inside ACT 3 AI.
-- [MCP server](https://act3ai.com/mcp): drive ACT 3 AI from Claude Code.
+- [MCP server](https://act3ai.com/mcp): drive ACT 3 AI from ChatGPT, Claude, Cursor or Claude Code. Address: https://api.act3ai.com/mcp (OAuth sign-in).
+- [MCP guide](https://act3ai.com/docs/mcp): connect an AI app, what it can do, credits, privacy, how to disconnect.
 - [CLI](https://act3ai.com/cli): the command line interface.
 - [Movies](https://act3ai.com/movies): feature films. Import your script, direct the movie by chat, keep the same actors, sets and outfits in every scene.
 - [TV](https://act3ai.com/tv): TV series. An hour-long episode in three days; series regulars, wardrobe and standing sets carry over all season.

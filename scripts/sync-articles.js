@@ -707,7 +707,8 @@ llms.push("- [Features](https://act3ai.com/features): the capability list.");
 llms.push(
   "- [Assistant Director Team](https://act3ai.com/level2): a dedicated team that produces your films inside ACT 3 AI.",
 );
-llms.push("- [MCP server](https://act3ai.com/mcp): drive ACT 3 AI from Claude Code.");
+llms.push("- [MCP server](https://act3ai.com/mcp): drive ACT 3 AI from ChatGPT, Claude, Cursor or Claude Code. Address: https://api.act3ai.com/mcp (OAuth sign-in).");
+llms.push("- [MCP guide](https://act3ai.com/docs/mcp): connect an AI app, what it can do, credits, privacy, how to disconnect.");
 llms.push("- [CLI](https://act3ai.com/cli): the command line interface.");
 llms.push(
   "- [Movies](https://act3ai.com/movies): feature films. Import your script, direct the movie by chat, keep the same actors, sets and outfits in every scene.",
