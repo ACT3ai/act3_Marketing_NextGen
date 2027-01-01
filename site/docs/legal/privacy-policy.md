@@ -6,7 +6,7 @@ description: Privacy Policy for ACT 3 AI, Inc.
 
 # Privacy Policy
 
-**Effective as of July 1, 2025 · Last revised December 31, 2026**
+**Effective as of July 1, 2025 · Last revised January 1, 2027**
 
 ## Welcome
 
@@ -165,7 +165,7 @@ We may share Personal Data with the following recipients:
 
 **Corporate Transaction Entities**: We might disclose Personal Data within the limits of the law and in accordance with this Privacy Statement for strategic business transactions such as sales or a merger.
 
-**WeTheCitizens Ads and the Partner Who Sent You**: If you arrived through a partner's link or entered a promo code, we report results to WeTheCitizens Ads so that the right partner can be credited and paid. We report your ACT 3 user ID, the click number or promo code, when you signed up, your Plan, the date and amount of each subscription payment, and any refund or chargeback. We do not send your name, email address, card details, or your content. We pay the partner for its marketing from our own funds, and it earns from your payments only if you entered its promo code. The partner can see results such as how many customers used the code, and details of the sales credited to them, such as the date, the amount, and what they earned. We do not give them your name or email address. The [WeTheCitizens Privacy Policy](https://m.wecitizens.social/consumer/privacy/) explains how that network handles this information.
+**WeTheCitizens Ads and the Partner Who Sent You**: If you arrived through a partner's link or entered a promo code, we report results to WeTheCitizens Ads so that the right partner can be credited and paid. We report your ACT 3 user ID, the click number or promo code, when you signed up, your Plan, the date and amount of each subscription payment, and any refund or chargeback. If you entered a promo code, we also report how your organization stands now: whether its Plan is active, ending, stopped, or free, the day it ends, what it costs per month, and usage counts. Usage counts are updated about once a day. They are the number of films, the number of shots, and the total minutes of finished video in the organization where you entered the code, for example "3 films, 41 shots, 6 min". We use them to see which partners bring customers who stay and make films. We do not send your name, email address, card details, or your content, and that includes film titles and scripts. We pay the partner for its marketing from our own funds, and it earns from your payments only if you entered its promo code. The partner can see results such as how many customers used the code, and details of the sales credited to them, such as the date, the amount, and what they earned. We do not give them your name, your email address, or your usage counts. The [WeTheCitizens Privacy Policy](https://m.wecitizens.social/consumer/privacy/) explains how that network handles this information.
 
 **Companies That Help You Use the Services**: We may work with companies that offer consulting, support, or technical services for our Services. We may share with them the data they need for that work, where the law allows it, and with your consent when required. A podcaster or other partner who recommends us gets only what is described under "WeTheCitizens Ads and the Partner Who Sent You" above.
 
